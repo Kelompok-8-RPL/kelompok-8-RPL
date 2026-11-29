@@ -8,7 +8,7 @@
 *Sistem Simulasi dan Monitoring Area Parkir Berbasis Web*
 
 ![Sprint](https://img.shields.io/badge/SPRINT-2-blue?style=for-the-badge)
-![Dokumentasi](https://img.shields.io/badge-DOKUMENTASI-DEPLOYMENT-green?style=for-the-badge)
+![Dokumentasi](https://img.shields.io/badge/DOKUMENTASI-DEPLOYMENT-green?style=for-the-badge)
 ![Project](https://img.shields.io/badge/PROJECT-SMART_PARKING-purple?style=for-the-badge)
 
 </div>
@@ -31,7 +31,7 @@ Berikut merupakan rancangan Deployment Diagram dari sistem Smart Parking Digital
 
 <div align="center">
 
-![Deployment Diagram Smart Parking Digital Twin](<Diagram Deployment.drawio.png>)
+![Deployment Diagram Smart Parking Digital Twin](Diagram%20Deployment.png)
 
 **Gambar 1. Deployment Diagram Smart Parking Digital Twin**
 
