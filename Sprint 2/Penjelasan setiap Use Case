@@ -1,0 +1,30 @@
+Diagram Use Case menggambarkan fungsi-fungsi yang dapat dilakukan aktor ketika berinteraksi dengan website Smart Parking Digital Twin.
+
+Aktor:
+- Admin/Pengelola Parkir.
+- Petugas Parkir.
+- Pengguna Area Parkir.
+Use case sistem:
+1. Melihat dashboard.
+2. Melihat denah 10 slot parkir.
+3. Melihat status slot parkir.
+4. Melihat jumlah slot kosong.
+5. Melihat jumlah slot terisi.
+6. Simulasi kendaraan masuk.
+7. Simulasi kendaraan keluar.
+8. Memperbarui status slot.
+9. Menyimpan status ke LocalStorage.
+10. Melihat riwayat perubahan status (opsional).
+
+Penjelasan Use Case:
+No.	Use Case	                      Keterangan
+1	Melihat Dashboard	                Menampilkan ringkasan informasi parkir.
+2	Melihat Denah 10 Slot	            Menampilkan visualisasi 10 tempat parkir.
+3	Melihat Status Slot	              Menampilkan slot kosong atau terisi.
+4	Melihat Jumlah Slot Kosong	      Menampilkan jumlah tempat parkir kosong.
+5	Melihat Jumlah Slot Terisi	      Menampilkan jumlah tempat parkir terisi.
+6	Simulasi Kendaraan Masuk	        Menyimulasikan kendaraan memasuki area parkir.
+7	Simulasi Kendaraan Keluar	        Menyimulasikan kendaraan meninggalkan area parkir.
+8	Memperbarui Status Slot	          Mengubah status slot sesuai simulasi.
+9	Menyimpan Status                	Menyimpan perubahan menggunakan LocalStorage.
+10	Melihat Riwayat	                Melihat riwayat perubahan status jika fitur dikembangkan.
