@@ -1,0 +1,5 @@
+Penjelasan aliran data:
+Entitas	        Data masuk ke sistem	                        Data keluar dari sistem
+Admin	          Permintaan monitoring dan simulasi kendaraan	Status slot dan ringkasan parkir
+Petugas parkir	Permintaan monitoring dan simulasi kendaraan	Status slot dan hasil simulasi
+Pengguna	      Permintaan informasi parkir                 	Informasi ketersediaan slot
