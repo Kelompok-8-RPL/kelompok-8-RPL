@@ -1,30 +1,135 @@
-Diagram Use Case menggambarkan fungsi-fungsi yang dapat dilakukan aktor ketika berinteraksi dengan website Smart Parking Digital Twin.
+# 🅿️ SMART PARKING DIGITAL TWIN
 
-Aktor:
-- Admin/Pengelola Parkir.
-- Petugas Parkir.
-- Pengguna Area Parkir.
-Use case sistem:
-1. Melihat dashboard.
-2. Melihat denah 10 slot parkir.
-3. Melihat status slot parkir.
-4. Melihat jumlah slot kosong.
-5. Melihat jumlah slot terisi.
-6. Simulasi kendaraan masuk.
-7. Simulasi kendaraan keluar.
-8. Memperbarui status slot.
-9. Menyimpan status ke LocalStorage.
-10. Melihat riwayat perubahan status (opsional).
+![Sprint 2](https://img.shields.io/badge/SPRINT-02-7C3AED?style=for-the-badge)
+![Diagram](https://img.shields.io/badge/DIAGRAM-USE_CASE-2563EB?style=for-the-badge)
+![Project](https://img.shields.io/badge/PROJECT-SMART_PARKING-059669?style=for-the-badge)
 
-Penjelasan Use Case:
-No.	Use Case	                      Keterangan
-1	Melihat Dashboard	                Menampilkan ringkasan informasi parkir.
-2	Melihat Denah 10 Slot	            Menampilkan visualisasi 10 tempat parkir.
-3	Melihat Status Slot	              Menampilkan slot kosong atau terisi.
-4	Melihat Jumlah Slot Kosong	      Menampilkan jumlah tempat parkir kosong.
-5	Melihat Jumlah Slot Terisi	      Menampilkan jumlah tempat parkir terisi.
-6	Simulasi Kendaraan Masuk	        Menyimulasikan kendaraan memasuki area parkir.
-7	Simulasi Kendaraan Keluar	        Menyimulasikan kendaraan meninggalkan area parkir.
-8	Memperbarui Status Slot	          Mengubah status slot sesuai simulasi.
-9	Menyimpan Status                	Menyimpan perubahan menggunakan LocalStorage.
-10	Melihat Riwayat	                Melihat riwayat perubahan status jika fitur dikembangkan.
+> *USE CASE DIAGRAM*
+>
+> Gambaran interaksi aktor dengan fitur-fitur yang tersedia dalam sistem Smart Parking Digital Twin.
+
+---
+
+## 📌 01. Deskripsi Diagram
+
+Use Case Diagram merupakan diagram yang menggambarkan hubungan antara aktor dengan fungsi atau layanan yang tersedia di dalam suatu sistem.
+
+Pada project *Smart Parking Digital Twin*, diagram ini menunjukkan interaksi tiga aktor utama, yaitu Admin / Pengelola Parkir, Petugas Parkir, dan Pengguna Area Parkir dengan fitur-fitur sistem.
+
+Fitur yang digambarkan meliputi pemantauan dashboard, melihat denah 10 slot, melihat status slot, mengetahui jumlah slot kosong dan terisi, serta melakukan simulasi kendaraan masuk dan keluar.
+
+## 🖼️ 02. Visualisasi Diagram
+
+<p align="center">
+  <img src="./Use-Case-Diagram.png" alt="Use Case Diagram Smart Parking Digital Twin" width="950">
+</p>
+
+<p align="center">
+  <em>Gambar 1. Use Case Diagram Smart Parking Digital Twin</em>
+</p>
+
+---
+
+## 👥 03. Aktor yang Terlibat
+
+| No. | Aktor | Penjelasan |
+|:---:|---|---|
+| 1 | Admin / Pengelola Parkir | Berinteraksi dengan fitur pemantauan, simulasi kendaraan, dan riwayat perubahan status. |
+| 2 | Petugas Parkir | Membantu pemantauan serta menjalankan simulasi kendaraan masuk dan keluar. |
+| 3 | Pengguna Area Parkir | Melihat informasi dashboard, denah 10 slot, status slot, serta jumlah slot kosong dan terisi. |
+
+---
+
+## ⚙️ 04. Fitur Utama Sistem
+
+### 🔵 A. Fitur Informasi Parkir
+
+Fitur ini digunakan untuk menampilkan informasi kondisi area parkir kepada pengguna sistem.
+
+Fitur yang tersedia:
+
+- Melihat Dashboard.
+- Melihat Denah 10 Slot.
+- Melihat Status Slot.
+- Melihat Jumlah Slot Terisi.
+- Melihat Jumlah Slot Kosong.
+
+*Tujuan:* Memberikan gambaran mengenai kondisi dan ketersediaan tempat parkir.
+
+### 🟢 B. Simulasi Kendaraan Masuk
+
+Fitur ini menggambarkan proses simulasi ketika kendaraan memasuki area parkir.
+
+Urutan proses:
+
+1. Admin atau petugas menjalankan simulasi kendaraan masuk.
+2. Sistem memperbarui status slot parkir.
+3. Sistem menyimpan perubahan status ke LocalStorage.
+
+*Hasil:* Status slot diperbarui sesuai simulasi kendaraan masuk dan perubahan disimpan secara lokal.
+
+### 🟢 C. Simulasi Kendaraan Keluar
+
+Fitur ini menggambarkan proses simulasi ketika kendaraan meninggalkan area parkir.
+
+Urutan proses:
+
+1. Admin atau petugas menjalankan simulasi kendaraan keluar.
+2. Sistem memperbarui status slot parkir.
+3. Sistem menyimpan perubahan status ke LocalStorage.
+
+*Hasil:* Status slot diperbarui sesuai simulasi kendaraan keluar dan perubahan disimpan secara lokal.
+
+### 🟣 D. Melihat Riwayat Perubahan Status
+
+Fitur ini digunakan untuk melihat catatan perubahan status slot parkir yang terjadi dalam sistem.
+
+*Tujuan:* Membantu pengelola memantau perubahan kondisi parkir berdasarkan aktivitas yang dilakukan.
+
+---
+
+## 🔗 05. Hubungan Antar Use Case
+
+Pada diagram terdapat hubungan <<include>> yang menunjukkan bahwa suatu aktivitas melibatkan aktivitas lainnya sebagai bagian dari proses.
+
+| Hubungan | Penjelasan |
+|---|---|
+| Simulasi Kendaraan Masuk → Memperbarui Status Slot | Proses simulasi kendaraan masuk mencakup pembaruan status slot. |
+| Simulasi Kendaraan Keluar → Memperbarui Status Slot | Proses simulasi kendaraan keluar mencakup pembaruan status slot. |
+| Memperbarui Status Slot → Menyimpan Status ke LocalStorage | Status yang diperbarui disimpan ke penyimpanan lokal aplikasi. |
+
+Dengan hubungan tersebut, proses simulasi kendaraan terhubung dengan pembaruan dan penyimpanan status slot parkir.
+
+---
+
+## 🎯 06. Tujuan Diagram
+
+Use Case Diagram dibuat untuk:
+
+1. Mengidentifikasi aktor yang berinteraksi dengan sistem.
+2. Menjelaskan fitur-fitur utama aplikasi.
+3. Menggambarkan hubungan antara aktor dengan fungsi sistem.
+4. Menjelaskan proses simulasi kendaraan masuk dan keluar.
+5. Menjadi acuan dalam pengembangan aplikasi.
+
+---
+
+## 📝 07. Kesimpulan
+
+Berdasarkan Use Case Diagram, Smart Parking Digital Twin memiliki tiga aktor utama yang berinteraksi dengan berbagai fitur sistem.
+
+Sistem menyediakan fasilitas pemantauan dashboard, denah 10 slot, status slot, jumlah slot kosong dan terisi, serta simulasi kendaraan masuk dan keluar.
+
+Pada proses simulasi, sistem memperbarui status slot dan menyimpan perubahan tersebut ke LocalStorage. Dengan adanya diagram ini, kebutuhan fungsional dan hubungan antara aktor dengan sistem dapat dipahami sebelum tahap implementasi dilakukan.
+
+---
+
+<div align="center">
+
+*SMART PARKING DIGITAL TWIN*
+
+Parking Monitoring • Slot Management • Vehicle Simulation
+
+Dokumentasi Rekayasa Perangkat Lunak — Sprint 2
+
+</div>
