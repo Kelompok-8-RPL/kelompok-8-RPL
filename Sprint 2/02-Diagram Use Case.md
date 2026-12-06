@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;SYSTEM+ANALYSIS+%26+DESIGN;SPRINT+02+-+KELOMPOK+08" width="100%"/>
@@ -19,25 +18,25 @@
 
 # DIAGRAM USE CASE
 
-*Gambaran kebutuhan fungsional sistem, hak akses aktor, dan interaksi proses pada Smart Parking Digital Twin.*
+*Gambaran interaksi aktor dengan fungsi sistem pada Smart Parking Digital Twin.*
 
 </div>
 
 ## ◈ 1. Deskripsi Diagram
 
-Diagram Use Case merupakan pemodelan kebutuhan fungsional yang menjelaskan **siapa melakukan apa** di dalam sistem **Smart Parking Digital Twin** serta relasi antar-proses di dalamnya.
+Diagram Use Case menggambarkan hubungan interaksi antara aktor dan fitur/fungsi yang ada di dalam sistem **Smart Parking Digital Twin**[cite: 10].
 
-Sistem ini dirancang sebagai aplikasi monitoring dan simulasi area parkir berbasis web **tanpa perangkat keras sensor IoT fisik**. Area parkir terdiri dari **10 slot parkir** (`P01–P10` pada Zona A dan Zona B) dengan tiga status slot (**Tersedia**, **Terisi**, dan **Tidak Aktif**), di mana seluruh perubahan status dan riwayat aktivitas disimpan secara lokal pada sisi klien menggunakan *Browser LocalStorage*.
+Sistem ini dirancang sebagai aplikasi simulasi dan pemantauan area parkir berbasis web **tanpa perangkat keras sensor IoT fisik**. Area simulasi terdiri dari **10 slot parkir** (`P01–P10` pada Zona A dan Zona B) dengan tiga status slot (**Tersedia**, **Terisi**, dan **Tidak Aktif**), di mana data slot dan riwayat aktivitas disimpan pada *Browser LocalStorage* di sisi klien.
 
-Terdapat tiga aktor utama yang berinteraksi dengan sistem, yaitu **Admin / Pengelola**, **Petugas Parkir**, dan **Pengguna Parkir**.
+Terdapat tiga aktor yang berinteraksi dengan sistem, yaitu **Admin / Pengelola**, **Petugas Parkir**, dan **Pengguna Parkir**.
 
 ## ◈ 2. Visualisasi Diagram Use Case
 
 <div align="center">
 
 <img src="https://img.shields.io/badge/USE%20CASE%20MODEL-3%20AKTOR-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/TOTAL-14%20USE%20CASE-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/RELASI-INCLUDE-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/TOTAL-13%20USE%20CASE-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SYSTEM-DIGITAL%20TWIN-7C3AED?style=flat-square"/>
 
 <br/>
 
@@ -49,108 +48,82 @@ Terdapat tiga aktor utama yang berinteraksi dengan sistem, yaitu **Admin / Penge
 
 | Notasi UML | Keterangan |
 |:---:|:---|
-| Garis Lurus (`—`) | Asosiasi antara aktor dengan use case yang dapat diakses |
-| Garis Putus-Putus (`<<include>>`) | Use case utama selalu memanggil proses pembaruan status dan penyimpanan data |
-| Kotak Sistem | Batas ruang lingkup fungsional aplikasi **Smart Parking Digital Twin** |
+| Aktor | Peran pengguna yang berinteraksi dengan sistem |
+| Oval Use Case | Fungsi atau layanan yang disediakan sistem |
+| Garis Asosiasi | Hubungan interaksi antara aktor dan use case |
+| Kotak Sistem | Batas ruang lingkup sistem **Smart Parking Digital Twin** |
 
 </div>
 
 ## ◈ 3. Identifikasi Aktor & Hak Akses
 
-Tiga aktor memiliki hubungan langsung dengan sistem sesuai peran dan tanggung jawab masing-masing dalam pemantauan maupun simulasi parkir.
-
 ### <img src="https://img.shields.io/badge/01-ADMIN%20%2F%20PENGELOLA-2563EB?style=flat-square"/>
 
-Admin / Pengelola bertanggung jawab mengatur konfigurasi area dan slot parkir, mengelola akun pengguna, memantau okupansi serta laporan riwayat, dan mereset data simulasi.
+Mengelola konfigurasi area dan slot, mengelola akun pengguna, memantau laporan/riwayat, serta mereset data simulasi.
 
-**Use Case yang Diakses:**
-- Login ke Sistem (`UC1`).
-- Melihat Dashboard & Okupansi (`UC3`) dan Melihat Denah Slot `P01–P10` (`UC4`).
-- Melihat Riwayat & Laporan (`UC5`).
-- Mengelola Data Area & Slot (`UC11`).
-- Mengelola Akun Pengguna (`UC12`).
-- Reset Data Simulasi (`UC13`).
+* **Akses:** `UC1` (Login ke Sistem), `UC3` (Melihat Dashboard & Okupansi), `UC4` (Melihat Denah Slot `P01–P10`), `UC5` (Melihat Riwayat & Laporan), `UC11` (Mengelola Data Area & Slot), `UC12` (Mengelola Akun Pengguna), dan `UC13` (Reset Data Simulasi).
 
 ### <img src="https://img.shields.io/badge/02-PETUGAS%20PARKIR-0891B2?style=flat-square"/>
 
-Petugas Parkir berperan menjalankan operasional simulasi kendaraan masuk dan keluar serta mengubah status slot secara manual sesuai kondisi simulasi.
+Menjalankan simulasi kendaraan masuk dan keluar serta mengubah status slot secara manual.
 
-**Use Case yang Diakses:**
-- Login ke Sistem (`UC1`).
-- Melihat Dashboard & Okupansi (`UC3`) dan Melihat Denah Slot `P01–P10` (`UC4`).
-- Melihat Riwayat & Laporan (`UC5`).
-- Simulasi Kendaraan Masuk (`UC8`).
-- Simulasi Kendaraan Keluar (`UC9`).
-- Mengubah Status Slot Manual: Tersedia / Terisi / Tidak Aktif (`UC10`).
+* **Akses:** `UC1` (Login ke Sistem), `UC3` (Melihat Dashboard & Okupansi), `UC4` (Melihat Denah Slot `P01–P10`), `UC5` (Melihat Riwayat & Laporan), `UC8` (Simulasi Kendaraan Masuk), `UC9` (Simulasi Kendaraan Keluar), dan `UC10` (Mengubah Status Slot Manual: *Tersedia / Terisi / Tidak Aktif*).
 
 ### <img src="https://img.shields.io/badge/03-PENGGUNA%20PARKIR-7C3AED?style=flat-square"/>
 
-Pengguna Parkir memanfaatkan sistem untuk mendaftar/masuk, memantau ketersediaan slot melalui dashboard dan denah, mencari rekomendasi slot, serta melakukan pengecekan dan pemesanan slot.
+Mendaftar/masuk ke sistem, memantau dashboard dan denah, mencari rekomendasi slot, serta mengecek dan memesan slot.
 
-**Use Case yang Diakses:**
-- Login ke Sistem (`UC1`) dan Registrasi Akun (`UC2`).
-- Melihat Dashboard & Okupansi (`UC3`) dan Melihat Denah Slot `P01–P10` (`UC4`).
-- Mencari & Melihat Rekomendasi Slot (`UC6`).
-- Cek & Pesan Slot Parkir (`UC7`).
+* **Akses:** `UC1` (Login ke Sistem), `UC2` (Registrasi Akun), `UC3` (Melihat Dashboard & Okupansi), `UC4` (Melihat Denah Slot `P01–P10`), `UC6` (Mencari & Melihat Rekomendasi Slot), dan `UC7` (Cek & Pesan Slot Parkir).
 
 ## ◈ 4. Daftar & Deskripsi Use Case
 
 | ID | Nama Use Case | Aktor | Deskripsi |
 |:---|:---|:---|:---|
-| UC1 | Login ke Sistem | Admin, Petugas, Pengguna | Masuk ke sistem sesuai peran masing-masing |
-| UC2 | Registrasi Akun | Pengguna | Mendaftarkan akun baru untuk mengakses fitur pengguna |
-| UC3 | Melihat Dashboard & Okupansi | Admin, Petugas, Pengguna | Melihat ringkasan total 10 slot, slot Tersedia, Terisi, Tidak Aktif, dan persentase okupansi |
-| UC4 | Melihat Denah Slot (P01–P10) | Admin, Petugas, Pengguna | Melihat visualisasi denah 2D Zona A dan Zona B beserta status tiap slot |
-| UC5 | Melihat Riwayat & Laporan | Admin, Petugas | Melihat catatan log perubahan status slot dan aktivitas kendaraan |
-| UC6 | Mencari & Melihat Rekomendasi Slot | Pengguna | Mencari slot kosong dan melihat rekomendasi posisi slot terbaik |
+| UC1 | Login ke Sistem | Admin, Petugas, Pengguna | Masuk ke sistem menggunakan akun terdaftar |
+| UC2 | Registrasi Akun | Pengguna | Mendaftarkan akun baru untuk pengguna area parkir |
+| UC3 | Melihat Dashboard & Okupansi | Admin, Petugas, Pengguna | Melihat total slot, jumlah slot Tersedia, Terisi, Tidak Aktif, dan okupansi |
+| UC4 | Melihat Denah Slot (P01–P10) | Admin, Petugas, Pengguna | Melihat denah digital Zona A (`P01–P05`) dan Zona B (`P06–P10`) beserta status tiap slot |
+| UC5 | Melihat Riwayat & Laporan | Admin, Petugas | Melihat catatan log perubahan status slot dan aktivitas simulasi |
+| UC6 | Mencari & Melihat Rekomendasi Slot | Pengguna | Mencari slot kosong dan melihat rekomendasi slot yang tersedia |
 | UC7 | Cek & Pesan Slot Parkir | Pengguna | Memeriksa ketersediaan slot kosong dan melakukan pemesanan slot |
-| UC8 | Simulasi Kendaraan Masuk | Petugas | Mensimulasikan kendaraan masuk ke slot yang berstatus **Tersedia** |
-| UC9 | Simulasi Kendaraan Keluar | Petugas | Mensimulasikan kendaraan keluar dari slot yang berstatus **Terisi** |
-| UC10 | Mengubah Status Slot Manual | Petugas | Mengubah status slot secara manual menjadi **Tersedia**, **Terisi**, atau **Tidak Aktif** |
-| UC11 | Mengelola Data Area & Slot | Admin | Mengatur data zona dan konfigurasi slot pada Zona A (`P01–P05`) dan Zona B (`P06–P10`) |
+| UC8 | Simulasi Kendaraan Masuk | Petugas | Mensimulasikan kendaraan masuk ke slot berstatus **Tersedia** |
+| UC9 | Simulasi Kendaraan Keluar | Petugas | Mensimulasikan kendaraan keluar dari slot berstatus **Terisi** |
+| UC10 | Mengubah Status Slot Manual | Petugas | Mengubah status slot secara manual ke **Tersedia**, **Terisi**, atau **Tidak Aktif** |
+| UC11 | Mengelola Data Area & Slot | Admin | Mengatur konfigurasi area dan data slot pada Zona A dan Zona B |
 | UC12 | Mengelola Akun Pengguna | Admin | Mengelola data akun Petugas dan Pengguna pada sistem |
-| UC13 | Reset Data Simulasi | Admin | Mengembalikan seluruh status slot dan riwayat simulasi ke kondisi awal |
-| UC14 | Memperbarui Status Slot & Menyimpan ke LocalStorage | Sistem *(Internal)* | Memperbarui status slot pada tampilan dan menyimpan data simulasi ke *Browser LocalStorage* |
+| UC13 | Reset Data Simulasi | Admin | Mengembalikan data simulasi slot dan riwayat ke kondisi awal |
 
-## ◈ 5. Mekanisme Relasi Include (`<<include>>`)
-
-Relasi `<<include>>` menunjukkan bahwa proses pada `UC14` **selalu dijalankan** setiap kali salah satu *use case* pengubah data dieksekusi:
+## ◈ 5. Skenario Ringkas Use Case Utama
 
 <details>
-<summary><b>01 — Cek & Pesan Slot Parkir (UC7)</b></summary>
+<summary><b>UC7 — Cek & Pesan Slot Parkir (Pengguna Parkir)</b></summary>
 
-- **Memanggil:** `UC14` (Memperbarui Status Slot & Menyimpan ke LocalStorage).
-- **Penjelasan:** Saat pengguna berhasil memesan slot yang tersedia, status slot otomatis diperbarui dan disimpan ke *LocalStorage* browser beserta log riwayatnya.
+* **Kondisi Awal:** Pengguna sudah login (`UC1`) dan membuka dashboard/denah (`UC3`, `UC4`).
+* **Alur:** Pengguna mengecek ketersediaan slot kosong → melihat rekomendasi slot (`UC6`) → memilih slot dan mengonfirmasi pemesanan → sistem memperbarui status slot dan menyimpannya ke *LocalStorage*.
+* **Alternatif:** Jika tidak ada slot berstatus **Tersedia**, sistem menampilkan notifikasi parkir penuh.
 
 </details>
 
 <details>
-<summary><b>02 — Simulasi Kendaraan Masuk & Keluar (UC8 & UC9)</b></summary>
+<summary><b>UC8 & UC9 — Simulasi Kendaraan Masuk & Keluar (Petugas Parkir)</b></summary>
 
-- **Memanggil:** `UC14` (Memperbarui Status Slot & Menyimpan ke LocalStorage).
-- **Penjelasan:** Simulasi kendaraan masuk mengubah status slot menjadi **Terisi**, sedangkan kendaraan keluar mengubahnya menjadi **Tersedia**, lalu menyimpannya ke *LocalStorage*.
+* **Kondisi Awal:** Petugas sudah login (`UC1`).
+* **Alur Masuk (`UC8`):** Petugas memilih slot **Tersedia** → menjalankan simulasi masuk → status slot menjadi **Terisi**, riwayat tercatat, dan data tersimpan di *LocalStorage*.
+* **Alur Keluar (`UC9`):** Petugas memilih slot **Terisi** → menjalankan simulasi keluar → status slot menjadi **Tersedia**, riwayat tercatat, dan data tersimpan di *LocalStorage*.
 
 </details>
 
 <details>
-<summary><b>03 — Ubah Status Manual & Reset Simulasi (UC10 & UC13)</b></summary>
+<summary><b>UC10 & UC13 — Ubah Status Manual & Reset Data Simulasi</b></summary>
 
-- **Memanggil:** `UC14` (Memperbarui Status Slot & Menyimpan ke LocalStorage).
-- **Penjelasan:** Perubahan status manual (*Tersedia / Terisi / Tidak Aktif*) oleh petugas maupun *reset* data simulasi oleh admin langsung disinkronkan ke *LocalStorage* agar data tetap konsisten.
+* **Ubah Status Manual (`UC10`):** Petugas mengubah status slot ke **Tersedia**, **Terisi**, atau **Tidak Aktif** sesuai kebutuhan simulasi.
+* **Reset Data Simulasi (`UC13`):** Admin mengembalikan seluruh data simulasi slot dan riwayat ke kondisi awal.
 
 </details>
 
-## ◈ 6. Skenario Use Case Utama
+## ◈ 6. Kesimpulan
 
-| Skenario | Aktor | Kondisi Awal | Alur Singkat & Hasil |
-|:---|:---|:---|:---|
-| Simulasi Kendaraan Masuk (`UC8`) | Petugas Parkir | Slot berstatus **Tersedia** | Petugas memilih slot kosong → input data simulasi → status berubah **Terisi**, okupansi naik, dan tersimpan di *LocalStorage* (`UC14`) |
-| Simulasi Kendaraan Keluar (`UC9`) | Petugas Parkir | Slot berstatus **Terisi** | Petugas memilih slot terisi → jalankan keluar → status kembali **Tersedia**, slot kosong bertambah, dan log tercatat (`UC14`) |
-| Cek & Pesan Slot (`UC7`) | Pengguna Parkir | Terdapat slot **Tersedia** | Pengguna mengecek ketersediaan → memilih rekomendasi slot → konfirmasi pesan → status slot diperbarui dan tersimpan (`UC14`) |
-
-## ◈ 7. Kesimpulan
-
-Berdasarkan Diagram Use Case, sistem **Smart Parking Digital Twin** membagi hak akses secara terstruktur kepada **Admin / Pengelola**, **Petugas Parkir**, dan **Pengguna Parkir** tanpa memerlukan perangkat keras IoT fisik. Seluruh aktor dapat memantau dashboard dan denah 10 slot (`P01–P10`) dengan status **Tersedia**, **Terisi**, dan **Tidak Aktif**, sementara setiap aksi yang mengubah kondisi slot selalu diproses melalui `UC14` untuk memperbarui tampilan dan menyimpannya ke *Browser LocalStorage*.
+Diagram Use Case ini memetakan hak akses dan fungsi sistem **Smart Parking Digital Twin** untuk **Admin / Pengelola**, **Petugas Parkir**, dan **Pengguna Parkir** secara selaras dengan **Diagram Konteks (01)** serta materi pemodelan UML[cite: 10]. Seluruh perubahan status slot (`Tersedia`, `Terisi`, `Tidak Aktif`) pada 10 slot (`P01–P10`) diproses pada aplikasi web simulasi tanpa IoT dan tersimpan pada *Browser LocalStorage*.
 
 ---
 
