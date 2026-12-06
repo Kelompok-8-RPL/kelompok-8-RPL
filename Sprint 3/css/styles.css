@@ -2092,155 +2092,312 @@ select {
   }
 }
 
-/* =====================================
-   SMART PARKING - CYBER CITY ULTIMATE 3.0
-===================================== */
+/* =================================================
+   SMART PARKING - NEON GALAXY ULTIMATE
+   Premium Cyber City Theme
+================================================= */
 
 :root {
-    --ultimate-cyan: #00f5ff;
-    --ultimate-purple: #a855f7;
-    --ultimate-pink: #ff36b8;
-    --ultimate-blue: #4263ff;
+  --bg-deep: #080718;
+  --bg-panel: #100d27;
+  --bg-card: #191536;
+  --bg-card-hover: #25204a;
+
+  --cyan: #00eaff;
+  --pink: #ff3cac;
+  --purple: #a855f7;
+  --yellow: #ffe66d;
+
+  --border-subtle: rgba(0,234,255,.23);
+  --border-soft: rgba(190,150,255,.16);
+  --bg-glass: rgba(20,16,48,.82);
 }
 
-/* BACKGROUND GALAXY */
+/* BACKGROUND */
+html,
 body {
-    background:
-        radial-gradient(circle at 10% 20%, rgba(120,50,255,.2), transparent 30%),
-        radial-gradient(circle at 90% 15%, rgba(0,220,255,.15), transparent 30%),
-        radial-gradient(circle at 50% 100%, rgba(255,40,160,.13), transparent 35%),
-        #070713 !important;
-    background-attachment: fixed !important;
+  background-color: #080718 !important;
+  background-image:
+    radial-gradient(ellipse at 10% 15%, rgba(168,85,247,.22), transparent 35%),
+    radial-gradient(ellipse at 90% 15%, rgba(0,234,255,.16), transparent 35%),
+    radial-gradient(ellipse at 50% 100%, rgba(255,60,172,.13), transparent 40%) !important;
+  background-attachment: fixed;
 }
 
-/* NEON BORDER ANIMATION */
-.kpi-card,
+/* CYBER GRID */
+.cyber-bg {
+  background: linear-gradient(135deg,#080718,#100c2b,#170e30) !important;
+}
+
+.cyber-grid {
+  background-image:
+    linear-gradient(rgba(0,234,255,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(0,234,255,.055) 1px,transparent 1px) !important;
+  background-size: 38px 38px !important;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: linear-gradient(
+    180deg,
+    rgba(20,14,48,.98),
+    rgba(8,8,25,.98)
+  ) !important;
+  border-right: 1px solid rgba(0,234,255,.25) !important;
+  box-shadow: 8px 0 35px rgba(100,40,255,.12);
+}
+
+.brand-logo {
+  filter: drop-shadow(0 0 12px #00eaff) !important;
+}
+
+.brand-tag,
+.panel-kicker {
+  color: #00eaff !important;
+}
+
+/* MENU */
+.nav-item {
+  border-radius: 13px !important;
+  transition: all .3s ease !important;
+}
+
+.nav-item:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(168,85,247,.22),
+    rgba(0,234,255,.12)
+  ) !important;
+  color: white !important;
+  transform: translateX(5px);
+}
+
+.nav-item.active {
+  background: linear-gradient(
+    100deg,
+    rgba(168,85,247,.25),
+    rgba(0,234,255,.13)
+  ) !important;
+  border: 1px solid rgba(0,234,255,.55) !important;
+  box-shadow: 0 0 20px rgba(0,234,255,.13);
+}
+
+.nav-item.active svg {
+  color: #00eaff !important;
+}
+
+/* TOPBAR */
+.topbar {
+  background: rgba(10,8,30,.88) !important;
+  backdrop-filter: blur(22px);
+  border-bottom: 1px solid rgba(168,85,247,.28) !important;
+}
+
+/* BANNER */
+.actor-banner {
+  background: linear-gradient(
+    110deg,
+    rgba(0,234,255,.10),
+    rgba(168,85,247,.16),
+    rgba(255,60,172,.09)
+  ) !important;
+  border: 1px solid rgba(0,234,255,.3) !important;
+  border-radius: 17px !important;
+  box-shadow: 0 8px 30px rgba(0,0,0,.15);
+}
+
+/* PANELS */
 .panel {
-    border: 1px solid rgba(0,245,255,.25) !important;
-    position: relative;
-    isolation: isolate;
-    transition: .4s ease;
+  background: linear-gradient(
+    145deg,
+    rgba(28,22,65,.94),
+    rgba(12,13,38,.94)
+  ) !important;
+  border: 1px solid rgba(168,85,247,.3) !important;
+  border-radius: 20px !important;
+  box-shadow:
+    0 12px 35px rgba(0,0,0,.25),
+    inset 0 1px 0 rgba(255,255,255,.04);
+  backdrop-filter: blur(20px);
+  transition: .35s ease;
 }
 
-.kpi-card:hover,
 .panel:hover {
-    border-color: var(--ultimate-cyan) !important;
-    box-shadow:
-        0 0 12px rgba(0,245,255,.25),
-        0 0 35px rgba(168,85,247,.2),
-        inset 0 0 18px rgba(0,245,255,.04);
+  border-color: rgba(0,234,255,.65) !important;
+  box-shadow: 0 0 25px rgba(168,85,247,.16);
 }
 
-/* HOLOGRAM GLOW */
-.kpi-card::after,
-.panel::after {
-    content: "";
-    position: absolute;
-    top: -100%;
-    left: -50%;
-    width: 200%;
-    height: 200%;
-    pointer-events: none;
-    background: linear-gradient(
-        125deg,
-        transparent 42%,
-        rgba(0,245,255,.045) 50%,
-        transparent 58%
-    );
-    transform: rotate(15deg);
-    transition: .7s ease;
+/* STATISTIC CARDS */
+.kpi-card {
+  background: linear-gradient(
+    145deg,
+    rgba(34,25,78,.96),
+    rgba(12,17,45,.97)
+  ) !important;
+  border: 1px solid rgba(168,85,247,.32) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+  transition: transform .35s ease, box-shadow .35s ease;
 }
 
-.kpi-card:hover::after,
-.panel:hover::after {
-    top: 100%;
+.kpi-card::before {
+  height: 3px !important;
+  background: linear-gradient(
+    90deg,
+    #00eaff,
+    #a855f7,
+    #ff3cac
+  ) !important;
+  opacity: 1 !important;
 }
 
-/* NEON TEXT */
-h2, h3 {
-    text-shadow:
-        0 0 8px rgba(0,245,255,.25),
-        0 0 20px rgba(168,85,247,.15);
+.kpi-card:hover {
+  transform: translateY(-7px) !important;
+  border-color: #00eaff !important;
+  box-shadow:
+    0 0 18px rgba(0,234,255,.18),
+    0 12px 35px rgba(168,85,247,.18);
 }
 
-/* FUTURISTIC MENU */
-.sidebar a:hover,
-.sidebar button:hover {
-    background: linear-gradient(
-        100deg,
-        rgba(168,85,247,.25),
-        rgba(0,245,255,.15)
-    ) !important;
-    border-left: 3px solid var(--ultimate-cyan);
-    box-shadow: 0 0 18px rgba(0,245,255,.12);
+.kpi-value {
+  text-shadow: 0 0 16px rgba(0,234,255,.2);
 }
 
-/* SLOT PARKIR */
-.parking-slot {
-    position: relative;
-    transition: .35s ease !important;
-    border-radius: 16px !important;
+/* PARKING SLOTS */
+.slot-card {
+  border-radius: 17px !important;
+  background: linear-gradient(
+    150deg,
+    rgba(25,23,62,.96),
+    rgba(10,15,35,.96)
+  ) !important;
+  transition: all .35s ease !important;
 }
 
-.parking-slot:hover {
-    transform: translateY(-5px) scale(1.04);
-    box-shadow:
-        0 0 15px rgba(0,245,255,.3),
-        0 0 28px rgba(168,85,247,.2);
+.slot-card:hover {
+  transform: translateY(-6px) scale(1.025) !important;
+  box-shadow: 0 0 24px rgba(0,234,255,.2);
 }
 
-/* AVAILABLE SLOT */
-.parking-slot.available {
-    box-shadow: inset 0 0 15px rgba(0,255,160,.08);
+.slot-card.status-available {
+  border-color: #00ffa3 !important;
+  box-shadow: inset 0 0 20px rgba(0,255,163,.08);
 }
 
-/* OCCUPIED SLOT */
-.parking-slot.occupied {
-    box-shadow: inset 0 0 15px rgba(255,54,184,.12);
+.slot-card.status-available:hover {
+  box-shadow: 0 0 25px rgba(0,255,163,.25);
 }
 
-/* INPUT FUTURISTIC */
+.slot-card.status-occupied {
+  border-color: #ff3cac !important;
+  box-shadow: inset 0 0 20px rgba(255,60,172,.09);
+}
+
+.slot-card.status-occupied:hover {
+  box-shadow: 0 0 25px rgba(255,60,172,.25);
+}
+
+.slot-card.status-inactive {
+  border-color: #8b8ca8 !important;
+}
+
+/* BUTTONS */
+button,
+.btn {
+  transition: all .3s ease !important;
+  border-radius: 12px;
+}
+
+button:hover,
+.btn:hover {
+  filter: brightness(1.15);
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(0,234,255,.2);
+}
+
+/* INPUT */
+input,
+select,
+textarea {
+  background-color: #11102d !important;
+  color: #fff !important;
+  border-color: rgba(168,85,247,.4) !important;
+  border-radius: 11px !important;
+}
+
 input:focus,
 select:focus,
 textarea:focus {
-    border-color: var(--ultimate-cyan) !important;
-    box-shadow:
-        0 0 8px rgba(0,245,255,.3),
-        0 0 18px rgba(168,85,247,.15) !important;
+  border-color: #00eaff !important;
+  box-shadow: 0 0 14px rgba(0,234,255,.2) !important;
+  outline: none;
 }
 
-/* PREMIUM SCROLLBAR */
+/* HEADINGS */
+.topbar-title,
+.panel-title,
+.brand-title {
+  color: #fff !important;
+  text-shadow: 0 0 15px rgba(168,85,247,.18);
+}
+
+/* STATUS BADGES */
+.actor-badge {
+  background: rgba(0,234,255,.13) !important;
+  border-color: rgba(0,234,255,.45) !important;
+  color: #00eaff !important;
+}
+
+.nav-badge {
+  background: rgba(168,85,247,.18) !important;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09081b;
+}
+
 ::-webkit-scrollbar-thumb {
-    background: linear-gradient(
-        180deg,
-        var(--ultimate-cyan),
-        var(--ultimate-purple),
-        var(--ultimate-pink)
-    ) !important;
-    border-radius: 20px;
+  background: linear-gradient(
+    #00eaff,
+    #a855f7,
+    #ff3cac
+  );
+  border-radius: 20px;
 }
 
-/* GLOW ANIMATION */
-@keyframes ultimateGlow {
-    0%, 100% {
-        filter: drop-shadow(0 0 2px rgba(0,245,255,.1));
-    }
-    50% {
-        filter: drop-shadow(0 0 7px rgba(168,85,247,.35));
-    }
+/* ANIMATION */
+@keyframes galaxyGlow {
+  0%,100% {
+    box-shadow: 0 0 8px rgba(0,234,255,.08);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(168,85,247,.2);
+  }
 }
 
-.kpi-card {
-    animation: ultimateGlow 4s ease-in-out infinite;
+.brand-logo {
+  animation: galaxyGlow 4s ease-in-out infinite;
 }
 
-/* ACCESSIBILITY */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
+/* RESPONSIVE */
+@media(max-width:768px) {
+  .panel,
+  .kpi-card {
+    border-radius: 15px !important;
+  }
 }
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+
