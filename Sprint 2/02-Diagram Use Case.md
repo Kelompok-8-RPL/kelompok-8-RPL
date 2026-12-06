@@ -18,17 +18,25 @@
 
 # DIAGRAM ACTIVITY
 
-*Gambaran alur kerja operasional, logika validasi, dan transisi status sistem Smart Parking Digital Twin.*
+*Gambaran alur kerja operasional, validasi kondisi, dan transisi status pada Smart Parking Digital Twin.*
 
 </div>
 
-## ◈ 1. Deskripsi Diagram
+## ◈ 1. Deskripsi & Panduan Membaca Diagram
 
-Diagram Activity menjelaskan urutan langkah proses, percabangan keputusan (*decision*), serta perpindahan status di dalam sistem **Smart Parking Digital Twin** berbasis web tanpa perangkat keras IoT fisik. Seluruh validasi status slot (`P01–P10` pada Zona A & Zona B), pembaruan okupansi, pencatatan riwayat, dan penyimpanan data dijalankan pada sisi klien (*Browser LocalStorage*).
+**Activity Diagram** digunakan untuk menggambarkan urutan aktivitas (*workflow*), percabangan keputusan (*decision node*), dan perubahan status objek di dalam sistem **Smart Parking Digital Twin**.
 
-Untuk menjaga kejelasan alur kerja, diagram ini menyajikan dua alur utama yang terhubung langsung dengan **Use Case Diagram (02)**:
-1. **Alur Simulasi Kendaraan Masuk & Keluar** (`UC01`, `UC03–UC08`, `UC13–UC14`)
-2. **Alur Cek Ketersediaan & Pemesanan Slot** (`UC01`, `UC03–UC04`, `UC13–UC15`)
+### Konteks Sistem Simulasi Tanpa IoT
+Sistem ini dirancang sebagai aplikasi simulasi dan pemantauan area parkir berbasis web **tanpa perangkat keras sensor IoT fisik**. Seluruh data 10 slot parkir (`P01–P10` pada Zona A & Zona B), perhitungan tingkat okupansi, pencatatan riwayat aktivitas, dan penyimpanan data dikelola di sisi klien menggunakan *Browser LocalStorage*.
+
+### Cara Membaca Notasi pada Diagram
+* **Jalur / Swimlane (`PETUGAS PARKIR`, `SMART PARKING DIGITAL TWIN`, `PENGGUNA AREA PARKIR`, `PROSES PEMESANAN`):** Menunjukkan pihak atau komponen sistem yang bertanggung jawab atas aktivitas di dalam kolom/area tersebut.
+* **Persegi Panjang Sudut Tumpul:** Aktivitas atau langkah proses yang dijalankan.
+* **Belah Ketupat (`{...}`):** Titik percabangan logika (*decision*) berdasarkan kondisi data atau validasi status slot.
+* **Silinder / Penyimpanan:** Operasi baca atau tulis data pada *Browser LocalStorage*.
+* **Lingkaran Titik (`●` / `◉`):** Titik awal (*start*) dan titik akhir (*end*) dari alur aktivitas.
+
+---
 
 ## ◈ 2. Visualisasi Activity Diagram: Simulasi Kendaraan Masuk & Keluar
 
