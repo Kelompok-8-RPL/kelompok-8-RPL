@@ -14,37 +14,28 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/02-USE%20CASE-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/01-SYSTEM%20CONTEXT-2563EB?style=for-the-badge"/>
 
-# DIAGRAM USE CASE
+# DIAGRAM KONTEKS
 
-*Gambaran kebutuhan fungsional sistem, hak akses aktor, dan relasi proses pada Smart Parking Digital Twin.*
+*Gambaran batasan sistem dan pertukaran informasi antara sistem dengan entitas eksternal.*
 
 </div>
 
-## ◈ 1. Deskripsi & Panduan Membaca Diagram
+## ◈ 1. Deskripsi Sistem
 
-**Diagram Use Case** menggambarkan fungsi-fungsi utama (*use case*) yang disediakan oleh sistem **Smart Parking Digital Twin** serta aktor mana saja yang dapat mengaksesnya.
+Diagram Konteks merupakan gambaran umum tingkat tinggi (DFD Level 0) yang mendefinisikan batas sistem **Smart Parking Digital Twin** serta hubungan pertukaran data antara sistem dengan entitas eksternal yang berinteraksi dengannya.
 
-### Konteks Sistem Simulasi Tanpa IoT
-Sistem ini dirancang sebagai aplikasi pemantauan dan simulasi area parkir berbasis web **tanpa sensor IoT fisik**. Data simulasi mencakup **10 slot parkir** (`P01–P10` pada Zona A dan Zona B) dengan tiga status (`Tersedia`, `Terisi`, dan `Tidak Aktif`), serta disimpan secara lokal di sisi klien menggunakan *Browser LocalStorage*.
+Sistem ini dirancang sebagai aplikasi simulasi dan pemantauan area parkir berbasis web **tanpa perangkat keras sensor IoT fisik**. Seluruh pembaruan status slot, simulasi pergerakan kendaraan masuk/keluar, preset skenario, pengecekan dan pemesanan slot, hingga pencatatan log riwayat aktivitas dikelola melalui antarmuka web dan disimpan pada *Browser LocalStorage* di sisi klien.
 
-### Cara Membaca Notasi pada Diagram
-* **Aktor (Kotak di luar batas sistem):** Pihak yang berinteraksi dengan sistem (**Admin / Pengelola Parkir**, **Petugas Parkir**, dan **Pengguna Area Parkir**).
-* **Batas Sistem (`SMART PARKING DIGITAL TWIN`):** Menunjukkan ruang lingkup fitur dan proses yang berada di dalam aplikasi web.
-* **Use Case (Bentuk Oval / Kapsul):** Menunjukkan fungsi atau layanan yang dapat dijalankan oleh aktor atau sistem.
-* **Garis Lurus (`---`):** Menunjukkan aktor terlibat atau berhak menjalankan *use case* tersebut.
-* **Garis Putus-Putus `<<include>>`:** Menunjukkan *use case* utama **selalu** memanggil *use case* lain sebagai bagian wajib dari prosesnya.
+Terdapat tiga entitas eksternal utama yang berinteraksi dengan sistem, yaitu **Admin / Pengelola Parkir**, **Petugas Parkir**, dan **Pengguna Area Parkir**.
 
----
-
-## ◈ 2. Visualisasi Diagram Use Case
+## ◈ 2. Visualisasi Diagram Konteks
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/USE%20CASE%20MODEL-3%20AKTOR-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/TOTAL-15%20USE%20CASE-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/RELASI-INCLUDE-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/CONTEXT%20MODEL-LEVEL%200-0E7490?style=flat-square"/>
+<img src="https://img.shields.io/badge/MAIN%20PROCESS-0-2563EB?style=flat-square"/>
 
 </div>
 
@@ -56,87 +47,18 @@ flowchart LR
     P["PETUGAS PARKIR"]
     U["PENGGUNA AREA PARKIR"]
 
-    subgraph SYS["SMART PARKING DIGITAL TWIN"]
-        direction TB
+    S(("0<br/>SMART PARKING<br/>DIGITAL TWIN"))
 
-        subgraph GK["Akses & Pemantauan Bersama"]
-            UC1(["UC01: Login"])
-            UC2(["UC02: Registrasi"])
-            UC3(["UC03: Lihat dashboard"])
-            UC4(["UC04: Lihat denah slot"])
-        end
+    A -->|"Data pengaturan status slot<br/>Data skenario preset & area<br/>Parameter filter monitoring"| S
+    S -->|"Informasi dashboard & okupansi<br/>Status keseluruhan slot<br/>Log riwayat aktivitas parkir"| A
 
-        subgraph GA["Fitur Admin"]
-            UC9(["UC09: Kelola akun"])
-            UC10(["UC10: Kelola data slot"])
-            UC11(["UC11: Lihat laporan/riwayat"])
-            UC12(["UC12: Reset data simulasi"])
-        end
+    P -->|"Data simulasi kendaraan masuk<br/>Data simulasi kendaraan keluar"| S
+    S -->|"Informasi perubahan status slot<br/>Laporan hasil simulasi kendaraan"| P
 
-        subgraph GP["Fitur Petugas"]
-            UC5(["UC05: Catat kendaraan masuk"])
-            UC6(["UC06: Catat kendaraan keluar"])
-            UC7(["UC07: Ubah status slot manual"])
-            UC8(["UC08: Lihat riwayat parkir"])
-        end
-
-        subgraph GU["Fitur Pengguna"]
-            UC15(["UC15: Cek & pesan slot"])
-        end
-
-        subgraph GS["Proses Sistem"]
-            UC13(["UC13: Perbarui status slot"])
-            UC14(["UC14: Simpan data ke LocalStorage"])
-        end
-    end
-
-    A --- UC1
-    A --- UC3
-    A --- UC4
-    A --- UC9
-    A --- UC10
-    A --- UC11
-    A --- UC12
-
-    P --- UC1
-    P --- UC3
-    P --- UC4
-    P --- UC5
-    P --- UC6
-    P --- UC7
-    P --- UC8
-
-    U --- UC1
-    U --- UC2
-    U --- UC3
-    U --- UC4
-    U --- UC15
-
-    UC5 -.->|"<<include>>"| UC13
-    UC6 -.->|"<<include>>"| UC13
-    UC7 -.->|"<<include>>"| UC13
-    UC15 -.->|"<<include>>"| UC13
-    UC13 -.->|"<<include>>"| UC14
+    U -->|"Kriteria pencarian slot<br/>Data pemesanan (reservasi) slot"| S
+    S -->|"Informasi ketersediaan & rekomendasi<br/>Denah digital & konfirmasi slot"| U
 
     style A fill:#123B66,color:#FFFFFF,stroke:#38BDF8,stroke-width:2px
     style P fill:#172554,color:#FFFFFF,stroke:#818CF8,stroke-width:2px
     style U fill:#312E81,color:#FFFFFF,stroke:#A78BFA,stroke-width:2px
-
-    style SYS fill:#0B1730,color:#FFFFFF,stroke:#22D3EE,stroke-width:3px
-    style GK fill:#0F2744,color:#FFFFFF,stroke:#94A3B8,stroke-dasharray:5 5
-    style GA fill:#0E2A4D,color:#FFFFFF,stroke:#38BDF8,stroke-dasharray:5 5
-    style GP fill:#16224F,color:#FFFFFF,stroke:#818CF8,stroke-dasharray:5 5
-    style GU fill:#251F5C,color:#FFFFFF,stroke:#A78BFA,stroke-dasharray:5 5
-    style GS fill:#06394F,color:#FFFFFF,stroke:#22D3EE,stroke-dasharray:5 5
-
-    classDef ucK fill:#1E3A5F,color:#FFFFFF,stroke:#94A3B8,stroke-width:1px;
-    classDef ucA fill:#075985,color:#FFFFFF,stroke:#38BDF8,stroke-width:1px;
-    classDef ucP fill:#3730A3,color:#FFFFFF,stroke:#818CF8,stroke-width:1px;
-    classDef ucU fill:#5B21B6,color:#FFFFFF,stroke:#A78BFA,stroke-width:1px;
-    classDef ucS fill:#0E7490,color:#FFFFFF,stroke:#22D3EE,stroke-width:1px;
-
-    class UC1,UC2,UC3,UC4 ucK;
-    class UC9,UC10,UC11,UC12 ucA;
-    class UC5,UC6,UC7,UC8 ucP;
-    class UC15 ucU;
-    class UC13,UC14 ucS;
+    style S fill:#075985,color:#FFFFFF,stroke:#22D3EE,stroke-width:4px
