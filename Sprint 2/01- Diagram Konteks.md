@@ -27,9 +27,9 @@
 
 Diagram Konteks merupakan gambaran umum yang menjelaskan hubungan antara sistem **Smart Parking Digital Twin** dengan pihak-pihak yang berinteraksi di luar sistem.
 
-Sistem ini dirancang untuk membantu pemantauan dan simulasi kondisi area parkir melalui website. Melalui sistem tersebut, informasi mengenai ketersediaan slot, kondisi area parkir, serta aktivitas kendaraan dapat ditampilkan secara digital.
+Sistem ini dirancang sebagai website simulasi untuk membantu pemantauan dan pengelolaan kondisi area parkir secara digital. Informasi yang ditampilkan meliputi ketersediaan slot, kondisi area parkir, serta aktivitas kendaraan yang disimulasikan melalui sistem.
 
-Dalam rancangan ini terdapat tiga entitas yang berinteraksi dengan sistem, yaitu Admin/Pengelola Parkir, Petugas Parkir, dan Pengguna Area Parkir. Masing-masing memiliki peran yang berbeda sesuai kebutuhan pengelolaan dan penggunaan sistem.
+Dalam rancangan ini terdapat tiga entitas yang berinteraksi dengan sistem, yaitu Admin/Pengelola Parkir, Petugas Parkir, dan Pengguna Area Parkir. Setiap entitas memiliki peran dan kebutuhan informasi yang berbeda sesuai dengan aktivitasnya.
 
 ## ◈ 2. Visualisasi Diagram Konteks
 
@@ -50,14 +50,14 @@ flowchart LR
 
     S(("0<br/>SMART PARKING<br/>DIGITAL TWIN"))
 
-    A -->|"Pengaturan status slot<br/>Pengelolaan area parkir<br/>Permintaan monitoring"| S
+    A -->|"Pengaturan status slot<br/>Pengaturan kondisi parkir"| S
     S -->|"Dashboard monitoring<br/>Informasi okupansi<br/>Riwayat aktivitas"| A
 
     P -->|"Simulasi kendaraan masuk<br/>Simulasi kendaraan keluar"| S
     S -->|"Informasi status slot<br/>Hasil simulasi parkir"| P
 
     U -->|"Pencarian slot<br/>Permintaan informasi parkir"| S
-    S -->|"Ketersediaan slot<br/>Denah dan rekomendasi parkir"| U
+    S -->|"Ketersediaan slot<br/>Denah digital<br/>Rekomendasi slot"| U
 
     style A fill:#123B66,color:#FFFFFF,stroke:#38BDF8,stroke-width:2px
     style P fill:#172554,color:#FFFFFF,stroke:#818CF8,stroke-width:2px
@@ -67,17 +67,18 @@ flowchart LR
 
 ## ◈ 3. Identifikasi Entitas
 
-Terdapat tiga entitas utama yang memiliki hubungan langsung dengan sistem. Setiap entitas mempunyai tanggung jawab dan kebutuhan informasi yang berbeda.
+Terdapat tiga entitas utama yang memiliki hubungan dengan sistem. Masing-masing entitas mempunyai tanggung jawab dan kebutuhan informasi yang berbeda.
 
 ### <img src="https://img.shields.io/badge/01-ADMIN%20%2F%20PENGELOLA-2563EB?style=flat-square"/>
 
-Admin/Pengelola Parkir merupakan pihak yang bertanggung jawab terhadap pengelolaan dan pemantauan area parkir melalui sistem.
+Admin/Pengelola Parkir merupakan pihak yang bertanggung jawab terhadap pengelolaan dan pemantauan kondisi area parkir melalui sistem.
 
 **Tanggung jawab:**
 - Mengatur status slot parkir.
-- Mengelola informasi area parkir.
+- Mengatur kondisi slot yang tidak aktif.
 - Memantau jumlah slot kosong dan terisi.
 - Melihat dashboard dan riwayat aktivitas parkir.
+- Mengekspor data riwayat aktivitas.
 
 ### <img src="https://img.shields.io/badge/02-PETUGAS%20PARKIR-0891B2?style=flat-square"/>
 
@@ -86,30 +87,31 @@ Petugas Parkir berperan dalam menjalankan simulasi aktivitas kendaraan pada area
 **Tanggung jawab:**
 - Menjalankan simulasi kendaraan masuk.
 - Menjalankan simulasi kendaraan keluar.
-- Memantau perubahan status slot.
-- Melihat hasil simulasi aktivitas parkir.
+- Memantau perubahan status slot parkir.
+- Melihat riwayat aktivitas simulasi.
 
 ### <img src="https://img.shields.io/badge/03-PENGGUNA%20PARKIR-7C3AED?style=flat-square"/>
 
-Pengguna Area Parkir merupakan pihak yang memanfaatkan sistem untuk memperoleh informasi mengenai kondisi tempat parkir.
+Pengguna Area Parkir merupakan pihak yang memanfaatkan sistem untuk memperoleh informasi mengenai kondisi dan ketersediaan tempat parkir.
 
 **Tanggung jawab:**
 - Mencari tempat parkir yang tersedia.
 - Melihat denah digital area parkir.
-- Mengetahui ketersediaan slot.
+- Mengetahui status ketersediaan slot.
 - Melihat rekomendasi tempat parkir.
+
+*Catatan: Pembagian entitas di atas merupakan penggambaran peran dalam rancangan sistem, bukan berarti website sudah memiliki akun dan hak akses berbeda untuk setiap entitas.*
 
 ## ◈ 4. Mekanisme Aliran Data
 
-Aliran data menjelaskan informasi yang dikirimkan oleh setiap entitas kepada sistem dan informasi yang diterima kembali sesuai kebutuhan masing-masing.
+Aliran data menjelaskan informasi yang diberikan oleh setiap entitas kepada sistem dan informasi yang diterima kembali sesuai kebutuhan masing-masing.
 
 <details>
 <summary><b>01 — Admin / Pengelola Parkir</b></summary>
 
 **Data yang diberikan:**
 - Pengaturan status slot parkir.
-- Pengelolaan area parkir.
-- Permintaan monitoring.
+- Pengaturan kondisi slot tidak aktif.
 
 **Informasi yang diterima:**
 - Dashboard monitoring.
@@ -130,6 +132,7 @@ Aliran data menjelaskan informasi yang dikirimkan oleh setiap entitas kepada sis
 - Status slot parkir.
 - Perubahan kondisi tempat parkir.
 - Hasil simulasi kendaraan.
+- Riwayat aktivitas simulasi.
 
 </details>
 
@@ -138,8 +141,7 @@ Aliran data menjelaskan informasi yang dikirimkan oleh setiap entitas kepada sis
 
 **Data yang diberikan:**
 - Permintaan informasi parkir.
-- Pencarian slot tersedia.
-- Permintaan rekomendasi parkir.
+- Pencarian slot berdasarkan kode atau nomor kendaraan.
 
 **Informasi yang diterima:**
 - Informasi ketersediaan slot.
@@ -152,9 +154,9 @@ Aliran data menjelaskan informasi yang dikirimkan oleh setiap entitas kepada sis
 
 | Entitas | Data Masuk ke Sistem | Data Keluar dari Sistem |
 |:---|:---|:---|
-| Admin | Pengaturan dan monitoring | Dashboard dan riwayat aktivitas |
+| Admin/Pengelola | Pengaturan status dan kondisi slot | Dashboard, okupansi, dan riwayat |
 | Petugas | Simulasi kendaraan masuk/keluar | Status slot dan hasil simulasi |
-| Pengguna | Pencarian dan permintaan informasi | Ketersediaan dan denah parkir |
+| Pengguna | Pencarian dan permintaan informasi | Ketersediaan, denah, dan rekomendasi |
 
 ## ◈ 6. Representasi Area Parkir
 
@@ -181,13 +183,13 @@ Smart Parking Digital Twin memiliki area simulasi dengan total **10 slot parkir*
 
 </div>
 
-Setiap slot mempunyai kode tersendiri sehingga kondisi tempat parkir dapat dikenali melalui peta digital sistem.
+Setiap slot mempunyai kode tersendiri, mulai dari P01 hingga P10. Status slot dibagi menjadi tiga kondisi, yaitu **Tersedia, Terisi, dan Tidak Aktif**. Seluruh kondisi tersebut ditampilkan melalui peta digital agar pemantauan area parkir lebih mudah dilakukan.
 
 ## ◈ 7. Kesimpulan
 
-Berdasarkan Diagram Konteks, Smart Parking Digital Twin berfungsi sebagai pusat pengelolaan informasi dan simulasi area parkir. Admin/Pengelola bertugas mengatur serta memantau sistem, Petugas menjalankan simulasi kendaraan, sedangkan Pengguna memperoleh informasi mengenai ketersediaan tempat parkir.
+Berdasarkan Diagram Konteks, Smart Parking Digital Twin berfungsi sebagai pusat pengelolaan informasi dan simulasi area parkir. Admin/Pengelola bertugas mengatur serta memantau kondisi slot, Petugas menjalankan simulasi aktivitas kendaraan, sedangkan Pengguna memperoleh informasi mengenai ketersediaan tempat parkir.
 
-Hubungan antara ketiga entitas tersebut menggambarkan proses pertukaran data yang mendukung pemantauan dan pengelolaan area parkir secara digital.
+Pertukaran data antara ketiga entitas tersebut mendukung proses pemantauan dan simulasi area parkir secara digital melalui website. Dengan adanya sistem ini, kondisi setiap slot dapat ditampilkan dan diperbarui sesuai aktivitas simulasi yang dilakukan.
 
 ---
 
