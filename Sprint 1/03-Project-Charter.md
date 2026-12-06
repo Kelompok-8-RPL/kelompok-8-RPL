@@ -267,8 +267,8 @@ Setiap anggota diharapkan memahami tujuan, ruang lingkup, tanggung jawab, serta 
 
 | AUTHORIZATION | INFORMATION |
 |:---|:---|
-| Ketua Kelompok | [Akbar Pratenta] |
-| Dosen Pengampu | [Cut ALna Fadhilla, M.Sc.] |
+| Ketua Kelompok | Akbar Pratenta |
+| Dosen Pengampu | Cut ALna Fadhilla, M.Sc. |
 | Project Team | Kelompok 8 |
 | Project Name | Smart Parking Digital Twin |
 
