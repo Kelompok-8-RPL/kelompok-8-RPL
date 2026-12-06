@@ -41,28 +41,31 @@ Dalam rancangan ini terdapat tiga entitas yang berinteraksi dengan sistem, yaitu
 </div>
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#102B4C","primaryTextColor":"#FFFFFF","primaryBorderColor":"#38BDF8","lineColor":"#38BDF8","secondaryColor":"#172554","tertiaryColor":"#312E81","fontFamily":"Arial"}}}%%
 flowchart LR
 
-    A["ADMIN / PENGELOLA PARKIR"]
-    P["PETUGAS PARKIR"]
-    U["PENGGUNA AREA PARKIR"]
+    subgraph ENTITAS["ENTITAS EKSTERNAL"]
+        direction TB
+        A["ADMIN / PENGELOLA"]
+        P["PETUGAS PARKIR"]
+        U["PENGGUNA PARKIR"]
+    end
 
     S(("0<br/>SMART PARKING<br/>DIGITAL TWIN"))
 
-    A -->|"Pengaturan status slot<br/>Pengaturan kondisi parkir"| S
-    S -->|"Dashboard monitoring<br/>Informasi okupansi<br/>Riwayat aktivitas"| A
+    A -->|"Pengaturan status slot"| S
+    S -->|"Dashboard dan riwayat"| A
 
-    P -->|"Simulasi kendaraan masuk<br/>Simulasi kendaraan keluar"| S
-    S -->|"Informasi status slot<br/>Hasil simulasi parkir"| P
+    P -->|"Simulasi kendaraan masuk / keluar"| S
+    S -->|"Status slot dan hasil simulasi"| P
 
-    U -->|"Pencarian slot<br/>Permintaan informasi parkir"| S
-    S -->|"Ketersediaan slot<br/>Denah digital<br/>Rekomendasi slot"| U
+    U -->|"Pencarian slot parkir"| S
+    S -->|"Ketersediaan dan rekomendasi"| U
 
-    style A fill:#123B66,color:#FFFFFF,stroke:#38BDF8,stroke-width:2px
-    style P fill:#172554,color:#FFFFFF,stroke:#818CF8,stroke-width:2px
-    style U fill:#312E81,color:#FFFFFF,stroke:#A78BFA,stroke-width:2px
-    style S fill:#075985,color:#FFFFFF,stroke:#22D3EE,stroke-width:4px
+    style ENTITAS fill:#0B1426,stroke:#2563EB,color:#FFFFFF
+    style A fill:#123B66,stroke:#38BDF8,color:#FFFFFF
+    style P fill:#172554,stroke:#818CF8,color:#FFFFFF
+    style U fill:#312E81,stroke:#A78BFA,color:#FFFFFF
+    style S fill:#075985,stroke:#22D3EE,color:#FFFFFF,stroke-width:3px
 ```
 
 ## ◈ 3. Identifikasi Entitas
