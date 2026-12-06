@@ -1,91 +1,88 @@
 <div align="center">
 
-# 🚗 SMART PARKING DIGITAL TWIN
+# ⚡ SPRINT 01
 
-### SPRINT 01 | TEAM PROFILE
+### SMART PARKING DIGITAL TWIN
+**Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin**
 
-**MEET THE TEAM BEHIND THE INNOVATION**
-
-<img src="https://img.shields.io/badge/TEAM-08-2563EB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-0891B2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PHASE-PLANNING-16A34A?style=for-the-badge" />
-
-*Building a Smarter Parking Experience Through Digital Technology.*
+![Sprint](https://img.shields.io/badge/SPRINT-01-2563EB?style=for-the-badge)
+![Fase](https://img.shields.io/badge/FASE-INISIASI-06B6D4?style=for-the-badge)
+![Tim](https://img.shields.io/badge/TEAM-KELOMPOK%208-22C55E?style=for-the-badge)
 
 </div>
 
 ---
 
-## ◈ 01 — TEAM OVERVIEW
+## 📑 DAFTAR ISI
+
+- [Profil Kelompok](#-profil-kelompok)
+- [Identitas Tim](#-identitas-tim)
+- [Pembagian Tugas](#-pembagian-tugas)
+- [Visi dan Komitmen](#-visi-dan-komitmen)
+
+---
+
+# 👥 PROFIL KELOMPOK
+
+<div align="center">
+
+## ✦ KELOMPOK 8 ✦
+
+*"Bersama membangun solusi teknologi untuk mobilitas yang lebih cerdas."*
+
+</div>
+
+### 🏫 Identitas Kelompok
 
 | Informasi | Keterangan |
 |---|---|
-| Nama Tim | Kelompok 8 |
-| Nama Proyek | Smart Parking Digital Twin |
+| Nama Kelompok | Kelompok 8 |
 | Institusi | Universitas Samudra |
 | Program Studi | Informatika |
 | Mata Kuliah | Rekayasa Perangkat Lunak |
-| Jumlah Anggota | 4 Mahasiswa |
-| Platform Kolaborasi | GitHub |
+| Nama Proyek | Smart Parking Digital Twin |
+| Jumlah Anggota | 4 Orang |
 
-## ◈ 02 — MEET OUR TEAM
+---
 
-Kami merupakan tim pengembang yang bekerja sama dalam merancang dan membangun Smart Parking Digital Twin. Setiap anggota memiliki tanggung jawab dalam proses perencanaan, analisis, desain, implementasi, dan pengujian sistem.
+## 👨‍💻 IDENTITAS TIM
 
-| No. | Nama Anggota | NIM | GitHub |
-|:---:|---|---|---|
+| No. | Nama Anggota | NIM | GitHub Username |
+|---|---|---|---|
 | 1 | [Akbar Pratenta] | [240504110] | [@akbarIT-prog] |
 | 2 | [Cut Haura Nabrisa] | [250504113] | [@Cuthauranabrisa] |
 | 3 | [Nisrinna Syifa Mazaya Salha] | [250504139] | [@nisrinasyifa30] |
 | 4 | [Dhiar Asyraf] | [250504137] | [@asyrafdhiar-ship-it] |
 
-
-## ◈ 03 — TEAM STRUCTURE
-
-Pembagian tanggung jawab dilakukan agar setiap tahapan proyek dapat berjalan secara terarah.
-
-| Posisi | Tanggung Jawab Utama |
-|---|---|
-| Project Coordinator | Mengatur koordinasi, jadwal, dan perkembangan proyek. |
-| System Analyst & Designer | Menganalisis kebutuhan serta merancang UML dan UI/UX. |
-| Frontend Developer | Mengembangkan struktur halaman dan tampilan aplikasi. |
-| Programmer & Tester | Mengembangkan fungsi sistem serta melakukan pengujian. |
-
-*Pembagian peran merupakan tanggung jawab utama, bukan batasan pekerjaan. Seluruh anggota tetap bekerja sama.*
-
-## ◈ 04 — TOOLS & TECHNOLOGY
-
-| Tools | Kegunaan |
-|---|---|
-| GitHub | Repository dan kolaborasi tim |
-| Visual Studio Code | Pengembangan program |
-| Draw.io | Perancangan diagram |
-| HTML5 | Struktur halaman |
-| CSS3 | Desain antarmuka |
-| JavaScript | Logika dan interaksi sistem |
-
-## ◈ 05 — TEAM OBJECTIVES
-
-Tujuan kerja sama tim dalam proyek ini adalah:
-
-1. Menghasilkan sistem parkir digital yang sesuai dengan kebutuhan proyek.
-2. Menerapkan konsep Digital Twin dalam pengembangan aplikasi.
-3. Meningkatkan kemampuan analisis dan pengembangan perangkat lunak.
-4. Membangun komunikasi dan kolaborasi yang baik antaranggota.
-5. Menyelesaikan proyek sesuai tahapan dan target yang ditetapkan.
-
-## ◈ 06 — TEAM COMMITMENT
-
-Kami berkomitmen untuk menyelesaikan proyek secara bertanggung jawab melalui pembagian tugas yang jelas, komunikasi yang baik, dan dokumentasi pekerjaan secara teratur menggunakan GitHub.
+> Ganti bagian Nama Anggota, NIM, dan username dengan identitas asli setiap anggota.
 
 ---
 
+## 🧩 PEMBAGIAN TUGAS
+
+| Posisi | Tanggung Jawab |
+|---|---|
+| Project Coordinator | Mengatur pembagian tugas dan memantau perkembangan proyek. |
+| System Analyst & Designer | Menganalisis kebutuhan sistem dan merancang diagram serta alur aplikasi. |
+| Frontend Developer | Membuat tampilan antarmuka aplikasi agar mudah digunakan. |
+| Programmer & Tester | Mengembangkan fungsi sistem dan melakukan pengujian. |
+
+*Pembagian tugas dapat disesuaikan dengan kesepakatan anggota kelompok.*
+
+---
+
+## 🎯 VISI DAN KOMITMEN
+
+Kelompok 8 berkomitmen mengembangkan proyek Smart Parking Digital Twin sebagai solusi digital untuk membantu proses pemantauan dan simulasi area parkir.
+
+Melalui kerja sama tim, pembagian tugas yang jelas, serta pemanfaatan teknologi, kami berusaha menghasilkan sistem yang memiliki tampilan menarik, mudah dipahami, dan sesuai dengan kebutuhan proyek.
+
 <div align="center">
 
-**TEAM 08 — SMART PARKING DIGITAL TWIN**
+---
 
-`COLLABORATION` • `INNOVATION` • `DEVELOPMENT`
+**⚡ TEAMWORK • INNOVATION • TECHNOLOGY ⚡**
 
-*Universitas Samudra | Informatika*
+*SMART PARKING DIGITAL TWIN — KELOMPOK 8*
 
 </div>
