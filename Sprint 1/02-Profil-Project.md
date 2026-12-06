@@ -1,212 +1,176 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=3000&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=PROJECT+PROFILE;SMART+PARKING+DIGITAL+TWIN;REDEFINING+SMART+MOBILITY" width="100%">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=27&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=SMART+PARKING+DIGITAL+TWIN;INTELLIGENT+PARKING+MONITORING;DIGITAL+PARKING+MANAGEMENT" />
 
-# PROJECT PROFILE
-
-### SMART PARKING DIGITAL TWIN
+### PARKING OPERATIONS HUB
 
 **Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin**
 
-![Project](https://img.shields.io/badge/PROJECT-SPD--08-0EA5E9?style=for-the-badge)
-![Technology](https://img.shields.io/badge/TECHNOLOGY-DIGITAL%20TWIN-14B8A6?style=for-the-badge)
-![Platform](https://img.shields.io/badge/PLATFORM-WEB%20APPLICATION-6366F1?style=for-the-badge)
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-0E7490?style=for-the-badge&logo=probot&logoColor=white"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%208-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-DEVELOPMENT-7C3AED?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ◈ 01 — PROJECT IDENTITY
-
 <div align="center">
 
-### SYSTEM INFORMATION
+## ◈ PROJECT OVERVIEW
 
-*An intelligent approach to digital parking management.*
+**Menghadirkan pengelolaan parkir yang lebih terstruktur melalui representasi area parkir secara digital.**
 
 </div>
 
-| IDENTITAS | KETERANGAN |
-|---|---|
+### 01 — Identitas Proyek
+
+| Informasi | Keterangan |
+|:---|:---|
 | Nama Proyek | Smart Parking Digital Twin |
-| Kode Proyek | SPD-08 |
-| Nama Kelompok | Kelompok 8 |
-| Institusi | Universitas Samudra |
-| Program Studi | Informatika |
+| Judul | Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin |
+| Kategori | Sistem Informasi dan Simulasi |
+| Platform | Website |
+| Kelompok | Kelompok 8 |
 | Mata Kuliah | Rekayasa Perangkat Lunak |
-| Platform | Web Application |
-| Konsep Utama | Digital Twin |
-| Tahap Pengembangan | Prototype |
+| Status | Pengembangan Prototype |
 
----
+### 02 — Latar Belakang
 
-## ◈ 02 — PROJECT OVERVIEW
+Area parkir merupakan salah satu fasilitas yang membutuhkan pengelolaan secara teratur. Dalam kondisi tertentu, pengguna dapat mengalami kesulitan mengetahui ketersediaan tempat parkir, sedangkan pengelola perlu memantau kondisi setiap slot secara lebih mudah.
+
+Berdasarkan permasalahan tersebut, dikembangkan **Smart Parking Digital Twin**, yaitu sistem berbasis website yang merepresentasikan kondisi area parkir ke dalam bentuk digital. Sistem ini memungkinkan pengelola melihat kondisi slot, memantau tingkat keterisian, serta melakukan simulasi aktivitas kendaraan masuk dan keluar.
+
+Melalui konsep Digital Twin, kondisi area parkir dapat digambarkan secara visual sehingga proses monitoring dan pengelolaan menjadi lebih terstruktur.
+
+### 03 — Deskripsi Proyek
+
+Smart Parking Digital Twin merupakan prototype sistem pengelolaan parkir berbasis website yang menggabungkan dashboard monitoring, peta digital interaktif, dan simulasi aktivitas kendaraan.
+
+Sistem memiliki 10 slot parkir yang dibagi menjadi dua zona, yaitu Zona A (P01–P05) dan Zona B (P06–P10). Setiap slot memiliki status yang dapat ditampilkan sebagai tersedia, terisi, atau tidak aktif.
+
+Pengelola dapat melakukan simulasi kendaraan masuk dan keluar, melihat informasi kendaraan, mencari slot berdasarkan nomor slot atau plat kendaraan, serta memantau riwayat aktivitas parkir.
+
+### 04 — Permasalahan yang Diidentifikasi
+
+Beberapa permasalahan yang menjadi dasar pengembangan sistem ini adalah:
+
+- Informasi ketersediaan tempat parkir sulit dipantau apabila hanya mengandalkan pengamatan langsung.
+- Pengelola membutuhkan tampilan yang dapat memperlihatkan kondisi seluruh slot dalam satu halaman.
+- Perubahan status parkir perlu dicatat agar aktivitas kendaraan dapat ditelusuri.
+- Pengelolaan slot yang tidak aktif membutuhkan pengaturan tersendiri.
+- Simulasi kendaraan masuk dan keluar diperlukan untuk menggambarkan perubahan kondisi area parkir.
+
+### 05 — Tujuan Pengembangan
+
+Pengembangan Smart Parking Digital Twin memiliki beberapa tujuan:
+
+1. Membuat representasi digital area parkir dengan 10 slot yang terbagi menjadi dua zona.
+2. Menyediakan dashboard untuk memantau ketersediaan dan keterisian tempat parkir.
+3. Mempermudah pengelola melihat kondisi setiap slot melalui peta digital interaktif.
+4. Menyediakan simulasi kendaraan masuk dan keluar.
+5. Menyediakan informasi dan riwayat aktivitas parkir.
+6. Mengembangkan prototype pengelolaan parkir yang terstruktur dan mudah digunakan.
+
+### 06 — Fitur Utama Sistem
 
 <div align="center">
 
-# 🅿️ SMART PARKING DIGITAL TWIN
-
-**SMART MONITORING • DIGITAL VISUALIZATION • PARKING SIMULATION**
+**SYSTEM FEATURE ARCHITECTURE**
 
 </div>
 
-Smart Parking Digital Twin merupakan proyek pengembangan aplikasi berbasis web yang dirancang untuk membantu proses pemantauan dan simulasi area parkir melalui representasi digital. Sistem ini menerapkan konsep Digital Twin dengan menghadirkan gambaran virtual area parkir yang dapat menampilkan kondisi setiap slot secara visual.
+| No. | Fitur | Fungsi |
+|:--:|:---|:---|
+| 01 | Dashboard Monitoring | Menampilkan total slot, slot tersedia, slot terisi, dan persentase okupansi. |
+| 02 | Peta Parkir Digital | Menampilkan representasi visual 10 slot parkir dalam Zona A dan Zona B. |
+| 03 | Pencarian Slot | Mencari tempat parkir berdasarkan kode slot atau plat kendaraan. |
+| 04 | Filter Status | Menampilkan slot berdasarkan kondisi tersedia, terisi, tidak aktif, atau semua slot. |
+| 05 | Rekomendasi Slot | Menyediakan fitur rekomendasi tempat parkir. |
+| 06 | Simulasi Kendaraan Masuk | Memilih slot tersedia, jenis kendaraan, dan ID atau plat kendaraan. |
+| 07 | Simulasi Kendaraan Keluar | Memproses simulasi kendaraan yang meninggalkan slot parkir. |
+| 08 | Pengelolaan Status Slot | Mengatur kondisi slot parkir, termasuk status tidak aktif. |
+| 09 | Riwayat Aktivitas | Menampilkan catatan aktivitas parkir. |
+| 10 | Reservasi Slot | Menyediakan bagian cek dan pesan slot untuk pengguna. |
+| 11 | Preset Maintenance | Menyediakan bagian skenario kondisi dan pemeliharaan. |
+| 12 | LocalStorage Sync | Mendukung penyimpanan data simulasi pada browser. |
 
-Melalui sistem ini, pengguna dapat mengetahui informasi mengenai tempat parkir yang kosong maupun terisi tanpa harus memeriksa setiap area secara langsung. Selain itu, tersedia simulasi perubahan kondisi parkir untuk menggambarkan aktivitas kendaraan yang masuk dan keluar.
+### 07 — Gambaran Area Parkir
 
-Pada tahap awal, sistem menggunakan data simulasi sebagai dasar visualisasi dan monitoring. Dengan demikian, proyek ini berfokus pada pengembangan prototype Digital Twin yang dapat dikembangkan lebih lanjut.
-
----
-
-## ◈ 03 — BACKGROUND
-
-### 🌐 LATAR BELAKANG
-
-Area parkir merupakan salah satu fasilitas yang membutuhkan pengelolaan secara teratur, terutama pada lokasi yang memiliki aktivitas kendaraan cukup tinggi. Salah satu kendala yang sering terjadi adalah kesulitan mengetahui ketersediaan tempat parkir sehingga pengunjung membutuhkan waktu untuk mencari slot yang masih kosong.
-
-Selain itu, informasi kondisi area parkir yang tidak tersaji secara terpusat dapat menyulitkan proses pemantauan oleh pengelola.
-
-Berdasarkan permasalahan tersebut, kelompok kami mengembangkan Smart Parking Digital Twin sebagai solusi berbasis teknologi digital. Sistem ini diharapkan dapat memberikan gambaran kondisi area parkir melalui visualisasi virtual yang lebih praktis dan mudah dipahami.
-
----
-
-## ◈ 04 — PROBLEM IDENTIFICATION
-
-### ⚠️ PERMASALAHAN YANG DIANGKAT
-
-| No. | Permasalahan | Dampak |
-|---|---|---|
-| 01 | Sulit mengetahui slot parkir yang tersedia. | Pengunjung membutuhkan waktu lebih lama untuk mencari tempat parkir. |
-| 02 | Informasi kondisi parkir belum tersaji secara terpusat. | Pemantauan area parkir menjadi kurang praktis. |
-| 03 | Belum tersedia visualisasi digital area parkir. | Kondisi setiap slot sulit dipahami secara menyeluruh. |
-| 04 | Perubahan kondisi parkir sulit dipantau secara visual. | Pengelola membutuhkan gambaran kondisi area yang lebih jelas. |
-
----
-
-## ◈ 05 — PROPOSED SOLUTION
-
-### 💡 SOLUSI YANG DITAWARKAN
-
-Smart Parking Digital Twin menghadirkan sistem monitoring berbasis web yang menampilkan kondisi area parkir dalam bentuk representasi digital.
-
-Beberapa solusi yang diterapkan antara lain:
-
-- **Digital Parking Visualization:** menampilkan gambaran area parkir secara virtual.
-- **Slot Monitoring:** memberikan informasi mengenai status setiap tempat parkir.
-- **Parking Simulation:** menggambarkan perubahan kondisi slot melalui simulasi kendaraan.
-- **Information Dashboard:** menyajikan ringkasan jumlah slot kosong dan terisi.
-- **Interactive Interface:** menyediakan tampilan yang mudah dipahami dan digunakan.
-
----
-
-## ◈ 06 — PROJECT OBJECTIVES
-
-### 🎯 TUJUAN PENGEMBANGAN
-
-1. Mengembangkan aplikasi monitoring area parkir berbasis web.
-2. Menerapkan konsep Digital Twin dalam bentuk representasi virtual area parkir.
-3. Memudahkan pengguna mengetahui informasi ketersediaan slot parkir.
-4. Menyediakan simulasi perubahan kondisi tempat parkir.
-5. Menghasilkan prototype sistem yang dapat diuji dan dikembangkan lebih lanjut.
-
----
-
-## ◈ 07 — SYSTEM USERS
-
-### 👤 PENGGUNA SISTEM
-
-| PENGGUNA | PERAN DAN AKTIVITAS |
-|---|---|
-| Admin / Pengelola | Memantau kondisi area parkir dan informasi ketersediaan slot. |
-| Pengunjung | Melihat informasi slot parkir kosong dan terisi. |
-
----
-
-## ◈ 08 — CORE FEATURES
-
-### ⚙️ FITUR UTAMA SISTEM
-
-| FITUR | DESKRIPSI |
-|---|---|
-| Dashboard Monitoring | Menampilkan ringkasan informasi kondisi area parkir. |
-| Digital Parking Map | Menampilkan representasi visual area dan slot parkir. |
-| Slot Status | Menunjukkan kondisi slot parkir kosong atau terisi. |
-| Parking Simulation | Menggambarkan aktivitas kendaraan masuk dan keluar. |
-| Availability Information | Menampilkan jumlah slot yang tersedia dan digunakan. |
-| Interactive Interface | Memudahkan pengguna berinteraksi dengan sistem. |
-
----
-
-## ◈ 09 — SYSTEM WORKFLOW
-
-### 🔄 ALUR KERJA SISTEM
+Sistem menggunakan dua zona utama dengan total 10 slot parkir.
 
 <div align="center">
 
-**01 — USER ACCESS**
-
-Pengguna membuka aplikasi Smart Parking Digital Twin.
-
-⬇️
-
-**02 — DASHBOARD DISPLAY**
-
-Sistem menampilkan halaman dashboard monitoring.
-
-⬇️
-
-**03 — PARKING VISUALIZATION**
-
-Pengguna melihat representasi digital area parkir.
-
-⬇️
-
-**04 — SLOT MONITORING**
-
-Sistem menampilkan status slot kosong dan terisi.
-
-⬇️
-
-**05 — PARKING SIMULATION**
-
-Pengguna dapat melihat simulasi perubahan kondisi parkir.
+| ZONA A — FRONT BAY | ZONA B |
+|:---:|:---:|
+| P01 · P02 · P03 · P04 · P05 | P06 · P07 · P08 · P09 · P10 |
+| 5 Slot | 5 Slot |
 
 </div>
 
----
+Setiap slot memiliki identitas tersendiri sehingga pengelola dapat membedakan posisi dan kondisi tempat parkir. Status slot ditampilkan secara visual untuk mempermudah proses monitoring.
 
-## ◈ 10 — TECHNOLOGY STACK
+### 08 — Alur Kerja Sistem
 
-### 💻 TEKNOLOGI YANG DIGUNAKAN
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Pengelola Membuka Website]
+    B --> C[Dashboard Monitoring]
+    C --> D[Peta Digital 10 Slot]
+    D --> E{Pilih Aktivitas}
+    E -->|Kendaraan Masuk| F[Pilih Slot Tersedia]
+    F --> G[Input Jenis dan ID Kendaraan]
+    G --> H[Proses Simulasi Masuk]
+    E -->|Kendaraan Keluar| I[Pilih Slot Terisi]
+    I --> J[Proses Simulasi Keluar]
+    E -->|Monitoring| K[Lihat Status Slot]
+    H --> L[Perbarui Data dan Riwayat]
+    J --> L
+    K --> M[Dashboard Diperbarui]
+    L --> M
+    M --> N[(LocalStorage)]
+    N --> O([Selesai])
+```
 
-| TEKNOLOGI | FUNGSI |
-|---|---|
-| HTML | Membuat struktur halaman aplikasi. |
-| CSS | Mengatur desain, tata letak, dan tampilan antarmuka. |
-| JavaScript | Mengatur interaksi dan logika sistem. |
-| GitHub | Mengelola source code dan dokumentasi proyek. |
-| Draw.io | Membuat diagram perancangan sistem. |
+### 09 — Teknologi Pengembangan
 
----
+Teknologi yang digunakan dalam pengembangan prototype disesuaikan dengan implementasi website.
 
-## ◈ 11 — EXPECTED OUTPUT
+| Teknologi | Kegunaan |
+|:---|:---|
+| HTML | Menyusun struktur halaman website. |
+| CSS | Mengatur desain, warna, tata letak, dan responsivitas. |
+| JavaScript | Mengatur interaksi dan proses simulasi sistem. |
+| LocalStorage | Menyimpan data simulasi pada browser. |
+| GitHub | Menyimpan dan mengelola source code serta dokumentasi proyek. |
+| GitHub Pages | Menampilkan website proyek secara online. |
 
-### 🏁 HASIL YANG DIHARAPKAN
+### 10 — Pengguna Sistem
 
-Hasil dari pengembangan proyek ini adalah sebuah prototype aplikasi web Smart Parking Digital Twin yang mampu menampilkan visualisasi area parkir, informasi ketersediaan slot, serta simulasi perubahan kondisi parkir.
+**Admin / Pengelola**
 
-Melalui proyek ini, diharapkan penerapan konsep Digital Twin dapat memberikan gambaran bagaimana teknologi digital membantu proses monitoring dan pengelolaan area parkir menjadi lebih terstruktur.
+Memiliki akses untuk memantau dashboard, melihat peta digital, melakukan simulasi kendaraan masuk dan keluar, mengatur status slot, serta melihat riwayat aktivitas.
+
+**Pengguna Parkir**
+
+Memiliki bagian sistem untuk melakukan pengecekan dan pemesanan slot parkir sesuai fitur reservasi yang dikembangkan.
+
+### 11 — Hasil yang Diharapkan
+
+Hasil akhir dari pengembangan proyek ini adalah sebuah prototype website Smart Parking Digital Twin yang mampu menggambarkan kondisi area parkir secara digital, menyediakan informasi ketersediaan slot, serta mendukung simulasi aktivitas kendaraan.
+
+Sistem diharapkan dapat menjadi gambaran awal penerapan teknologi Digital Twin dalam pengelolaan area parkir.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=110&section=footer&text=SMARTER%20PARKING%20STARTS%20HERE&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%">
+### SMART PARKING DIGITAL TWIN
 
-**SMART PARKING DIGITAL TWIN**
+**PARKING OPERATIONS HUB — KELOMPOK 8**
 
-*PROJECT PROFILE — KELOMPOK 8*
+<sub>Innovating Parking Management Through Digital Simulation</sub>
 
-UNIVERSITAS SAMUDRA · INFORMATIKA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:155E75,100:2563EB&height=100&section=footer"/>
 
 </div>
