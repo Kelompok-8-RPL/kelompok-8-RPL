@@ -1,75 +1,144 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=SMART+PARKING+DIGITAL+TWIN;WELCOME+TO+TEAM+8;SMART+MOBILITY+INNOVATION" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3000&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=PARKING+OPERATIONS+HUB;SMART+PARKING+DIGITAL+TWIN;WELCOME+TO+TEAM+08" width="100%">
 
-### ⚡ SPRINT 01 — PROFIL KELOMPOK
+# PARKING OPERATIONS HUB
+
+### SMART PARKING DIGITAL TWIN
 
 **Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin**
 
-![Sprint](https://img.shields.io/badge/SPRINT-01-2563EB?style=for-the-badge)
-![Team](https://img.shields.io/badge/TEAM-KELOMPOK%208-06B6D4?style=for-the-badge)
-![Status](https://img.shields.io/badge/STATUS-PLANNING-22C55E?style=for-the-badge)
+![Team](https://img.shields.io/badge/TEAM-08-0EA5E9?style=for-the-badge)
+![Members](https://img.shields.io/badge/MEMBERS-04-14B8A6?style=for-the-badge)
+![Project](https://img.shields.io/badge/PROJECT-SPD--08-6366F1?style=for-the-badge)
 
 </div>
 
 ---
 
-# 👥 PROFIL KELOMPOK
+## ◈ 01 — TEAM OVERVIEW
 
 <div align="center">
 
-## ✦ KELOMPOK 8 ✦
+### THE PEOPLE BEHIND THE INNOVATION
 
-*"Bersama membangun solusi teknologi untuk mobilitas yang lebih cerdas."*
+**Empat anggota, satu tujuan, satu inovasi digital.**
 
 </div>
 
-## 🏫 IDENTITAS KELOMPOK
+Kelompok 8 merupakan tim pengembang proyek Smart Parking Digital Twin dalam mata kuliah Rekayasa Perangkat Lunak. Tim ini bekerja sama dalam merancang, mengembangkan, dan menguji sistem monitoring serta simulasi area parkir berbasis web.
 
-| Informasi | Keterangan |
+| IDENTITAS | KETERANGAN |
 |---|---|
-| Nama Kelompok | Kelompok 8 |
-| Institusi | Universitas Samudra |
+| Nama Tim | Kelompok 8 |
+| Universitas | Universitas Samudra |
 | Program Studi | Informatika |
 | Mata Kuliah | Rekayasa Perangkat Lunak |
-| Nama Proyek | Smart Parking Digital Twin |
+| Project | Smart Parking Digital Twin |
 | Jumlah Anggota | 4 Orang |
 
 ---
 
-## 👨‍💻 IDENTITAS ANGGOTA
-
-| No. | Nama Anggota | NIM | GitHub Username |
-|---|---|---|---|
-| 1 | [Akbar Pratenta] | [240504110] | [@akbarIT-prog] |
-| 2 | [Cut Haura Nabrisa] | [250504113] | [@Cuthauranabrisa] |
-| 3 | [Nisrinna Syifa Mazaya Salha] | [250504139] | [@nisrinasyifa30] |
-| 4 | [Dhiar Asyraf] | [250504137] | [@asyrafdhiar-ship-it] |
----
-
-## 🧩 PEMBAGIAN TUGAS
-
-| Posisi | Tanggung Jawab |
-|---|---|
-| Project Coordinator | Mengatur pembagian tugas dan memantau perkembangan proyek. |
-| System Analyst & Designer | Menganalisis kebutuhan sistem dan merancang diagram. |
-| Frontend Developer | Membuat tampilan antarmuka aplikasi. |
-| Programmer & Tester | Mengembangkan fungsi sistem dan melakukan pengujian. |
-
----
-
-## 🎯 VISI DAN KOMITMEN
-
-Kelompok 8 berkomitmen mengembangkan Smart Parking Digital Twin sebagai solusi digital untuk membantu proses pemantauan dan simulasi area parkir.
-
-Melalui kerja sama tim, pembagian tugas yang jelas, serta pemanfaatan teknologi, kami berusaha menghasilkan sistem yang menarik, mudah dipahami, dan sesuai dengan kebutuhan proyek.
+## ◈ 02 — TEAM DIRECTORY
 
 <div align="center">
 
+### MEET THE TEAM
+
+*Four minds. One innovation. One destination.*
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ MEMBER 01
+
+**AKBAR PRATENTA**
+
+`240504110`
+
+GitHub: [@akbarIT-prog](https://github.com/akbarIT-prog)
+
+![Member](https://img.shields.io/badge/TEAM-MEMBER%2001-0EA5E9?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ MEMBER 02
+
+**CUT HAURA NABRISA**
+
+`250504113`
+
+GitHub: [@Cuthauranabrisa](https://github.com/Cuthauranabrisa)
+
+![Member](https://img.shields.io/badge/TEAM-MEMBER%2002-0EA5E9?style=flat-square)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ◉ MEMBER 03
+
+**NISRINNA SYIFA MAZAYA SALHA**
+
+`250504139`
+
+GitHub: [@nisrinasyifa30](https://github.com/nisrinasyifa30)
+
+![Member](https://img.shields.io/badge/TEAM-MEMBER%2003-0EA5E9?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### ◉ MEMBER 04
+
+**DHIAR ASYRAF**
+
+`250504137`
+
+GitHub: [@asyrafdhiar-ship-it](https://github.com/asyrafdhiar-ship-it)
+
+![Member](https://img.shields.io/badge/TEAM-MEMBER%2004-0EA5E9?style=flat-square)
+
+</td>
+</tr>
+</table>
+
 ---
 
-### ⚡ TEAMWORK • INNOVATION • TECHNOLOGY ⚡
+## ◈ 04 — OUR VISION
 
-**SMART PARKING DIGITAL TWIN — KELOMPOK 8**
+<div align="center">
+
+### BUILDING A SMARTER PARKING EXPERIENCE
+
+</div>
+
+Kami ingin menghadirkan sebuah sistem yang dapat membantu proses pemantauan area parkir melalui teknologi digital. Dengan menggabungkan ide, kreativitas, dan kemampuan setiap anggota, kami berusaha menghasilkan proyek yang bermanfaat dan dapat dikembangkan lebih lanjut.
+
+---
+
+## ◈ 05 — TEAM PRINCIPLES
+
+| Prinsip | Penerapan |
+|---|---|
+| Collaboration | Saling bekerja sama dalam menyelesaikan tugas. |
+| Innovation | Mengembangkan ide menjadi solusi teknologi. |
+| Responsibility | Menyelesaikan pekerjaan sesuai tanggung jawab. |
+| Consistency | Menjaga perkembangan proyek setiap Sprint. |
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=100&section=footer&text=ONE%20TEAM.%20ONE%20VISION.&fontSize=22&fontColor=FFFFFF&animation=fadeIn" width="100%">
+
+**SMART PARKING DIGITAL TWIN**
+
+*Universitas Samudra · Informatika · Kelompok 8*
 
 </div>
