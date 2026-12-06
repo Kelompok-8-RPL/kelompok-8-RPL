@@ -185,12 +185,10 @@ Diagram ini menjadi salah satu dasar dalam memahami kebutuhan fungsional sistem 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=110&section=footer&text=ONE%20SYSTEM.%20CONNECTED%20INTERACTIONS.&fontSize=19&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-**SMART PARKING DIGITAL TWIN**
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
-*Universitas Samudra · Informatika · Kelompok 8*
-
-<sub>SPRINT 02 — USE CASE UML DOCUMENTATION</sub>
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
 
 </div>
