@@ -1,19 +1,19 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3000&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=PARKING+OPERATIONS+HUB;SMART+PARKING+DIGITAL+TWIN;WELCOME+TO+TEAM+08" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=PROJECT%20CHARTER&fontColor=FFFFFF&fontSize=43&fontAlignY=38&desc=PROJECT%20PLANNING%20%7C%20TEAM%20%7C%20EXECUTION&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
 
-# PARKING OPERATIONS HUB
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=PLANNING+THE+SYSTEM;DEFINING+THE+SCOPE;BUILDING+SMART+PARKING" />
 
-### SMART PARKING DIGITAL TWIN
-
-**Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin**
-
-![Team](https://img.shields.io/badge/TEAM-08-0EA5E9?style=for-the-badge)
-![Members](https://img.shields.io/badge/MEMBERS-04-14B8A6?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-SPD--08-6366F1?style=for-the-badge)
+<img src="https://img.shields.io/badge/DOCUMENT-PROJECT%20CHARTER-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%208-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-7C3AED?style=for-the-badge"/>
 
 </div>
 
+---
+
+<div align="center">
 ---
 
 ## ◈ 01 — TEAM OVERVIEW
