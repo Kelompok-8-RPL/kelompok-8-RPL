@@ -1,185 +1,96 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;SYSTEM+ANALYSIS+%26+DESIGN;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,50:1D4ED8,100:7C3AED&height=180&section=header&text=USE%20CASE%20DIAGRAM&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SMART%20PARKING%20DIGITAL%20TWIN&descAlignY=58&descSize=16" width="100%"/>
 
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
+# SMART PARKING DIGITAL TWIN
+### Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin
 
-**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
+![SPRINT](https://img.shields.io/badge/SPRINT-02-2563EB?style=for-the-badge)
+![UML](https://img.shields.io/badge/DIAGRAM-USE%20CASE-06B6D4?style=for-the-badge)
+![KELOMPOK](https://img.shields.io/badge/KELOMPOK-08-7C3AED?style=for-the-badge)
 
 </div>
 
 ---
 
-<div align="center">
+## 1. Deskripsi Diagram
 
-<img src="https://img.shields.io/badge/02-USE%20CASE-2563EB?style=for-the-badge"/>
+Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggambarkan hubungan antara aktor dengan fungsi-fungsi yang tersedia di dalam sistem.
 
-# DIAGRAM USE CASE
+Pada proyek Smart Parking Digital Twin, diagram ini menjelaskan bagaimana Admin/Pengelola, Petugas Parkir, dan Pengguna Parkir berinteraksi dengan sistem untuk melakukan pemantauan serta simulasi aktivitas parkir.
 
-*Gambaran interaksi aktor dengan fungsi sistem pada Smart Parking Digital Twin.*
+## 2. Tujuan Diagram
 
-</div>
+- Menggambarkan fungsi utama sistem parkir digital.
+- Menjelaskan hubungan antara aktor dan sistem.
+- Menunjukkan aktivitas yang dapat dilakukan setiap aktor.
+- Menjadi gambaran kebutuhan fungsional sistem.
 
-## ◈ 1. Deskripsi Diagram
+## 3. Identifikasi Aktor
 
-Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggambarkan hubungan antara aktor dengan fungsi-fungsi yang tersedia di dalam suatu sistem.
+| No. | Aktor | Deskripsi |
+|---|---|---|
+| 1 | Admin/Pengelola | Mengelola kondisi slot, preset parkir, dan riwayat aktivitas. |
+| 2 | Petugas Parkir | Memantau area parkir serta menjalankan simulasi kendaraan masuk dan keluar. |
+| 3 | Pengguna Parkir | Melihat denah, mencari slot, dan mengecek ketersediaan parkir. |
 
-Pada proyek **Smart Parking Digital Twin**, diagram ini menjelaskan interaksi antara Admin/Pengelola, Petugas Parkir, dan Pengguna Parkir dengan aplikasi simulasi area parkir berbasis web.
-
-Sistem ini memiliki 10 slot parkir yang terbagi menjadi dua zona, yaitu Zona A (`P01–P05`) dan Zona B (`P06–P10`). Setiap slot memiliki tiga kemungkinan status, yaitu **Tersedia**, **Terisi**, dan **Tidak Aktif**. Informasi perubahan kondisi parkir disimpan melalui *Browser LocalStorage*.
-
-## ◈ 2. Visualisasi Diagram Use Case
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/UML%20MODEL-USE%20CASE-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/ACTORS-03-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/USE%20CASES-13-7C3AED?style=flat-square"/>
-
-<br/>
-
-<img src="./02-diagram%20use%20case.png" alt="Diagram Use Case Smart Parking Digital Twin" width="100%"/>
-
-<sub>Gambar 2. Diagram Use Case Smart Parking Digital Twin</sub>
-
-</div>
-
-### Keterangan Notasi UML
-
-| Simbol | Keterangan |
-|:---:|---|
-| Stick Figure | Aktor yang berinteraksi dengan sistem |
-| Oval | Fungsi atau layanan yang disediakan sistem |
-| Garis Asosiasi | Hubungan antara aktor dengan fungsi sistem |
-| System Boundary | Batas ruang lingkup aplikasi Smart Parking Digital Twin |
-
-## ◈ 3. Identifikasi Aktor dan Hak Akses
-
-### <img src="https://img.shields.io/badge/01-ADMIN%20%2F%20PENGELOLA-2563EB?style=flat-square"/>
-
-Admin/Pengelola bertanggung jawab memantau kondisi area parkir dan mengelola beberapa fungsi simulasi pada sistem.
-
-**Aktivitas:**
-- Melihat dashboard dan informasi okupansi parkir.
-- Melihat denah serta status seluruh slot.
-- Mengubah status slot parkir.
-- Menjalankan preset kondisi parkir.
-- Mengatur status slot tidak aktif.
-- Melihat, mengekspor, dan menghapus riwayat aktivitas.
-
-### <img src="https://img.shields.io/badge/02-PETUGAS%20PARKIR-0891B2?style=flat-square"/>
-
-Petugas Parkir berperan dalam menjalankan simulasi aktivitas kendaraan serta memantau perubahan kondisi slot parkir.
-
-**Aktivitas:**
-- Melihat dashboard dan denah parkir.
-- Mencari slot atau plat kendaraan.
-- Menjalankan simulasi kendaraan masuk.
-- Menjalankan simulasi kendaraan keluar.
-- Mengubah status slot sesuai kondisi simulasi.
-- Melihat riwayat aktivitas parkir.
-
-### <img src="https://img.shields.io/badge/03-PENGGUNA%20PARKIR-7C3AED?style=flat-square"/>
-
-Pengguna Parkir dapat memanfaatkan sistem untuk memperoleh informasi mengenai kondisi dan ketersediaan slot parkir.
-
-**Aktivitas:**
-- Melihat dashboard dan informasi okupansi.
-- Melihat denah serta status slot parkir.
-- Mencari slot parkir berdasarkan informasi yang tersedia.
-- Melihat rekomendasi slot parkir.
-- Memeriksa ketersediaan slot untuk proses reservasi simulasi.
-
-## ◈ 4. Daftar dan Deskripsi Use Case
-
-| ID | Nama Use Case | Aktor | Deskripsi |
-|:---:|---|---|---|
-| UC1 | Melihat Dashboard | Admin, Petugas, Pengguna | Menampilkan ringkasan informasi dan kondisi area parkir. |
-| UC2 | Melihat Denah dan Status Slot | Semua Aktor | Menampilkan denah digital Zona A dan Zona B beserta kondisi setiap slot. |
-| UC3 | Mencari Slot / Plat Kendaraan | Petugas, Pengguna | Membantu menemukan slot berdasarkan kode slot atau informasi kendaraan. |
-| UC4 | Melihat Rekomendasi Slot | Pengguna | Menampilkan pilihan slot berdasarkan ketersediaan. |
-| UC5 | Mengecek Ketersediaan Slot | Pengguna | Memeriksa kondisi slot sebelum melakukan reservasi simulasi. |
-| UC6 | Simulasi Kendaraan Masuk | Petugas | Mensimulasikan kendaraan yang memasuki area parkir. |
-| UC7 | Simulasi Kendaraan Keluar | Petugas | Mensimulasikan kendaraan yang meninggalkan area parkir. |
-| UC8 | Mengubah Status Slot | Admin, Petugas | Memperbarui status slot menjadi tersedia, terisi, atau tidak aktif. |
-| UC9 | Menjalankan Preset Kondisi Parkir | Admin | Menggunakan pilihan preset untuk mengatur kondisi simulasi parkir. |
-| UC10 | Mengatur Status Tidak Aktif | Admin | Mengatur slot yang tidak dapat digunakan dalam simulasi. |
-| UC11 | Melihat Riwayat Aktivitas | Admin, Petugas | Menampilkan catatan perubahan status dan aktivitas parkir. |
-| UC12 | Mengekspor Riwayat JSON | Admin | Mengunduh data riwayat aktivitas dalam format JSON. |
-| UC13 | Menghapus Riwayat Aktivitas | Admin | Menghapus catatan riwayat aktivitas pada sistem. |
-
-## ◈ 5. Skenario Ringkas Use Case Utama
-
-<details>
-<summary><b>UC6 — Simulasi Kendaraan Masuk</b></summary>
-
-- **Aktor:** Petugas Parkir.
-- **Kondisi Awal:** Terdapat slot dengan status Tersedia.
-- **Alur:** Petugas memilih slot yang tersedia → menjalankan simulasi kendaraan masuk → sistem memperbarui status slot menjadi Terisi → aktivitas dicatat dalam riwayat.
-- **Hasil Akhir:** Status slot berubah menjadi Terisi dan data simulasi diperbarui.
-
-</details>
-
-<details>
-<summary><b>UC7 — Simulasi Kendaraan Keluar</b></summary>
-
-- **Aktor:** Petugas Parkir.
-- **Kondisi Awal:** Terdapat slot dengan status Terisi.
-- **Alur:** Petugas memilih slot yang terisi → menjalankan simulasi kendaraan keluar → sistem mengubah status slot menjadi Tersedia → aktivitas dicatat dalam riwayat.
-- **Hasil Akhir:** Slot kembali tersedia untuk simulasi parkir berikutnya.
-
-</details>
-
-<details>
-<summary><b>UC4 dan UC5 — Rekomendasi dan Ketersediaan Slot</b></summary>
-
-- **Aktor:** Pengguna Parkir.
-- **Kondisi Awal:** Pengguna membuka halaman informasi parkir.
-- **Alur:** Pengguna melihat denah → memeriksa status slot → mencari slot yang tersedia → sistem menampilkan rekomendasi berdasarkan kondisi slot.
-- **Hasil Akhir:** Pengguna memperoleh informasi ketersediaan slot untuk proses reservasi simulasi.
-
-</details>
-
-<details>
-<summary><b>UC9 dan UC10 — Pengelolaan Kondisi Parkir</b></summary>
-
-- **Aktor:** Admin/Pengelola.
-- **Alur:** Admin memilih fitur preset atau pengaturan status tidak aktif → menentukan kondisi yang ingin diterapkan → sistem memperbarui data simulasi → perubahan ditampilkan pada denah parkir.
-- **Hasil Akhir:** Kondisi slot pada area parkir diperbarui sesuai pengaturan simulasi.
-
-</details>
-
-## ◈ 6. Pembagian Area Parkir
-
-Area parkir pada sistem Smart Parking Digital Twin dibagi menjadi dua zona dengan total 10 slot.
+## 4. Use Case Diagram
 
 <div align="center">
 
-| ZONA A | ZONA B |
-|:---:|:---:|
-| P01 · P02 · P03 | P06 · P07 · P08 |
-| P04 · P05 | P09 · P10 |
-| **5 SLOT** | **5 SLOT** |
+<img src="./02-diagram-use-case.png" width="100%" alt="Use Case Diagram Smart Parking Digital Twin">
 
-<img src="https://img.shields.io/badge/TOTAL-10%20PARKING%20SLOTS-2563EB?style=for-the-badge"/>
+**Gambar 1. Use Case Diagram Smart Parking Digital Twin**
 
 </div>
 
-## ◈ 7. Kesimpulan
+## 5. Daftar Use Case
 
-Berdasarkan Use Case Diagram, sistem Smart Parking Digital Twin memiliki sejumlah fungsi yang mendukung pemantauan dan simulasi aktivitas parkir. Admin/Pengelola, Petugas Parkir, dan Pengguna Parkir memiliki aktivitas yang berbeda sesuai kebutuhan interaksi dengan sistem. Seluruh proses simulasi dilakukan melalui aplikasi berbasis web dengan penyimpanan data menggunakan Browser LocalStorage. Diagram ini menjadi dasar untuk memahami kebutuhan fungsional sistem sebelum dilanjutkan ke perancangan aktivitas dan interaksi secara lebih terperinci.
+| No. | Use Case | Keterangan |
+|---|---|---|
+| 1 | Melihat Dashboard | Menampilkan ringkasan kondisi area parkir. |
+| 2 | Melihat Denah dan Status Slot | Menampilkan posisi dan kondisi slot parkir. |
+| 3 | Mencari Slot / Plat Kendaraan | Mencari berdasarkan kode slot atau nomor kendaraan. |
+| 4 | Melihat Rekomendasi Slot | Menampilkan saran slot parkir yang tersedia. |
+| 5 | Mengecek Ketersediaan Slot | Memeriksa kondisi slot parkir. |
+| 6 | Simulasi Kendaraan Masuk | Menjalankan simulasi kendaraan memasuki area parkir. |
+| 7 | Simulasi Kendaraan Keluar | Menjalankan simulasi kendaraan meninggalkan area parkir. |
+| 8 | Mengubah Status Slot | Mengubah status slot sesuai kondisi simulasi. |
+| 9 | Menjalankan Preset Kondisi Parkir | Menggunakan skenario kondisi parkir yang tersedia. |
+| 10 | Mengatur Status Slot Tidak Aktif | Menandai slot yang tidak dapat digunakan. |
+| 11 | Melihat Riwayat Aktivitas | Melihat catatan aktivitas parkir. |
+| 12 | Mengekspor Riwayat JSON | Mengunduh riwayat aktivitas dalam format JSON. |
+| 13 | Menghapus Riwayat Aktivitas | Menghapus catatan aktivitas yang tersimpan. |
+
+## 6. Penjelasan Hubungan Aktor dengan Sistem
+
+**Admin/Pengelola**
+
+Admin/Pengelola memiliki hubungan dengan fungsi pemantauan dashboard, melihat denah parkir, mengubah status slot, menjalankan preset kondisi parkir, mengatur slot tidak aktif, serta mengelola riwayat aktivitas.
+
+**Petugas Parkir**
+
+Petugas Parkir berhubungan dengan fungsi pemantauan dashboard, melihat denah parkir, mencari kendaraan, menjalankan simulasi kendaraan masuk dan keluar, mengubah status slot, serta melihat riwayat aktivitas.
+
+**Pengguna Parkir**
+
+Pengguna Parkir berhubungan dengan fungsi melihat denah dan status slot, mencari slot atau nomor kendaraan, melihat rekomendasi slot, serta mengecek ketersediaan parkir.
+
+*Catatan: Pembagian aktor merupakan pemodelan peran, bukan bukti bahwa website sudah memiliki akun atau hak akses yang berbeda.*
+
+## 7. Kesimpulan
+
+Use Case Diagram Smart Parking Digital Twin menggambarkan hubungan antara aktor dengan fungsi utama sistem parkir digital. Melalui diagram ini, aktivitas pemantauan, pencarian slot, simulasi kendaraan, pengelolaan status parkir, dan pencatatan riwayat dapat dijelaskan secara terstruktur. Diagram ini menjadi dasar untuk memahami kebutuhan fungsional sistem dalam proses pengembangan proyek.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+**KELOMPOK 8 — REKAYASA PERANGKAT LUNAK**
 
-**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
+<sub>SMART PARKING DIGITAL TWIN | SPRINT 02</sub>
 
-<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,50:1D4ED8,100:7C3AED&height=100&section=footer" width="100%"/>
 
 </div>
