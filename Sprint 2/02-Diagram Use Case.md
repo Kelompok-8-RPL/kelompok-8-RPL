@@ -1,15 +1,15 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=USE%20CASE%20DIAGRAM&fontColor=FFFFFF&fontSize=39&fontAlignY=38&desc=ACTOR%20%7C%20INTERACTION%20%7C%20SYSTEM%20FUNCTION&descSize=13&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;SYSTEM+ANALYSIS+%26+DESIGN;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=IDENTIFYING+SYSTEM+ACTORS;MAPPING+USER+INTERACTIONS;UNDERSTANDING+SYSTEM+FUNCTIONS;SMART+PARKING+DIGITAL+TWIN" />
-
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-USE%20CASE-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEAM-KELOMPOK%208-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
+
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 </div>
+
 
 ---
 
