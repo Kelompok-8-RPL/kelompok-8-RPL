@@ -2091,3 +2091,225 @@ select {
     display: none;
   }
 }
+
+/* ==========================================
+   SMART PARKING - NEON FUTURISTIC UPGRADE
+   RPL KELOMPOK 8
+========================================== */
+
+:root {
+  --neon-cyan: #00f5ff;
+  --neon-purple: #9b5cff;
+  --neon-pink: #ff2e88;
+  --neon-green: #00ff9d;
+  --neon-glow: 0 0 15px rgba(0, 245, 255, .35);
+}
+
+/* Background lebih hidup */
+body {
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(0, 245, 255, .10), transparent 40%),
+    radial-gradient(ellipse at 85% 20%, rgba(155, 92, 255, .13), transparent 40%),
+    radial-gradient(ellipse at 50% 100%, rgba(255, 46, 136, .08), transparent 45%),
+    #080b18;
+}
+
+/* Efek grid futuristik */
+.cyber-bg {
+  background-color: transparent;
+}
+
+/* Judul bergerak saat halaman dibuka */
+h1 {
+  animation: titleEntrance 1.4s cubic-bezier(.2,.8,.2,1) both;
+  text-shadow:
+    0 0 8px rgba(0, 245, 255, .6),
+    0 0 22px rgba(155, 92, 255, .35);
+}
+
+@keyframes titleEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(35px) scale(.94);
+    filter: blur(10px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.02);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Kilauan teks */
+h1, h2 {
+  text-wrap: balance;
+}
+
+h2 {
+  text-shadow: 0 0 12px rgba(0, 245, 255, .2);
+}
+
+/* Kartu dashboard */
+.card,
+.panel,
+.kpi-card,
+.stat-card,
+.dashboard-card {
+  border-color: rgba(0, 245, 255, .22);
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, .22),
+    inset 0 1px 0 rgba(255, 255, 255, .04);
+  backdrop-filter: blur(14px);
+  transition: transform .3s ease, border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.card:hover,
+.panel:hover,
+.kpi-card:hover,
+.stat-card:hover,
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(0, 245, 255, .65);
+  box-shadow:
+    0 0 22px rgba(0, 245, 255, .13),
+    0 12px 35px rgba(0, 0, 0, .3);
+}
+
+/* Tombol neon */
+button,
+.btn {
+  transition: all .25s ease;
+}
+
+button:hover,
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 12px rgba(0, 245, 255, .25),
+    0 0 25px rgba(155, 92, 255, .16);
+}
+
+/* Input lebih modern */
+input,
+select,
+textarea {
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--neon-cyan) !important;
+  box-shadow: 0 0 0 3px rgba(0, 245, 255, .12);
+  outline: none;
+}
+
+/* Slot parkir */
+.parking-slot,
+.slot,
+.mini-twin-lot .parking-slot {
+  transition: all .3s ease;
+}
+
+.parking-slot:hover,
+.slot:hover {
+  filter: brightness(1.3);
+  transform: scale(1.04);
+}
+
+/* Warna status parkir */
+.available,
+.slot-available {
+  box-shadow: 0 0 12px rgba(0, 255, 157, .2);
+}
+
+.occupied,
+.slot-occupied {
+  box-shadow: 0 0 12px rgba(255, 46, 136, .2);
+}
+
+/* Animasi cahaya background */
+@keyframes neonPulse {
+  0%, 100% {
+    opacity: .65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.cyber-glow {
+  animation: neonPulse 4s ease-in-out infinite;
+}
+
+.cyber-glow-2 {
+  animation-delay: 2s;
+}
+
+/* Scrollbar estetik */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #080b18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #00f5ff,
+    #9b5cff,
+    #ff2e88
+  );
+  border-radius: 20px;
+}
+
+/* Seleksi teks */
+::selection {
+  background: rgba(0, 245, 255, .35);
+  color: white;
+}
+
+/* Animasi halus saat halaman dimuat */
+body {
+  animation: pageReveal .8s ease both;
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: .3;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+  h1 {
+    animation-duration: 1s;
+  }
+
+  .card:hover,
+  .panel:hover,
+  .kpi-card:hover {
+    transform: none;
+  }
+}
+
+/* Menghormati pengaturan aksesibilitas */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
