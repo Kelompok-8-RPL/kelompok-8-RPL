@@ -1,123 +1,158 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:081426,45:123B66,100:312E81&text=SMART%20PARKING&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=DIGITAL%20TWIN%20%7C%20SYSTEM%20ANALYSIS%20%26%20DESIGN&descSize=14&descAlignY=60&animation=fadeIn" width="100%"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-0EA5E9?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://img.shields.io/badge/SPRINT-02-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
-
-<br><br>
-
-**SYSTEM DESIGN DOCUMENTATION**
-
-<sub>SMART MOBILITY • PARKING MONITORING • DIGITAL SYSTEM</sub>
-
-</div>
-
----
-
-# <img src="https://img.shields.io/badge/01-CONTEXT%20DIAGRAM-0891B2?style=for-the-badge"/> 
-
-## ◈ Gambaran Umum Sistem
-
-Diagram Konteks merupakan gambaran awal yang menjelaskan hubungan antara sistem **Smart Parking Digital Twin** dengan pihak yang berinteraksi di dalamnya.
-
-Sistem ini dirancang untuk membantu proses pemantauan dan simulasi area parkir melalui website. Terdapat dua entitas utama, yaitu Admin/Pengelola dan Pengguna Parkir. Keduanya memiliki peran yang berbeda dalam menggunakan sistem.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CORE%20SYSTEM-PARKING%20MONITORING-0F766E?style=flat-square"/>
-<img src="https://img.shields.io/badge/AREA-10%20PARKING%20SLOTS-1D4ED8?style=flat-square"/>
-
-</div>
-
-## ◈ Diagram Konteks
-
-Diagram berikut menunjukkan pertukaran data antara aktor dan sistem utama.
-
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"primaryColor":"#102B4C","primaryTextColor":"#FFFFFF","primaryBorderColor":"#38BDF8","lineColor":"#38BDF8","secondaryColor":"#172554","tertiaryColor":"#0F766E","fontFamily":"Arial"}}}%%
-flowchart LR
-
-    A["👨‍💼 ADMIN / PENGELOLA"]
-    P["🚗 PENGGUNA PARKIR"]
-
-    S(("SMART PARKING<br/>DIGITAL TWIN"))
-
-    A -->|"Simulasi kendaraan masuk/keluar<br/>Pengaturan status slot<br/>Pengelolaan area parkir"| S
-
-    S -->|"Dashboard monitoring<br/>Informasi okupansi<br/>Peta digital dan riwayat"| A
-
-    P -->|"Pencarian slot<br/>Filter ketersediaan<br/>Permintaan rekomendasi<br/>Pengecekan reservasi"| S
-
-    S -->|"Informasi slot tersedia<br/>Hasil pencarian dan rekomendasi<br/>Informasi reservasi"| P
-
-    style A fill:#123B66,color:#FFFFFF,stroke:#38BDF8,stroke-width:2px
-    style P fill:#312E81,color:#FFFFFF,stroke:#A78BFA,stroke-width:2px
-    style S fill:#075985,color:#FFFFFF,stroke:#22D3EE,stroke-width:4px
-```
-
-## ◈ Entitas dan Tanggung Jawab
-
-| Entitas | Peran dalam Sistem |
-|:---|:---|
-| **Admin / Pengelola** | Mengatur status slot, menjalankan simulasi kendaraan masuk dan keluar, serta memantau aktivitas parkir. |
-| **Pengguna Parkir** | Melihat ketersediaan slot, mencari tempat parkir, menggunakan rekomendasi, dan mengecek reservasi. |
-
-## ◈ Aliran Data Sistem
-
-<details>
-<summary><b>01 — Admin / Pengelola → Sistem</b></summary>
-
-Admin memberikan masukan berupa simulasi kendaraan masuk dan keluar, pengaturan status slot parkir, serta pengelolaan kondisi area parkir.
-
-</details>
-
-<details>
-<summary><b>02 — Sistem → Admin / Pengelola</b></summary>
-
-Sistem menampilkan dashboard monitoring, jumlah slot tersedia dan terisi, tingkat okupansi, peta digital area parkir, serta riwayat aktivitas.
-
-</details>
-
-<details>
-<summary><b>03 — Pengguna Parkir → Sistem</b></summary>
-
-Pengguna memberikan permintaan pencarian slot, memilih filter ketersediaan, meminta rekomendasi tempat parkir, dan melakukan pengecekan reservasi.
-
-</details>
-
-<details>
-<summary><b>04 — Sistem → Pengguna Parkir</b></summary>
-
-Sistem menampilkan informasi ketersediaan slot, hasil pencarian, rekomendasi tempat parkir, serta informasi hasil pengecekan reservasi.
-
-</details>
-
-## ◈ Ringkasan Pertukaran Data
-
-| Arah Komunikasi | Data yang Dipertukarkan |
-|:---|:---|
-| Admin → Sistem | Simulasi kendaraan dan pengaturan slot |
-| Sistem → Admin | Dashboard, okupansi, dan riwayat |
-| Pengguna → Sistem | Pencarian, filter, rekomendasi, reservasi |
-| Sistem → Pengguna | Informasi slot dan hasil pencarian |
-
-## ◈ Kesimpulan
-
-Diagram Konteks menunjukkan bahwa Smart Parking Digital Twin berfungsi sebagai pusat pengelolaan informasi dan simulasi area parkir. Admin/Pengelola berperan dalam mengatur dan memantau kondisi parkir, sedangkan Pengguna Parkir memanfaatkan website untuk memperoleh informasi mengenai tempat parkir yang tersedia.
-
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:081426,50:123B66,100:312E81&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+# ◈ SYSTEM OVERVIEW
+### Memahami Interaksi dalam Smart Parking Digital Twin
 
-**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
+<img src="https://img.shields.io/badge/SYSTEM-PARKING%20MONITORING-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ACTORS-03-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-SYSTEM%20DESIGN-7C3AED?style=for-the-badge"/>
 
-<sub>BUILDING A SMARTER PARKING EXPERIENCE</sub>
+</div>
+
+## 02. Gambaran Umum Sistem
+
+Smart Parking Digital Twin merupakan sistem berbasis website yang dirancang untuk membantu pemantauan dan simulasi kondisi area parkir secara digital.
+
+Melalui sistem ini, kondisi tempat parkir dapat ditampilkan dalam bentuk peta digital sehingga pengguna dapat mengetahui slot yang tersedia maupun yang sedang terisi. Sistem juga menyediakan fitur simulasi kendaraan masuk dan keluar untuk membantu pengelolaan perubahan status tempat parkir.
+
+Secara keseluruhan, interaksi sistem dibagi menjadi tiga pihak utama yang memiliki fungsi berbeda.
+
+## 03. Entitas yang Berinteraksi
+
+<details open>
+<summary><b>01 — ADMIN / PENGELOLA PARKIR</b></summary>
+
+<img src="https://img.shields.io/badge/ROLE-SYSTEM%20MANAGEMENT-2563EB?style=flat-square"/>
+
+Admin atau Pengelola Parkir memiliki peran dalam mengatur dan memantau kondisi area parkir melalui sistem. Admin dapat melakukan pengaturan status slot serta melihat informasi yang ditampilkan pada dashboard monitoring.
+
+**Tanggung jawab utama:**
+- Mengatur status tempat parkir.
+- Mengelola kondisi area parkir.
+- Memantau jumlah slot kosong dan terisi.
+- Melihat informasi serta riwayat aktivitas parkir.
+
+</details>
+
+<details open>
+<summary><b>02 — PETUGAS PARKIR</b></summary>
+
+<img src="https://img.shields.io/badge/ROLE-PARKING%20OPERATIONS-0891B2?style=flat-square"/>
+
+Petugas Parkir berperan dalam menjalankan simulasi aktivitas kendaraan pada area parkir. Melalui sistem, petugas dapat menggambarkan proses kendaraan masuk dan keluar sehingga perubahan kondisi slot dapat dipantau secara digital.
+
+**Tanggung jawab utama:**
+- Menjalankan simulasi kendaraan masuk.
+- Menjalankan simulasi kendaraan keluar.
+- Memantau perubahan status slot.
+- Melihat hasil simulasi aktivitas parkir.
+
+</details>
+
+<details open>
+<summary><b>03 — PENGGUNA AREA PARKIR</b></summary>
+
+<img src="https://img.shields.io/badge/ROLE-PARKING%20USER-7C3AED?style=flat-square"/>
+
+Pengguna Area Parkir merupakan pihak yang memanfaatkan sistem untuk memperoleh informasi mengenai kondisi tempat parkir. Melalui website, pengguna dapat melihat denah area parkir dan mengetahui ketersediaan slot sebelum memilih tempat parkir.
+
+**Tanggung jawab utama:**
+- Meminta informasi ketersediaan tempat parkir.
+- Melakukan pencarian slot parkir.
+- Melihat denah digital area parkir.
+- Melihat rekomendasi slot yang tersedia.
+
+</details>
+
+## 04. Mekanisme Pertukaran Data
+
+Pertukaran data terjadi ketika setiap entitas memberikan input kepada sistem dan menerima informasi sesuai dengan kebutuhan masing-masing.
+
+### A. Admin / Pengelola Parkir
+
+<kbd>INPUT</kbd> **Data yang dikirim ke sistem**
+
+- Pengaturan status slot parkir.
+- Pengelolaan area parkir.
+- Permintaan informasi monitoring.
+
+<kbd>OUTPUT</kbd> **Informasi yang diterima**
+
+- Dashboard monitoring.
+- Jumlah slot kosong dan terisi.
+- Informasi tingkat okupansi.
+- Riwayat aktivitas parkir.
+
+### B. Petugas Parkir
+
+<kbd>INPUT</kbd> **Data yang dikirim ke sistem**
+
+- Simulasi kendaraan masuk.
+- Simulasi kendaraan keluar.
+
+<kbd>OUTPUT</kbd> **Informasi yang diterima**
+
+- Status slot parkir.
+- Perubahan kondisi tempat parkir.
+- Hasil simulasi aktivitas parkir.
+
+### C. Pengguna Area Parkir
+
+<kbd>INPUT</kbd> **Data yang dikirim ke sistem**
+
+- Permintaan informasi parkir.
+- Pencarian tempat parkir.
+- Permintaan rekomendasi slot.
+
+<kbd>OUTPUT</kbd> **Informasi yang diterima**
+
+- Informasi ketersediaan slot.
+- Denah digital area parkir.
+- Rekomendasi tempat parkir.
+
+## 05. Ringkasan Aliran Informasi
+
+| Entitas | Informasi Masuk ke Sistem | Informasi dari Sistem |
+|:---|:---|:---|
+| Admin | Pengaturan dan monitoring | Dashboard dan laporan aktivitas |
+| Petugas | Simulasi kendaraan masuk/keluar | Status slot dan hasil simulasi |
+| Pengguna | Pencarian dan permintaan informasi | Ketersediaan serta denah parkir |
+
+## 06. Hubungan dengan Area Parkir Digital
+
+Sistem Smart Parking Digital Twin memiliki area simulasi yang terdiri dari **10 slot parkir**, yang dibagi menjadi dua zona.
+
+<div align="center">
+
+| ZONA A | ZONA B |
+|:---:|:---:|
+| P01 · P02 · P03 | P06 · P07 · P08 |
+| P04 · P05 | P09 · P10 |
+
+<img src="https://img.shields.io/badge/ZONA%20A-05%20SLOT-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ZONA%20B-05%20SLOT-0891B2?style=for-the-badge"/>
+
+</div>
+
+Pembagian zona tersebut membantu penyajian informasi parkir agar lebih teratur. Setiap slot memiliki kode tersendiri sehingga kondisi tempat parkir dapat dikenali melalui peta digital sistem.
+
+## 07. Kesimpulan
+
+Berdasarkan Diagram Konteks, Smart Parking Digital Twin menjadi pusat pengelolaan informasi dan simulasi area parkir. Ketiga entitas memiliki peran yang saling melengkapi, mulai dari pengaturan sistem, pelaksanaan simulasi kendaraan, hingga pencarian informasi tempat parkir.
+
+Dengan adanya sistem ini, pemantauan kondisi area parkir dapat dilakukan melalui tampilan digital yang lebih terstruktur dan mudah dipahami.
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:081426,50:123B66,100:312E81&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF" width="100%"/>
+
+**KELOMPOK 08 — REKAYASA PERANGKAT LUNAK**
+
+<sub>SYSTEM ANALYSIS & DESIGN · SPRINT 02</sub>
 
 </div>
