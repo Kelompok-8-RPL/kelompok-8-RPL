@@ -1,226 +1,287 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=3000&pause=700&color=38BDF8&center=true&vCenter=true&width=700&lines=PROJECT+CHARTER;SMART+PARKING+DIGITAL+TWIN;PLANNING+THE+FUTURE+OF+PARKING" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=PROJECT%20CHARTER&fontColor=FFFFFF&fontSize=43&fontAlignY=38&desc=PROJECT%20PLANNING%20%7C%20TEAM%20%7C%20EXECUTION&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
 
-# PROJECT CHARTER
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=PLANNING+THE+SYSTEM;DEFINING+THE+SCOPE;BUILDING+SMART+PARKING" />
 
-### SMART PARKING DIGITAL TWIN
-
-**Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin**
-
-![Project](https://img.shields.io/badge/PROJECT-SPD--08-0EA5E9?style=for-the-badge)
-![Sprint](https://img.shields.io/badge/SPRINT-01-14B8A6?style=for-the-badge)
-![Phase](https://img.shields.io/badge/PHASE-INITIATION-6366F1?style=for-the-badge)
+<img src="https://img.shields.io/badge/DOCUMENT-PROJECT%20CHARTER-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%208-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-7C3AED?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ◈ 01 — PROJECT INFORMATION
+<div align="center">
 
-### 🗂️ INFORMASI PROYEK
+# ◈ PROJECT FOUNDATION
 
-| IDENTITAS | KETERANGAN |
-|---|---|
-| Nama Proyek | Smart Parking Digital Twin |
-| Kode Proyek | SPD-08 |
-| Nama Kelompok | Kelompok 8 |
-| Institusi | Universitas Samudra |
-| Program Studi | Informatika |
-| Mata Kuliah | Rekayasa Perangkat Lunak |
-| Project Manager | [Nama Ketua Kelompok] |
-| Jumlah Anggota | 4 Orang |
-| Platform | Web Application |
-| Metodologi | Agile |
-| Status Proyek | Inisiasi |
+### Smart Parking Digital Twin
 
----
+*The planning framework behind the development of an intelligent parking simulation system.*
 
-## ◈ 02 — PROJECT DESCRIPTION
+</div>
 
-### 📌 DESKRIPSI PROYEK
+## 01 / PROJECT INFORMATION
 
-Smart Parking Digital Twin merupakan proyek pengembangan sistem berbasis web yang dirancang untuk melakukan monitoring dan simulasi area parkir menggunakan konsep Digital Twin.
+<table>
+<tr>
+<td width="35%"><b>PROJECT NAME</b></td>
+<td>Smart Parking Digital Twin</td>
+</tr>
+<tr>
+<td><b>PROJECT TITLE</b></td>
+<td>Sistem Monitoring dan Simulasi Area Parkir Berbasis Digital Twin</td>
+</tr>
+<tr>
+<td><b>PROJECT TEAM</b></td>
+<td>Kelompok 8</td>
+</tr>
+<tr>
+<td><b>COURSE</b></td>
+<td>Rekayasa Perangkat Lunak</td>
+</tr>
+<tr>
+<td><b>PLATFORM</b></td>
+<td>Website</td>
+</tr>
+<tr>
+<td><b>METHODOLOGY</b></td>
+<td>Agile / Sprint</td>
+</tr>
+<tr>
+<td><b>PROJECT STATUS</b></td>
+<td>Prototype Development</td>
+</tr>
+</table>
 
-Sistem ini menghadirkan representasi virtual dari area parkir yang memungkinkan pengguna melihat kondisi slot parkir melalui tampilan digital. Informasi yang disajikan meliputi status tempat parkir kosong dan terisi, jumlah ketersediaan slot, serta simulasi perubahan kondisi parkir.
+## 02 / PROJECT VISION
 
-Dalam tahap awal pengembangan, sistem menggunakan data simulasi untuk menggambarkan aktivitas area parkir. Proyek ini diharapkan menjadi prototype yang dapat dikembangkan lebih lanjut sesuai kebutuhan pengelolaan parkir.
+### The Purpose Behind the System
 
----
+Smart Parking Digital Twin dikembangkan untuk menghadirkan gambaran area parkir secara digital sehingga kondisi tempat parkir dapat dipantau dan disimulasikan melalui website.
 
-## ◈ 03 — PROJECT PURPOSE
+Proyek ini berfokus pada pengembangan prototype yang mengintegrasikan dashboard monitoring, peta parkir digital, simulasi kendaraan, dan pengelolaan status slot.
 
-### 🎯 TUJUAN PROYEK
+Melalui pengembangan ini, Kelompok 8 ingin menerapkan konsep Digital Twin dalam bentuk sistem simulasi yang terstruktur, interaktif, dan mudah dipahami.
 
-Tujuan utama dari proyek ini adalah mengembangkan sistem monitoring dan simulasi area parkir berbasis web dengan menerapkan konsep Digital Twin.
+## 03 / PROJECT GOALS
 
-**Sasaran yang ingin dicapai:**
+<div align="center">
 
-1. Membuat aplikasi web untuk monitoring area parkir.
-2. Menampilkan representasi digital area parkir.
-3. Menyediakan informasi slot parkir kosong dan terisi.
-4. Mengembangkan simulasi perubahan kondisi parkir.
-5. Membuat tampilan sistem yang informatif dan mudah digunakan.
-6. Menghasilkan prototype yang dapat diuji dan dikembangkan.
+| GOAL | TARGET |
+|:---:|:---|
+| <img src="https://img.shields.io/badge/01-0891B2?style=for-the-badge"/> | Mengembangkan website Smart Parking Digital Twin. |
+| <img src="https://img.shields.io/badge/02-2563EB?style=for-the-badge"/> | Merepresentasikan 10 slot parkir dalam dua zona. |
+| <img src="https://img.shields.io/badge/03-7C3AED?style=for-the-badge"/> | Menampilkan kondisi parkir melalui dashboard. |
+| <img src="https://img.shields.io/badge/04-0F766E?style=for-the-badge"/> | Mengimplementasikan simulasi kendaraan masuk dan keluar. |
+| <img src="https://img.shields.io/badge/05-0891B2?style=for-the-badge"/> | Menyediakan informasi dan riwayat aktivitas parkir. |
 
----
+</div>
 
-## ◈ 04 — PROJECT SCOPE
+## 04 / PROJECT SCOPE
 
-### 📦 RUANG LINGKUP PROYEK
+### A. IN SCOPE
 
-**A. Ruang Lingkup yang Termasuk**
+<details open>
+<summary><b>Fitur dan pekerjaan yang termasuk dalam proyek</b></summary>
 
-| No. | Kegiatan | Keterangan |
-|---|---|---|
-| 01 | Perancangan sistem | Menganalisis kebutuhan dan merancang alur aplikasi. |
-| 02 | Desain antarmuka | Membuat tampilan aplikasi berbasis web. |
-| 03 | Dashboard monitoring | Menampilkan ringkasan kondisi area parkir. |
-| 04 | Visualisasi parkir | Menampilkan slot parkir secara digital. |
-| 05 | Simulasi parkir | Menggambarkan perubahan status slot. |
-| 06 | Pengujian sistem | Memeriksa fungsi utama aplikasi. |
+- Dashboard monitoring area parkir.
+- Peta digital interaktif 10 slot.
+- Pembagian Zona A dan Zona B.
+- Pencarian slot berdasarkan kode atau plat kendaraan.
+- Filter status slot parkir.
+- Rekomendasi slot parkir.
+- Simulasi kendaraan masuk dan keluar.
+- Pengelolaan status slot tersedia, terisi, dan tidak aktif.
+- Riwayat aktivitas parkir.
+- Antarmuka cek dan pesan slot.
+- Antarmuka preset kondisi dan maintenance.
+- Penyimpanan data simulasi melalui LocalStorage.
+- Dokumentasi dan pengujian prototype.
 
-**B. Ruang Lingkup yang Tidak Termasuk**
+</details>
 
-| No. | Batasan | Keterangan |
-|---|---|---|
-| 01 | Sensor fisik | Belum menggunakan sensor parkir secara langsung. |
-| 02 | Perangkat IoT | Belum mengintegrasikan perangkat keras IoT. |
-| 03 | Pembayaran digital | Belum menyediakan transaksi pembayaran parkir. |
-| 04 | Deteksi kamera | Belum menggunakan kamera untuk mendeteksi kendaraan otomatis. |
+### B. OUT OF SCOPE
 
----
+<details>
+<summary><b>Fitur yang tidak termasuk dalam target prototype saat ini</b></summary>
 
-## ◈ 05 — PROJECT METHODOLOGY
+- Integrasi dengan sensor parkir fisik.
+- Deteksi kendaraan otomatis menggunakan kamera.
+- Integrasi perangkat IoT secara langsung.
+- Sistem pembayaran parkir online.
+- Gerbang parkir otomatis sungguhan.
+- Pengelolaan transaksi parkir komersial.
 
-### 🔄 METODOLOGI PENGEMBANGAN
+</details>
 
-Pengembangan Smart Parking Digital Twin menggunakan pendekatan Agile dengan pembagian pekerjaan ke dalam beberapa Sprint. Metode ini memungkinkan setiap tahapan dikerjakan secara bertahap, mulai dari perencanaan hingga penyelesaian sistem.
+## 05 / SYSTEM DEVELOPMENT PLAN
 
-| Sprint | Fokus Pengembangan |
-|---|---|
-| Sprint 1 | Inisiasi proyek, profil kelompok, profil proyek, dan project charter. |
-| Sprint 2 | Analisis kebutuhan, diagram UML, dan rancangan UI/UX. |
-| Sprint 3 | Implementasi dan pengembangan source code. |
-| Sprint 4 | Pengujian serta evaluasi fungsi sistem. |
-| Sprint 5 | Penyempurnaan dan finalisasi proyek. |
+### Agile Sprint Roadmap
 
----
+```mermaid
+flowchart LR
+    S1["SPRINT 01<br/>Project Planning"] --> S2["SPRINT 02<br/>System Design"]
+    S2 --> S3["SPRINT 03<br/>Development"]
+    S3 --> S4["SPRINT 04<br/>Testing"]
+    S4 --> S5["SPRINT 05<br/>Finalization"]
 
-## ◈ 06 — TEAM AND RESPONSIBILITIES
+    style S1 fill:#164E63,color:#fff,stroke:#22D3EE
+    style S2 fill:#1E3A8A,color:#fff,stroke:#60A5FA
+    style S3 fill:#4C1D95,color:#fff,stroke:#C084FC
+    style S4 fill:#115E59,color:#fff,stroke:#2DD4BF
+    style S5 fill:#312E81,color:#fff,stroke:#818CF8
+```
 
-### 👨‍💻 STRUKTUR TIM PROYEK
+| SPRINT | FOCUS | DELIVERABLE |
+|:---:|:---|:---|
+| 01 | Perencanaan proyek | Profil kelompok, profil proyek, project charter |
+| 02 | Analisis dan desain | Diagram UML dan rancangan sistem |
+| 03 | Pengembangan | Source code dan prototype website |
+| 04 | Pengujian | Hasil pengujian dan perbaikan |
+| 05 | Finalisasi | Dokumentasi, laporan, dan presentasi |
 
-| No. | Nama Anggota | Tanggung Jawab |
-|---|---|---|
-| 01 | Akbar Pratenta | Koordinasi dan pengelolaan proyek. |
-| 02 | Cut Haura Nabrisa | Analisis kebutuhan dan perancangan sistem. |
-| 03 | Nisrinna Syifa Mazaya Salha | Perancangan antarmuka dan dokumentasi. |
-| 04 | Dhiar Asyraf | Pengembangan program dan pengujian sistem. |
+## 06 / TEAM STRUCTURE
 
-*Pembagian tanggung jawab ini merupakan rancangan awal dan dapat disesuaikan dengan kesepakatan tim.*
+### Project Team & Responsibilities
 
----
+| NO. | TEAM MEMBER | INITIAL RESPONSIBILITY |
+|:---:|:---|:---|
+| 01 | **Akbar Pratenta** | Koordinasi kelompok dan pengelolaan proyek |
+| 02 | **Cut Haura Nabrisa** | Analisis kebutuhan dan perancangan sistem |
+| 03 | **Nisrinna Syifa Mazaya Salha** | Desain antarmuka dan dokumentasi |
+| 04 | **Dhiar Asyraf** | Pengembangan program dan pengujian |
 
-## ◈ 07 — PROJECT RESOURCES
+<sub>Pembagian tanggung jawab ini merupakan rancangan awal dan dapat disesuaikan dengan pekerjaan aktual masing-masing anggota.</sub>
 
-### 🧰 SUMBER DAYA PROYEK
+## 07 / PROJECT RESOURCES
 
-| Sumber Daya | Fungsi |
-|---|---|
-| Laptop / Komputer | Perangkat utama pengembangan aplikasi. |
-| Visual Studio Code | Editor untuk menulis dan mengelola source code. |
-| HTML | Membuat struktur halaman web. |
-| CSS | Mengatur desain dan tampilan aplikasi. |
-| JavaScript | Mengatur logika dan interaksi sistem. |
-| GitHub | Mengelola repository serta kolaborasi tim. |
-| Draw.io | Membuat diagram perancangan sistem. |
+### Development Environment
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## ◈ 08 — PROJECT TIMELINE
+**HUMAN RESOURCES**
 
-### 📅 JADWAL PELAKSANAAN
+- 4 anggota kelompok.
+- Koordinasi dan kolaborasi.
+- Analisis kebutuhan.
+- Pengembangan dan pengujian.
 
-Pelaksanaan proyek dibagi berdasarkan tahapan Sprint sesuai jadwal perkuliahan dan kesepakatan kelompok.
+</td>
+<td width="50%" valign="top">
 
-| Tahapan | Aktivitas Utama | Target |
-|---|---|---|
-| Sprint 1 | Perencanaan dan dokumentasi awal. | Dokumen proyek selesai. |
-| Sprint 2 | Analisis dan desain sistem. | Diagram dan rancangan tersedia. |
-| Sprint 3 | Pengembangan aplikasi. | Prototype aplikasi dibuat. |
-| Sprint 4 | Pengujian dan evaluasi. | Fungsi sistem diperiksa. |
-| Sprint 5 | Penyempurnaan akhir. | Proyek siap dipresentasikan. |
+**HARDWARE RESOURCES**
 
----
+- Laptop atau komputer.
+- Koneksi internet.
+- Perangkat untuk pengujian website.
 
-## ◈ 09 — RISK MANAGEMENT
+</td>
+</tr>
+</table>
 
-### ⚠️ IDENTIFIKASI RISIKO DAN PENANGANAN
+### Software & Tools
 
-| Risiko | Dampak | Penanganan |
-|---|---|---|
-| Kesulitan memahami konsep Digital Twin | Proses pengembangan terhambat. | Mempelajari referensi dan melakukan diskusi tim. |
-| Kesalahan source code | Fungsi aplikasi tidak berjalan sesuai rencana. | Melakukan pemeriksaan dan pengujian berkala. |
-| Konflik penggabungan file | Perubahan kode dapat saling bertabrakan. | Mengatur penggunaan GitHub dan koordinasi. |
-| Keterlambatan pengerjaan | Target Sprint tidak tercapai. | Membagi tugas dan menentukan target penyelesaian. |
-| Ketidaksesuaian desain dan implementasi | Hasil aplikasi berbeda dari rancangan. | Melakukan evaluasi setiap tahap pengembangan. |
+| TOOL | ROLE |
+|:---|:---|
+| HTML | Struktur website |
+| CSS | Tampilan antarmuka |
+| JavaScript | Logika dan interaksi |
+| LocalStorage | Penyimpanan data lokal |
+| GitHub | Repository dan kolaborasi |
+| GitHub Pages | Publikasi website |
+| Draw.io | Diagram perancangan |
 
----
+## 08 / PROJECT TIMELINE
 
-## ◈ 10 — SUCCESS CRITERIA
+### Development Milestones
 
-### 🏆 KRITERIA KEBERHASILAN
+| MILESTONE | TARGET |
+|:---|:---|
+| Planning Completed | Dokumen Sprint 1 selesai |
+| System Design Completed | Rancangan Sprint 2 selesai |
+| Prototype Development | Website dikembangkan |
+| Testing & Evaluation | Sistem diuji dan diperbaiki |
+| Final Presentation | Proyek dan laporan difinalisasi |
 
-Proyek Smart Parking Digital Twin dinyatakan berhasil apabila memenuhi beberapa kriteria berikut:
+## 09 / RISK MANAGEMENT
 
-- Aplikasi dapat dijalankan melalui browser.
-- Dashboard mampu menampilkan informasi area parkir.
-- Visualisasi slot parkir dapat ditampilkan dengan baik.
-- Status slot kosong dan terisi dapat diperlihatkan.
-- Simulasi perubahan kondisi parkir dapat berjalan.
-- Dokumentasi dan diagram perancangan tersedia.
-- Fungsi utama sistem telah melalui pengujian.
+### Potential Risks & Solutions
 
----
+| IDENTIFIED RISK | IMPACT | RESPONSE |
+|:---|:---|:---|
+| Kesalahan source code | Fitur tidak berjalan | Debugging dan pengujian |
+| Data simulasi tidak tersimpan | Data berubah setelah halaman dimuat ulang | Pengujian LocalStorage |
+| Perbedaan pemahaman anggota | Hasil pekerjaan tidak konsisten | Koordinasi rutin |
+| Perubahan kebutuhan | Pengerjaan perlu disesuaikan | Evaluasi prioritas |
+| Keterlambatan pengerjaan | Target Sprint terganggu | Pemantauan progres |
 
-## ◈ 11 — PROJECT DELIVERABLES
+## 10 / SUCCESS CRITERIA
 
-### 📁 HASIL AKHIR PROYEK
+### Definition of Success
 
-| No. | Deliverable | Keterangan |
-|---|---|---|
-| 01 | Project Documentation | Dokumentasi perencanaan dan pengembangan. |
-| 02 | System Design | Diagram dan rancangan antarmuka sistem. |
-| 03 | Web Application | Prototype Smart Parking Digital Twin. |
-| 04 | Testing Report | Dokumentasi hasil pengujian sistem. |
-| 05 | Final Presentation | Materi presentasi hasil proyek. |
+<div align="center">
 
----
+<img src="https://img.shields.io/badge/01-WEBSITE%20ACCESSIBLE-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/02-10%20PARKING%20SLOTS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/03-DIGITAL%20MAP-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/04-VEHICLE%20SIMULATION-0F766E?style=flat-square"/>
+<img src="https://img.shields.io/badge/05-ACTIVITY%20HISTORY-0891B2?style=flat-square"/>
 
-## ◈ 12 — PROJECT APPROVAL
+</div>
 
-### ✍️ PERSETUJUAN PROYEK
+Proyek dianggap mencapai target apabila:
 
-Project Charter ini disusun sebagai dasar perencanaan dan pelaksanaan pengembangan Smart Parking Digital Twin oleh Kelompok 8 dalam mata kuliah Rekayasa Perangkat Lunak.
+1. Website dapat diakses dan menampilkan sistem Smart Parking Digital Twin.
+2. Dashboard dapat menampilkan ringkasan kondisi parkir.
+3. Peta digital dapat menampilkan 10 slot parkir.
+4. Pencarian dan filter slot dapat digunakan sesuai rancangan.
+5. Simulasi kendaraan masuk dan keluar berjalan sesuai rancangan.
+6. Perubahan status slot ditampilkan dengan benar.
+7. Riwayat aktivitas dapat menampilkan catatan simulasi.
+8. Penyimpanan data lokal bekerja sesuai rancangan.
+9. Dokumentasi sesuai dengan sistem yang dikembangkan.
 
-Dengan adanya dokumen ini, setiap anggota kelompok diharapkan memahami tujuan, ruang lingkup, tanggung jawab, serta tahapan pengembangan proyek.
+## 11 / PROJECT DELIVERABLES
 
-| PIHAK | NAMA | PERSETUJUAN |
-|---|---|---|
-| Ketua Kelompok | Akbar Pratenta | __________ |
-| Dosen Pengampu | [Nama Dosen] | __________ |
+| NO. | DELIVERABLE | DESCRIPTION |
+|:---:|:---|:---|
+| 01 | Project Documentation | Dokumen perencanaan dan profil proyek |
+| 02 | System Design | Diagram UML dan rancangan sistem |
+| 03 | Website Prototype | Sistem Smart Parking Digital Twin |
+| 04 | Testing Report | Hasil pengujian dan evaluasi |
+| 05 | Final Report | Laporan akhir proyek |
+| 06 | Presentation | Materi presentasi proyek |
+
+## 12 / PROJECT APPROVAL
+
+### Project Authorization
+
+Dokumen Project Charter ini menjadi pedoman awal pelaksanaan proyek Smart Parking Digital Twin oleh Kelompok 8.
+
+Setiap anggota diharapkan memahami tujuan, ruang lingkup, tanggung jawab, serta target pengembangan yang telah disepakati bersama.
+
+| AUTHORIZATION | INFORMATION |
+|:---|:---|
+| Ketua Kelompok | [Akbar Pratenta] |
+| Dosen Pengampu | [Cut ALna Fadhilla, M.Sc.] |
+| Project Team | Kelompok 8 |
+| Project Name | Smart Parking Digital Twin |
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=110&section=footer&text=DESIGN.%20DEVELOP.%20INNOVATE.&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:075985,100:312E81&height=140&section=footer&text=PARKING%20OPERATIONS%20HUB&fontColor=FFFFFF&fontSize=22&fontAlignY=65"/>
 
 **SMART PARKING DIGITAL TWIN**
 
-*PROJECT CHARTER — KELOMPOK 8*
+<sub>KELOMPOK 8 · REKAYASA PERANGKAT LUNAK</sub>
 
-UNIVERSITAS SAMUDRA · INFORMATIKA
+<sub>PLANNING THE SYSTEM — BUILDING THE FUTURE</sub>
 
 </div>
