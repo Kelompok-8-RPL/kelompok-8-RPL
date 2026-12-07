@@ -1,125 +1,128 @@
-# 🅿️ SMART PARKING DIGITAL TWIN
 
-![Activity](https://img.shields.io/badge/SPRINT_2-ACTIVITY_DIAGRAM-9333EA?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-SMART_PARKING-2563EB?style=for-the-badge)
+<div align="center">
 
-> **Dokumentasi Activity Diagram**
->
-> Menggambarkan alur aktivitas dan pengambilan keputusan sistem berdasarkan ketersediaan slot parkir.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;SYSTEM+ANALYSIS+%26+DESIGN;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
----
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
 
-## 📌 01. Deskripsi Diagram
+### SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN
 
-Activity Diagram merupakan diagram yang digunakan untuk menggambarkan urutan aktivitas atau proses kerja dalam suatu sistem.
+**SPRINT 02 · KELOMPOK 08**
 
-Pada project **Smart Parking Digital Twin**, diagram ini menjelaskan aktivitas mulai dari pengguna membuka aplikasi, sistem melakukan pengecekan ketersediaan slot parkir, hingga menentukan tindakan berdasarkan hasil pemeriksaan tersebut.
-
-## 🖼️ 02. Visualisasi Diagram
-
-<p align="center">
-  <img src="./Diagram%20aktivity.drawio.png" alt="Activity Diagram Smart Parking Digital Twin" width="700">
-</p>
-
-<p align="center">
-  <em>Gambar 1. Activity Diagram Smart Parking Digital Twin</em>
-</p>
+</div>
 
 ---
 
-## 🎯 03. Tujuan Diagram
+## 01 — Pengertian
+
+Activity Diagram merupakan diagram UML yang menggambarkan urutan aktivitas dalam suatu sistem, mulai dari proses awal hingga proses berakhir.
+
+Pada proyek **Smart Parking Digital Twin**, diagram ini menjelaskan alur simulasi kendaraan masuk ke area parkir. Proses tersebut melibatkan Petugas sebagai pengguna dan Sistem Smart Parking sebagai pihak yang memproses setiap aktivitas.
+
+## 02 — Tujuan
 
 Activity Diagram dibuat untuk:
 
-- Menjelaskan tahapan aktivitas dalam sistem.
-- Menggambarkan proses pengecekan ketersediaan slot parkir.
-- Memperlihatkan pengambilan keputusan berdasarkan kondisi parkir.
-- Menjelaskan tindakan sistem ketika slot tersedia maupun penuh.
-- Mempermudah pemahaman terhadap alur kerja aplikasi.
+- Menggambarkan proses simulasi kendaraan masuk.
+- Menjelaskan interaksi antara petugas dan sistem.
+- Menunjukkan proses pemeriksaan ketersediaan slot.
+- Menggambarkan perubahan status slot parkir.
+- Menjelaskan penyimpanan riwayat dan pembaruan dashboard.
 
----
+## 03 — Diagram Aktivitas
 
-## 🔄 04. Alur Aktivitas Sistem
+Diagram berikut menunjukkan alur simulasi kendaraan masuk pada sistem Smart Parking Digital Twin.
 
-### 🚀 A. Proses Memulai Aplikasi
+<div align="center">
 
-Tahap awal dimulai ketika pengguna ingin mengetahui kondisi ketersediaan parkir.
+<img src="./03-activity-diagram.png" width="100%" alt="Activity Diagram Smart Parking Digital Twin"/>
 
-Urutan aktivitas:
+**Gambar 1. Activity Diagram Simulasi Kendaraan Masuk**
 
-1. Pengguna memulai proses.
-2. Pengguna membuka aplikasi Smart Parking.
-3. Sistem melakukan pengecekan ketersediaan slot parkir.
+</div>
 
-### 🔍 B. Pemeriksaan Ketersediaan Slot
+## 04 — Penjelasan Alur Aktivitas
 
-Setelah aplikasi dibuka, sistem melakukan pemeriksaan terhadap kondisi slot parkir.
+### A. Proses Awal
 
-Hasil pemeriksaan akan menentukan salah satu dari dua kondisi berikut:
+**1. Membuka Halaman Smart Parking**
 
-### 🟢 C. Kondisi Pertama — Slot Parkir Tersedia
+Petugas membuka website Smart Parking Digital Twin untuk mulai menggunakan sistem.
 
-Apabila hasil pemeriksaan menunjukkan bahwa slot parkir masih tersedia, aktivitas dilanjutkan sebagai berikut:
+**2. Menampilkan Dashboard dan Peta Parkir**
 
-1. Sistem mengalokasikan slot parkir.
-2. Aplikasi menampilkan informasi slot parkir.
-3. Pengguna menerima informasi mengenai lokasi parkir.
-4. Pengguna menuju lokasi parkir.
-5. Proses selesai.
+Sistem menampilkan dashboard yang berisi informasi kondisi parkir dan peta visual slot parkir pada Zona A dan Zona B.
 
-**Hasil:** Pengguna mendapatkan informasi mengenai slot parkir yang tersedia dan lokasi parkir yang dapat dituju.
+**3. Memilih Slot Parkir**
 
-### 🔴 D. Kondisi Kedua — Slot Parkir Penuh
+Petugas memilih salah satu slot parkir yang akan digunakan untuk simulasi kendaraan masuk.
 
-Apabila hasil pemeriksaan menunjukkan bahwa slot parkir sudah penuh, sistem menjalankan aktivitas alternatif.
+### B. Pemeriksaan Ketersediaan Slot
 
-Urutan aktivitas:
+**4. Memeriksa Status Slot**
 
-1. Aplikasi menampilkan pesan bahwa slot parkir penuh.
-2. Pengguna menerima pemberitahuan bahwa parkir tidak tersedia.
-3. Pengguna mencari slot parkir lain.
-4. Proses selesai.
+Sistem memeriksa status slot yang telah dipilih untuk mengetahui apakah slot tersedia atau tidak.
 
-**Hasil:** Pengguna mengetahui bahwa parkir sudah penuh dan dapat mencari alternatif tempat parkir lainnya.
+**5. Keputusan Ketersediaan Slot**
 
----
+Pada tahap ini terdapat dua kemungkinan:
 
-## ⚖️ 05. Pengambilan Keputusan
+- **Jika tidak tersedia:** Sistem menampilkan informasi bahwa slot tidak tersedia. Petugas kemudian memilih slot lainnya dan sistem melakukan pemeriksaan kembali.
+- **Jika tersedia:** Proses dilanjutkan ke tahap memasukkan nomor plat kendaraan.
 
-Pada Activity Diagram terdapat simbol keputusan (*decision*) yang digunakan untuk menentukan kelanjutan aktivitas berdasarkan hasil pengecekan slot parkir.
+### C. Proses Kendaraan Masuk
 
-| Keputusan | Aktivitas Selanjutnya |
-|---|---|
-| 🟢 **Ya** | Sistem mengalokasikan slot, menampilkan informasi parkir, dan pengguna menuju lokasi parkir. |
-| 🔴 **Tidak** | Aplikasi menampilkan pesan parkir penuh dan pengguna mencari slot parkir lain. |
+**6. Memasukkan Nomor Plat Kendaraan**
 
----
+Petugas memasukkan nomor plat kendaraan sebagai informasi kendaraan yang menggunakan slot parkir.
 
-## 📊 06. Ringkasan Hasil Aktivitas
+**7. Mengubah Status Slot**
 
-| Kondisi | Respons Sistem | Hasil Akhir |
-|---|---|---|
-| 🟢 Slot tersedia | Mengalokasikan dan menampilkan informasi slot. | Pengguna menuju lokasi parkir. |
-| 🔴 Slot penuh | Menampilkan pemberitahuan parkir penuh. | Pengguna mencari parkir lain. |
+Sistem mengubah status slot dari *Tersedia* menjadi *Terisi* berdasarkan simulasi yang dilakukan.
 
----
+**8. Menyimpan Riwayat Aktivitas**
 
-## 📝 07. Kesimpulan
+Sistem menyimpan informasi aktivitas simulasi ke dalam LocalStorage pada browser.
 
-Berdasarkan Activity Diagram, sistem Smart Parking Digital Twin memiliki alur aktivitas yang dimulai dari pengguna membuka aplikasi hingga sistem menentukan tindakan berdasarkan ketersediaan slot parkir.
+**9. Memperbarui Dashboard**
 
-Sistem memiliki dua kemungkinan proses. Ketika slot parkir tersedia, sistem akan mengalokasikan slot dan menampilkan informasi lokasi parkir kepada pengguna. Sementara itu, ketika parkir penuh, aplikasi akan memberikan pemberitahuan agar pengguna dapat mencari tempat parkir lain.
+Sistem memperbarui tampilan dashboard dan peta parkir agar perubahan status slot dapat terlihat.
 
-Dengan adanya Activity Diagram, proses kerja sistem dapat digambarkan secara lebih terstruktur dan menjadi acuan dalam tahap perancangan serta pengembangan aplikasi Smart Parking Digital Twin.
+**10. Proses Selesai**
+
+Setelah seluruh tahapan berhasil dilakukan, simulasi kendaraan masuk dinyatakan selesai.
+
+## 05 — Aktor yang Terlibat
+
+| Aktor | Peran |
+|:---|:---|
+| Petugas | Membuka sistem, memilih slot parkir, dan memasukkan nomor plat kendaraan. |
+| Sistem Smart Parking | Memeriksa status slot, memperbarui data, menyimpan riwayat, dan menampilkan informasi parkir. |
+
+## 06 — Aturan Proses
+
+Beberapa aturan yang diterapkan dalam simulasi kendaraan masuk adalah:
+
+- Slot berstatus **Tersedia** dapat digunakan.
+- Slot berstatus **Terisi** tidak dapat digunakan oleh kendaraan lain.
+- Slot berstatus **Tidak Aktif** tidak dapat digunakan selama belum diaktifkan kembali.
+- Jika slot tidak tersedia, petugas harus memilih slot lainnya.
+- Setelah simulasi berhasil, sistem memperbarui status slot dan menyimpan riwayat aktivitas.
+
+## 07 — Kesimpulan
+
+Activity Diagram ini menggambarkan proses simulasi kendaraan masuk pada Smart Parking Digital Twin secara terstruktur. Melalui diagram tersebut, dapat diketahui bagaimana petugas memilih slot parkir, bagaimana sistem memeriksa ketersediaannya, serta bagaimana perubahan status dan riwayat aktivitas diproses. Diagram ini menjadi gambaran alur kerja sistem sebelum proses implementasi lebih lanjut.
 
 ---
 
 <div align="center">
 
-**SMART PARKING DIGITAL TWIN**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-*Smart Monitoring • Parking Availability • Digital Parking System*
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
-<sub>Dokumentasi Rekayasa Perangkat Lunak — Sprint 2</sub>
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
 
 </div>
