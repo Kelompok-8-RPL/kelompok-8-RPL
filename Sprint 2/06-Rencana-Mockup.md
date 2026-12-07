@@ -1,7 +1,7 @@
-```markdown
+```html
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;UI%2FUX+MOCKUP;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;RENCANA+MOCKUP;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
@@ -34,37 +34,37 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 ## ◈ 02 — Visualisasi Rancangan UI/UX
 
-### 01 — Main Interface
+### 01 — MAIN INTERFACE
 
 <div align="center">
 
 <img src="./mockup-ui-smart-parking-1.png" alt="Mockup Tampilan Utama Smart Parking" width="95%"/>
 
-**Gambar 1. Rancangan Tampilan Utama**
+<strong>Gambar 1. Rancangan Tampilan Utama</strong>
 
 </div>
 
 ---
 
-### 02 — Parking Monitoring
+### 02 — PARKING MONITORING
 
 <div align="center">
 
 <img src="./mockup-ui-smart-parking-2.png" alt="Mockup Monitoring Area Parkir" width="95%"/>
 
-**Gambar 2. Rancangan Monitoring Area Parkir**
+<strong>Gambar 2. Rancangan Monitoring Area Parkir</strong>
 
 </div>
 
 ---
 
-### 03 — System Features
+### 03 — SYSTEM FEATURES
 
 <div align="center">
 
 <img src="./mockup-ui-smart-parking-3.png" alt="Mockup Fitur Smart Parking" width="95%"/>
 
-**Gambar 3. Rancangan Fitur dan Pengelolaan Sistem**
+<strong>Gambar 3. Rancangan Fitur dan Pengelolaan Sistem</strong>
 
 </div>
 
@@ -93,11 +93,11 @@ Desain menggunakan kombinasi warna gelap dan aksen cerah untuk membedakan bagian
 
 | Warna | Kode | Identitas Desain |
 |---|:---:|---|
-| <img src="https://placehold.co/70x25/080F1E/080F1E.png" width="70"/> | `#080F1E` | Deep Navy — Latar utama |
-| <img src="https://placehold.co/70x25/2563EB/2563EB.png" width="70"/> | `#2563EB` | Blue — Elemen navigasi |
-| <img src="https://placehold.co/70x25/38BDF8/38BDF8.png" width="70"/> | `#38BDF8` | Cyan — Aksen informasi |
-| <img src="https://placehold.co/70x25/2DD4BF/2DD4BF.png" width="70"/> | `#2DD4BF` | Teal — Indikator tersedia |
-| <img src="https://placehold.co/70x25/7C3AED/7C3AED.png" width="70"/> | `#7C3AED` | Purple — Aksen pendukung |
+| <img src="https://placehold.co/100x35/080F1E/080F1E.png" width="100"/> | `#080F1E` | **Deep Navy** — Latar utama |
+| <img src="https://placehold.co/100x35/2563EB/2563EB.png" width="100"/> | `#2563EB` | **Blue** — Elemen navigasi |
+| <img src="https://placehold.co/100x35/38BDF8/38BDF8.png" width="100"/> | `#38BDF8` | **Cyan** — Aksen informasi |
+| <img src="https://placehold.co/100x35/2DD4BF/2DD4BF.png" width="100"/> | `#2DD4BF` | **Teal** — Indikator tersedia |
+| <img src="https://placehold.co/100x35/7C3AED/7C3AED.png" width="100"/> | `#7C3AED` | **Purple** — Aksen pendukung |
 
 **Komponen informasi status parkir:**
 
