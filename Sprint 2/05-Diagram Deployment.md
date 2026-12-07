@@ -1,14 +1,13 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D20,50:123B66,100:075985&height=150&section=header&text=DEPLOYMENT%20DIAGRAM&fontSize=30&fontColor=FFFFFF&fontAlignY=40&desc=SMART%20PARKING%20DIGITAL%20TWIN&descSize=15&descAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+ACTIVITY;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=SYSTEM+DEPLOYMENT+DESIGN;WEB-BASED+PARKING+SIMULATION;SPRINT+02+-+KELOMPOK+08" />
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
 
-<br>
-
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-123B66?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/SPRINT-02-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-05-7C3AED?style=for-the-badge"/>
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 </div>
 
