@@ -5,6 +5,7 @@
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
+
 **SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 \<sub>INTERFACE DESIGN · USER EXPERIENCE · SYSTEM DEVELOPMENT\</sub>
@@ -19,11 +20,14 @@ UI/UX Mockup merupakan rancangan visual yang menjadi acuan dalam pengembangan an
 
 Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah dipahami, serta tampilan yang konsisten pada setiap halaman.
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/01-MONITORING-0B3B65?style=flat-square](https://img.shields.io/badge/01-MONITORING-0B3B65?style=flat-square)"/> \<img src="[https://img.shields.io/badge/02-INFORMATION-164E8A?style=flat-square](https://img.shields.io/badge/02-INFORMATION-164E8A?style=flat-square)"/> \<img src="[https://img.shields.io/badge/03-SIMULATION-5B3AAE?style=flat-square](https://img.shields.io/badge/03-SIMULATION-5B3AAE?style=flat-square)"/> \<img src="[https://img.shields.io/badge/04-MANAGEMENT-0F766E?style=flat-square](https://img.shields.io/badge/04-MANAGEMENT-0F766E?style=flat-square)"/>
+<img src="https://img.shields.io/badge/01-MONITORING-0B3B65?style=flat-square"/>
+<img src="https://img.shields.io/badge/02-INFORMATION-164E8A?style=flat-square"/>
+<img src="https://img.shields.io/badge/03-SIMULATION-5B3AAE?style=flat-square"/>
+<img src="https://img.shields.io/badge/04-MANAGEMENT-0F766E?style=flat-square"/>
 
-\</div>
+</div>
 
 ## ◈ 02 — VISUALISASI RANCANGAN UI/UX
 
