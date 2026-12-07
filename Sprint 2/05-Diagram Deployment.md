@@ -1,132 +1,175 @@
-
 <div align="center">
 
-# 🚗 SMART PARKING DIGITAL TWIN
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DEPLOYMENT+DIAGRAM;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-### DEPLOYMENT DIAGRAM
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
 
-*Sistem Simulasi dan Monitoring Area Parkir Berbasis Web*
-
-![Sprint](https://img.shields.io/badge/SPRINT-2-blue?style=for-the-badge)
-![Dokumentasi](https://img.shields.io/badge/DOKUMENTASI-DEPLOYMENT-green?style=for-the-badge)
-![Project](https://img.shields.io/badge/PROJECT-SMART_PARKING-purple?style=for-the-badge)
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 </div>
 
 ---
 
-## 📖 1. Gambaran Umum
-
-Deployment Diagram merupakan diagram yang menggambarkan bagaimana komponen suatu sistem ditempatkan dan dijalankan pada perangkat tertentu.
-
-Pada proyek **Smart Parking Digital Twin**, Deployment Diagram menjelaskan hubungan antara perangkat pengguna, web browser, dan komponen aplikasi yang digunakan untuk menjalankan sistem simulasi parkir.
-
-Sistem ini dirancang untuk membantu pengguna memantau kondisi area parkir secara digital, melihat ketersediaan slot, serta mengetahui perubahan status tempat parkir melalui dashboard.
-
----
-
-## 🖥️ 2. Deployment Diagram
-
-Berikut merupakan rancangan Deployment Diagram dari sistem Smart Parking Digital Twin.
-
 <div align="center">
 
-![Deployment Diagram Smart Parking Digital Twin](Diagram%20Deployment.png)
+## ◈ 01 — DEPLOYMENT OVERVIEW
 
-**Gambar 1. Deployment Diagram Smart Parking Digital Twin**
+### SYSTEM ARCHITECTURE & RUNTIME ENVIRONMENT
+
+*Menggambarkan penempatan artefak aplikasi web dan penyimpanan data pada lingkungan eksekusi.*
 
 </div>
 
-Diagram tersebut memperlihatkan hubungan antara perangkat pengguna, browser, dan komponen aplikasi yang mendukung proses simulasi parkir.
+Deployment Diagram merupakan diagram UML yang menggambarkan tata letak fisik maupun lingkungan eksekusi perangkat lunak beserta artefak dan jalur komunikasinya. Pada proyek **Smart Parking Digital Twin**, aplikasi berjalan sebagai simulasi berbasis web **tanpa sensor IoT fisik**, di mana berkas antarmuka/logika web dimuat ke peramban pengguna dan seluruh status **10 slot parkir** (`P01–P10` pada Zona A dan Zona B dengan status **Tersedia**, **Terisi**, dan **Tidak Aktif**) serta riwayat aktivitas disimpan secara lokal pada *Browser LocalStorage*.
+
+<details>
+<summary><b>◈ Informasi Deployment</b></summary>
+
+| IDENTITAS | KETERANGAN |
+|---|---|
+| Nama Diagram | Deployment Diagram |
+| Nama Project | Smart Parking Digital Twin |
+| Jenis Diagram | UML Deployment Diagram |
+| Sprint | Sprint 2 |
+| Model Eksekusi | Web Client-Side Simulation (Tanpa Sensor IoT Fisik) |
+| Penyimpanan Data | Browser LocalStorage |
+
+</details>
 
 ---
 
-## ⚙️ 3. Komponen Sistem
+## ◈ 02 — DEPLOYMENT NODES & ARTIFACTS
 
-Berikut adalah komponen yang terdapat dalam rancangan Deployment Diagram.
+<div align="center">
 
-| No. | Komponen | Fungsi |
+### ENVIRONMENT LAYERS
+
+*Tiga komponen utama yang menopang operasional simulasi parkir digital.*
+
+</div>
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### ⬡ NODE 01
+
+**STATIC WEB HOSTING**
+
+<img src="https://img.shields.io/badge/LAYER-WEB%20ARTIFACTS-2563EB?style=flat-square"/>
+
+</td>
+<td width="33%" align="center">
+
+### ⬡ NODE 02
+
+**WEB BROWSER RUNTIME**
+
+<img src="https://img.shields.io/badge/LAYER-UI%20%26%20SIMULATION-0891B2?style=flat-square"/>
+
+</td>
+<td width="33%" align="center">
+
+### ⬡ NODE 03
+
+**BROWSER LOCALSTORAGE**
+
+<img src="https://img.shields.io/badge/LAYER-CLIENT%20PERSISTENCE-7C3AED?style=flat-square"/>
+
+</td>
+</tr>
+</table>
+
+| KOMPONEN / NODE | PERAN DALAM SISTEM |
+|---|---|
+| Static Web Hosting | Menyediakan berkas aplikasi web statis (HTML, gaya visual, skrip logika, dan aset) agar dapat diakses melalui peramban. |
+| Web Browser Runtime | Menjalankan antarmuka dashboard, denah slot (`P01–P10` Zona A & B), pencarian/rekomendasi, simulasi masuk/keluar, preset, serta ekspor riwayat JSON. |
+| Browser LocalStorage | Menyimpan data kondisi slot (**Tersedia**, **Terisi**, **Tidak Aktif**) dan catatan riwayat aktivitas secara persisten di peramban klien tanpa server basis data eksternal maupun sensor IoT. |
+
+---
+
+## ◈ 03 — DEPLOYMENT UML DIAGRAM
+
+<div align="center">
+
+### SMART PARKING DIGITAL TWIN
+
+*Visualisasi lingkungan deployment, artefak, dan jalur komunikasi sistem.*
+
+<img src="./04-diagram-deployment.png" width="100%" alt="Deployment Diagram Smart Parking Digital Twin"/>
+
+**FIGURE 01 — DEPLOYMENT DIAGRAM SMART PARKING DIGITAL TWIN**
+
+</div>
+
+---
+
+## ◈ 04 — ARTIFACT & CONNECTION MATRIX
+
+### RUNTIME DISTRIBUTION DETAILS
+
+Rangkuman penempatan artefak dan interaksi antar bagian pada lingkungan deployment simulasi web.
+
+| NO. | ELEMEN DEPLOYMENT | FUNGSI & KETERANGAN |
 |:---:|---|---|
-| 01 | Perangkat Pengguna | Perangkat untuk mengakses aplikasi. |
-| 02 | Web Browser | Menjalankan dan menampilkan aplikasi web. |
-| 03 | HTML | Membentuk struktur halaman aplikasi. |
-| 04 | CSS | Mengatur tampilan dan tata letak halaman. |
-| 05 | JavaScript | Menjalankan fungsi dan simulasi parkir. |
-| 06 | LocalStorage | Menyimpan data pada browser apabila diterapkan dalam program. |
+| 01 | Berkas Aplikasi Web | Memuat struktur halaman, tata letak denah (`P01–P10` Zona A & B), dan skrip simulasi ke peramban. |
+| 02 | Antarmuka Web (UI) | Menampilkan dashboard okupansi, denah slot, pencarian slot/plat, rekomendasi, panel kontrol, dan riwayat. |
+| 03 | Modul Simulasi & Pengelolaan | Memproses simulasi kendaraan masuk/keluar, perubahan status slot (**Tersedia**, **Terisi**, **Tidak Aktif**), preset, dan ekspor JSON. |
+| 04 | Browser LocalStorage | Menyimpan dan memuat ulang data slot serta log aktivitas agar tetap terjaga saat halaman dimuat ulang. |
 
 ---
 
-## 🔄 4. Alur Kerja Sistem
+## ◈ 05 — DEPLOYMENT NOTES
 
-Proses kerja Smart Parking Digital Twin berlangsung melalui tahapan berikut:
+### ENVIRONMENT CHARACTERISTICS
 
-**01. Akses Aplikasi**
+<details>
+<summary><b>01 — SIMULASI WEB TANPA SENSOR IOT FISIK</b></summary>
 
-Pengguna membuka aplikasi Smart Parking Digital Twin melalui perangkat yang digunakan.
+Seluruh perubahan kondisi parkir pada 10 slot (`P01–P10` Zona A dan Zona B) dihasilkan melalui simulasi antarmuka (simulasi kendaraan masuk/keluar, ubah status manual, slot tidak aktif, dan preset), bukan dari perangkat keras sensor IoT di lapangan.
 
-**02. Pemrosesan melalui Browser**
+</details>
 
-Web browser memuat halaman aplikasi agar dapat digunakan oleh pengguna.
+<details>
+<summary><b>02 — PENYIMPANAN LOKAL DI BROWSER LOCALSTORAGE</b></summary>
 
-**03. Tampilan Antarmuka**
+Data slot dan riwayat aktivitas dikelola di sisi klien menggunakan *Browser LocalStorage*, sehingga perubahan tetap tersimpan di peramban perangkat yang digunakan dan dapat diekspor ke berkas JSON.
 
-HTML membentuk struktur halaman, sedangkan CSS mengatur tampilan dan tata letak aplikasi.
-
-**04. Proses Simulasi**
-
-JavaScript menjalankan fungsi sistem, seperti simulasi kendaraan masuk, kendaraan keluar, dan perubahan status slot parkir.
-
-**05. Informasi Dashboard**
-
-Hasil simulasi ditampilkan pada dashboard sehingga kondisi area parkir dapat dipantau secara digital.
+</details>
 
 ---
 
-## 👥 5. Aktor dan Hak Akses
+## ◈ 06 — DIAGRAM OBJECTIVES
 
-Sistem Smart Parking Digital Twin memiliki tiga jenis aktor dengan peran masing-masing.
+<div align="center">
 
-### 🛠️ Admin / Pengelola Parkir
+| OBJECTIVE | DESCRIPTION |
+|:---:|---|
+| **01** | Menggambarkan lingkungan tempat aplikasi web simulasi dijalankan. |
+| **02** | Menunjukkan artefak utama yang dimuat dan dieksekusi di sisi klien. |
+| **03** | Menjelaskan hubungan antara antarmuka/logika simulasi dengan *Browser LocalStorage*. |
+| **04** | Memperjelas batas arsitektur simulasi web tanpa sensor IoT fisik. |
 
-- Melihat informasi melalui dashboard.
-- Memantau kondisi slot parkir.
-- Melakukan simulasi kendaraan masuk dan keluar.
-- Melihat riwayat perubahan status apabila fitur tersedia.
-
-### 🅿️ Petugas Parkir
-
-- Memantau kondisi area parkir.
-- Melihat status ketersediaan slot.
-- Melakukan simulasi kendaraan masuk dan keluar.
-
-### 👤 Pengguna Area Parkir
-
-- Melihat dashboard parkir.
-- Melihat peta digital yang menampilkan 10 slot parkir.
-- Mengetahui jumlah slot yang tersedia dan terisi.
+</div>
 
 ---
 
-## 📌 6. Batasan Implementasi
+## ◈ 07 — CONCLUSION
 
-Smart Parking Digital Twin dirancang sebagai sistem simulasi berbasis web. Oleh karena itu, perubahan status slot parkir dilakukan melalui fitur aplikasi dan bukan berdasarkan pembacaan sensor fisik atau perangkat IoT secara langsung.
+### DEFINING THE SYSTEM DEPLOYMENT
 
-Penyimpanan data menggunakan LocalStorage hanya berlaku apabila fitur tersebut benar-benar diterapkan dalam kode program.
-
----
-
-## 🎯 7. Kesimpulan
-
-Berdasarkan Deployment Diagram yang telah dibuat, Smart Parking Digital Twin dirancang untuk dijalankan melalui perangkat pengguna dengan bantuan web browser dan komponen aplikasi berbasis web.
-
-Diagram ini memberikan gambaran mengenai hubungan antarbagian sistem sehingga proses pengembangan dan implementasi dapat dilakukan secara lebih terarah.
+Deployment Diagram **Smart Parking Digital Twin** menegaskan bahwa sistem diimplementasikan sebagai aplikasi web yang dimuat ke peramban klien dengan logika simulasi dan penyimpanan data pada *Browser LocalStorage*, tanpa ketergantungan pada perangkat keras sensor IoT fisik. Struktur ini selaras dengan Use Case, Activity, dan Sequence Diagram serta memudahkan pengujian maupun publikasi proyek.
 
 ---
 
 <div align="center">
 
-**SMART PARKING DIGITAL TWIN**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120§ion=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-*RPL — SPRINT 2 | KELOMPOK 8*
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
+
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
 
 </div>
