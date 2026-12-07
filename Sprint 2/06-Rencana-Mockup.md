@@ -1,15 +1,10 @@
+<div align="center">
 
-&#x20;\<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;RENCANA+MOCKUP;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=SMART+PARKING+DIGITAL+TWIN;USER+INTERFACE+%26+USER+EXPERIENCE;DESIGN+CONCEPT+-+SPRINT+02](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=28\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=SMART+PARKING+DIGITAL+TWIN;USER+INTERFACE+%26+USER+EXPERIENCE;DESIGN+CONCEPT+-+SPRINT+02)" width="100%"/>
-
-\<img src="[https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge](https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/DESIGN-UI%2FUX-7C3AED?style=for-the-badge](https://img.shields.io/badge/DESIGN-UI%2FUX-7C3AED?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/STATUS-DESIGN%20DOCUMENT-0F766E?style=for-the-badge](https://img.shields.io/badge/STATUS-DESIGN%20DOCUMENT-0F766E?style=for-the-badge)"/>
-
-\<br/>
-
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
 **SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 \<sub>INTERFACE DESIGN · USER EXPERIENCE · SYSTEM DEVELOPMENT\</sub>
@@ -30,27 +25,35 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 \</div>
 
-
 ## ◈ 02 — VISUALISASI RANCANGAN UI/UX
 
 <div align="center">
 
 ### 01 — MAIN INTERFACE
 
-<img src="./mockup-ui-smart-parking-1.png" width="100%"/>
+<img src="./mockup-ui-smart-parking-1.png" alt="Mockup Tampilan Utama Smart Parking" width="95%"/>
 
-**Gambar 1. Rancangan Tampilan Utama**
+<strong>Gambar 1. Rancangan Tampilan Utama</strong>
 
 <br/>
 <hr/>
 
 ### 02 — PARKING MONITORING
 
-<img src="./mockup-ui-smart-parking-2.png" width="100%"/>
-**Gambar 2. Rancangan Monitoring Area Parkir**
+<img src="./mockup-ui-smart-parking-2.png" alt="Mockup Monitoring Area Parkir" width="95%"/>
+
+<strong>Gambar 2. Rancangan Monitoring Area Parkir</strong>
 
 <br/>
 <hr/>
+
+### 03 — SYSTEM FEATURES
+
+<img src="./mockup-ui-smart-parking-3.png" alt="Mockup Fitur Smart Parking" width="95%"/>
+
+<strong>Gambar 3. Rancangan Fitur dan Pengelolaan Sistem</strong>
+
+</div>
 
 ### 03 — SYSTEM FEATURES
 
@@ -147,15 +150,12 @@ Sistem memiliki sepuluh slot parkir, yaitu P01–P05 pada Zona A dan P06–P10 p
 Rancangan UI/UX ini menjadi pedoman visual dalam proses pengembangan Smart Parking Digital Twin. Melalui pembagian halaman dan penyusunan fitur yang terstruktur, antarmuka diharapkan dapat membantu pengguna memahami kondisi area parkir, melakukan pencarian slot, serta menjalankan simulasi dengan lebih mudah.
 
 ---
+<div align="center">
 
-\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=130&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080F1E,45:123B66,100:312E81\&height=130\&section=footer\&text=SMART%20PARKING%20DIGITAL%20TWIN\&fontSize=20\&fontColor=FFFFFF\&animation=fadeIn)" width="100%"/>
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
-\<img src="[https://img.shields.io/badge/KELOMPOK-08-123B66?style=for-the-badge](https://img.shields.io/badge/KELOMPOK-08-123B66?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/UNIVERSITAS-SAMUDRA-075985?style=for-the-badge](https://img.shields.io/badge/UNIVERSITAS-SAMUDRA-075985?style=for-the-badge)"/>
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
 
-**REKAYASA PERANGKAT LUNAK**
-
-\<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02\</sub>
-
-\</div>
+</div>
