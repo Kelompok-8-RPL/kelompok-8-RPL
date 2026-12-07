@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=PROJECT%20CHARTER&fontColor=FFFFFF&fontSize=43&fontAlignY=38&desc=PROJECT%20PLANNING%20%7C%20TEAM%20%7C%20EXECUTION&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=PROJECT%20CHARTER&fontColor=FFFFFF&fontSize=43&fontAlignY=38&desc=
+PROJECT%20PLANNING%20%7C%20TEAM%20%7C%20EXECUTION&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=PLANNING+THE+SYSTEM;DEFINING+THE+SCOPE;BUILDING+SMART+PARKING" />
 
