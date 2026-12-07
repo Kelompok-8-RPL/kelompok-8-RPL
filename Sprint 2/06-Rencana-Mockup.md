@@ -63,13 +63,6 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 </div>
 
-### 03 — SYSTEM FEATURES
-
-<img src="./mockup-ui-smart-parking-3.png" width="100%"/>
-**Gambar 3. Rancangan Fitur dan Pengelolaan Sistem**
-
-</div>
-
 ## ◈ 03 — Struktur Halaman dan Fungsionalitas
 
 Setiap halaman dirancang berdasarkan fungsi yang dibutuhkan dalam sistem Smart Parking Digital Twin.
