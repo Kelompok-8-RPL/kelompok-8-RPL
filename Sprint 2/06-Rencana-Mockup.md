@@ -1,168 +1,176 @@
-```html
-<div align="center">
+&#x20;\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;RENCANA+MOCKUP;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D20,40:123B66,75:075985,100:312E81&text=UI%2FUX%20MOCKUP&fontColor=FFFFFF&fontSize=43&fontAlignY=38&desc=SMART%20PARKING%20DIGITAL%20TWIN&descSize=14&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:080D20,40:123B66,75:075985,100:312E81\&text=UI%2FUX%20MOCKUP\&fontColor=FFFFFF\&fontSize=43\&fontAlignY=38\&desc=SMART%20PARKING%20DIGITAL%20TWIN\&descSize=14\&descAlignY=58\&animation=fadeIn)" width="100%"/>
 
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DOCUMENT-UI%2FUX%20MOCKUP-7C3AED?style=for-the-badge"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=700&lines=DESIGNING+THE+USER+INTERFACE;PLANNING+THE+MOBILE+EXPERIENCE;SMART+PARKING+SYSTEM](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=16\&duration=2800\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=700\&lines=DESIGNING+THE+USER+INTERFACE;PLANNING+THE+MOBILE+EXPERIENCE;SMART+PARKING+SYSTEM)"/>
 
-# SMART PARKING DIGITAL TWIN
+\<img src="[https://img.shields.io/badge/DOCUMENT-UI%2FUX%20MOCKUP-0891B2?style=for-the-badge](https://img.shields.io/badge/DOCUMENT-UI%2FUX%20MOCKUP-0891B2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/SPRINT-02-2563EB?style=for-the-badge](https://img.shields.io/badge/SPRINT-02-2563EB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge](https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge)"/>
 
-**RANCANGAN ANTARMUKA DAN PENGALAMAN PENGGUNA**
-
-<sub>USER INTERFACE DESIGN · USER EXPERIENCE · SYSTEM PROTOTYPE</sub>
-
-</div>
+\</div>
 
 ---
 
-## ◈ 01 — Gambaran Perancangan
+\<div align="center">
 
-UI/UX Mockup merupakan rancangan visual yang menjadi acuan dalam pengembangan antarmuka Smart Parking Digital Twin. Perancangan ini dibuat untuk memperlihatkan bagaimana pengguna berinteraksi dengan sistem, mulai dari melihat kondisi area parkir hingga menjalankan simulasi kendaraan.
+# ◈ RANCANGAN ANTARMUKA SISTEM
 
-Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah dipahami, serta tampilan yang konsisten pada setiap halaman.
+### Smart Parking Digital Twin
 
-<div align="center">
+*UI/UX Design & Rencana Mockup*
 
-<img src="https://img.shields.io/badge/01-MONITORING-0B3B65?style=flat-square"/>
-<img src="https://img.shields.io/badge/02-INFORMATION-164E8A?style=flat-square"/>
-<img src="https://img.shields.io/badge/03-SIMULATION-5B3AAE?style=flat-square"/>
-<img src="https://img.shields.io/badge/04-MANAGEMENT-0F766E?style=flat-square"/>
+\</div>
 
-</div>
+## 01 / GAMBARAN MOCKUP
 
-## ◈ 02 — Visualisasi Rancangan UI/UX
+Rancangan mockup ini dibuat sebagai gambaran awal tampilan dan alur penggunaan sistem **Smart Parking Digital Twin**. Desain antarmuka mengutamakan tampilan yang sederhana, modern, dan mudah digunakan.
 
-### 01 — MAIN INTERFACE
+Mockup dirancang dengan konsep tampilan aplikasi mobile, menggunakan kombinasi warna navy, biru, dan cyan agar sesuai dengan tema teknologi dan sistem parkir digital.
 
-<div align="center">
+Rancangan ini menjadi acuan dalam proses pengembangan tampilan website, mulai dari dashboard hingga pengelolaan aktivitas parkir.
 
-<img src="./mockup-ui-smart-parking-1.png" alt="Mockup Tampilan Utama Smart Parking" width="95%"/>
+### Design Concept
 
-<strong>Gambar 1. Rancangan Tampilan Utama</strong>
+| ELEMEN        | KONSEP PERANCANGAN             |
+| :------------ | :----------------------------- |
+| Tema          | Modern Digital Parking         |
+| Platform      | Mobile UI/UX Concept           |
+| Warna utama   | Navy, Blue, Cyan               |
+| Gaya tampilan | Minimalis dan modern           |
+| Navigasi      | Sederhana dan terstruktur      |
+| Fokus desain  | Monitoring dan simulasi parkir |
 
-</div>
+## 02 / RANCANGAN TAMPILAN
 
----
+### Mobile Application Interface
 
-### 02 — PARKING MONITORING
+Mockup direncanakan memiliki beberapa halaman utama yang saling terhubung. Setiap halaman memiliki fungsi berbeda untuk mendukung proses monitoring dan simulasi parkir.
 
-<div align="center">
+| NO. | HALAMAN                   | RANCANGAN FUNGSI                                                     |
+| :-: | :------------------------ | :------------------------------------------------------------------- |
+|  01 | Splash Screen             | Tampilan pembuka dengan identitas Smart Parking Digital Twin.        |
+|  02 | Dashboard                 | Menampilkan ringkasan kondisi parkir dan jumlah slot.                |
+|  03 | Denah Parkir              | Menampilkan peta digital slot parkir Zona A dan Zona B.              |
+|  04 | Detail Slot               | Menampilkan informasi kode slot dan status parkir.                   |
+|  05 | Simulasi Kendaraan Masuk  | Menampilkan proses simulasi kendaraan masuk dan pemilihan slot.      |
+|  06 | Simulasi Kendaraan Keluar | Menampilkan proses kendaraan keluar dari area parkir.                |
+|  07 | Riwayat Aktivitas         | Menampilkan catatan aktivitas kendaraan dan perubahan status slot.   |
+|  08 | Pengaturan                | Menyediakan pengaturan status slot dan preset kondisi parkir.        |
+|  09 | Notifikasi                | Menampilkan informasi perubahan kondisi parkir.                      |
+|  10 | Profil                    | Menampilkan informasi pengguna sebagai rancangan antarmuka tambahan. |
 
-<img src="./mockup-ui-smart-parking-2.png" alt="Mockup Monitoring Area Parkir" width="95%"/>
-
-<strong>Gambar 2. Rancangan Monitoring Area Parkir</strong>
-
-</div>
-
----
-
-### 03 — SYSTEM FEATURES
-
-<div align="center">
-
-<img src="./mockup-ui-smart-parking-3.png" alt="Mockup Fitur Smart Parking" width="95%"/>
-
-<strong>Gambar 3. Rancangan Fitur dan Pengelolaan Sistem</strong>
-
-</div>
-
-## ◈ 03 — Struktur Halaman dan Fungsionalitas
-
-Setiap halaman dirancang berdasarkan fungsi yang dibutuhkan dalam sistem Smart Parking Digital Twin.
-
-| No. | Halaman | Fungsi Utama |
-|:---:|---|---|
-| 01 | Dashboard | Menampilkan ringkasan kondisi parkir. |
-| 02 | Denah Parkir | Memperlihatkan posisi dan status slot. |
-| 03 | Detail Slot | Menampilkan informasi slot yang dipilih. |
-| 04 | Pencarian | Mencari nomor slot atau plat kendaraan. |
-| 05 | Rekomendasi | Menampilkan pilihan slot tersedia. |
-| 06 | Simulasi Masuk | Menjalankan simulasi kendaraan masuk. |
-| 07 | Simulasi Keluar | Menjalankan simulasi kendaraan keluar. |
-| 08 | Riwayat Aktivitas | Menampilkan catatan aktivitas simulasi. |
-| 09 | Pengaturan Slot | Mengubah status slot parkir. |
-| 10 | Ekspor Data | Mengunduh riwayat dalam format JSON. |
-
-## ◈ 04 — Konsep Visual dan Komponen Antarmuka
-
-Desain menggunakan kombinasi warna gelap dan aksen cerah untuk membedakan bagian informasi serta status parkir. Komponen antarmuka dibuat dengan mempertimbangkan kemudahan pembacaan dan konsistensi antarhalaman.
-
-**Palet warna utama:**
-
-| Warna | Kode | Identitas Desain |
-|---|:---:|---|
-| <img src="https://placehold.co/100x35/080F1E/080F1E.png" width="100"/> | `#080F1E` | **Deep Navy** — Latar utama |
-| <img src="https://placehold.co/100x35/2563EB/2563EB.png" width="100"/> | `#2563EB` | **Blue** — Elemen navigasi |
-| <img src="https://placehold.co/100x35/38BDF8/38BDF8.png" width="100"/> | `#38BDF8` | **Cyan** — Aksen informasi |
-| <img src="https://placehold.co/100x35/2DD4BF/2DD4BF.png" width="100"/> | `#2DD4BF` | **Teal** — Indikator tersedia |
-| <img src="https://placehold.co/100x35/7C3AED/7C3AED.png" width="100"/> | `#7C3AED` | **Purple** — Aksen pendukung |
-
-**Komponen informasi status parkir:**
-
-| Indikator | Status | Keterangan |
-|:---:|---|---|
-| 🟢 | Tersedia | Slot dapat digunakan. |
-| 🔵 | Terisi | Slot sedang digunakan. |
-| 🔴 | Tidak Aktif | Slot tidak dapat digunakan dalam simulasi. |
-
-## ◈ 05 — Alur Navigasi Antarmuka
-
-Diagram berikut menunjukkan hubungan umum antara halaman utama dan fitur-fitur yang tersedia pada sistem.
+### Alur Fitur Antarmuka
 
 ```mermaid
 flowchart TD
-    A(["SMART PARKING DIGITAL TWIN"]) --> B["Dashboard"]
-    B --> C["Denah Parkir"]
-    B --> D["Pencarian Slot"]
-    B --> E["Rekomendasi Slot"]
-    C --> F["Detail Slot"]
-    B --> G["Simulasi Parkir"]
-    G --> H["Kendaraan Masuk"]
-    G --> I["Kendaraan Keluar"]
-    B --> J["Pengelolaan"]
-    J --> K["Pengaturan Status Slot"]
-    J --> L["Riwayat Aktivitas"]
-    L --> M["Ekspor JSON"]
+    A["SPLASH SCREEN"] --> B["DASHBOARD"]
+    B --> C["DENAH PARKIR"]
+    B --> D["RIWAYAT AKTIVITAS"]
+    B --> E["PENGATURAN"]
 
-    classDef main fill:#0B1F3A,stroke:#38BDF8,color:#FFFFFF
-    classDef feature fill:#142B49,stroke:#2563EB,color:#FFFFFF
-    classDef support fill:#211B45,stroke:#7C3AED,color:#FFFFFF
+    C --> F["DETAIL SLOT"]
+    F --> G["SIMULASI KENDARAAN MASUK"]
+    F --> H["SIMULASI KENDARAAN KELUAR"]
 
-    class A,B main
-    class C,D,E,F,G,H,I feature
-    class J,K,L,M support
+    B --> I["NOTIFIKASI"]
+    B --> J["PROFIL"]
+
+    style A fill:#164E63,color:#fff,stroke:#22D3EE
+    style B fill:#1E3A8A,color:#fff,stroke:#60A5FA
+    style C fill:#312E81,color:#fff,stroke:#818CF8
+    style F fill:#4C1D95,color:#fff,stroke:#C084FC
+    style G fill:#115E59,color:#fff,stroke:#2DD4BF
+    style H fill:#115E59,color:#fff,stroke:#2DD4BF
 ```
 
-## ◈ 06 — Prinsip Perancangan
+## 03 / PENJELASAN TAMPILAN
 
-Beberapa prinsip yang menjadi dasar penyusunan antarmuka:
+### Interface Description
 
-- **Kejelasan Informasi:** Informasi jumlah dan status slot ditampilkan dengan mudah dikenali.
-- **Kemudahan Navigasi:** Fitur utama disusun agar mudah ditemukan.
-- **Konsistensi Tampilan:** Warna, komponen, dan tata letak dibuat seragam.
-- **Efisiensi Penggunaan:** Pengguna dapat mengakses fungsi sistem tanpa alur yang rumit.
+**01 — Splash Screen**
 
-## ◈ 07 — Keterkaitan dengan Implementasi
+Halaman pembuka yang menampilkan nama dan identitas sistem Smart Parking Digital Twin sebelum pengguna masuk ke halaman utama.
 
-Rancangan mockup disesuaikan dengan fitur yang tersedia pada aplikasi Smart Parking Digital Twin. Implementasi sistem menggunakan HTML, CSS, dan JavaScript dengan penyimpanan data melalui LocalStorage.
+**02 — Dashboard**
 
-Sistem memiliki sepuluh slot parkir, yaitu P01–P05 pada Zona A dan P06–P10 pada Zona B. Seluruh aktivitas kendaraan dan perubahan status slot dilakukan melalui simulasi digital, bukan melalui sensor parkir fisik.
+Halaman utama yang menampilkan informasi jumlah slot parkir, slot tersedia, slot terisi, dan slot tidak aktif. Dashboard menjadi pusat monitoring kondisi area parkir.
 
-## ◈ 08 — Kesimpulan
+**03 — Denah Parkir**
 
-Rancangan UI/UX ini menjadi pedoman visual dalam proses pengembangan Smart Parking Digital Twin. Melalui pembagian halaman dan penyusunan fitur yang terstruktur, antarmuka diharapkan dapat membantu pengguna memahami kondisi area parkir, melakukan pencarian slot, serta menjalankan simulasi dengan lebih mudah.
+Menampilkan susunan 10 slot parkir yang dibagi menjadi dua zona, yaitu Zona A (P01–P05) dan Zona B (P06–P10). Setiap slot memiliki warna berdasarkan statusnya.
+
+**04 — Detail Slot**
+
+Menampilkan informasi lebih lanjut mengenai slot parkir yang dipilih, seperti kode slot dan kondisi ketersediaannya.
+
+**05 — Simulasi Kendaraan Masuk**
+
+Digunakan untuk menggambarkan proses kendaraan masuk dengan memasukkan informasi plat kendaraan dan menentukan slot parkir.
+
+**06 — Simulasi Kendaraan Keluar**
+
+Menggambarkan proses kendaraan meninggalkan area parkir sehingga status slot dapat diperbarui menjadi tersedia.
+
+**07 — Riwayat Aktivitas**
+
+Menampilkan daftar aktivitas simulasi kendaraan masuk, kendaraan keluar, serta perubahan status slot parkir.
+
+**08 — Pengaturan**
+
+Berisi pengaturan kondisi parkir, termasuk preset kondisi dan pengelolaan slot yang tidak aktif.
+
+**09 — Notifikasi**
+
+Menampilkan informasi atau pemberitahuan ketika terdapat perubahan kondisi pada sistem parkir.
+
+**10 — Profil**
+
+Merupakan rancangan halaman tambahan untuk menampilkan informasi pengguna. Halaman ini bersifat konseptual dan bukan fitur autentikasi pada prototype saat ini.
+
+### Status Slot Parkir
+
+| STATUS                                                                                                                                                   | KETERANGAN                         |
+| :------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------- |
+| \<img src="[https://img.shields.io/badge/TERSEDIA-16A34A?style=flat-square](https://img.shields.io/badge/TERSEDIA-16A34A?style=flat-square)"/>           | Slot dapat digunakan untuk parkir. |
+| \<img src="[https://img.shields.io/badge/TERISI-DC2626?style=flat-square](https://img.shields.io/badge/TERISI-DC2626?style=flat-square)"/>               | Slot sedang digunakan kendaraan.   |
+| \<img src="[https://img.shields.io/badge/TIDAK%20AKTIF-64748B?style=flat-square](https://img.shields.io/badge/TIDAK%20AKTIF-64748B?style=flat-square)"/> | Slot sedang tidak dapat digunakan. |
+
+### Pembagian Area Parkir
+
+|    ZONA   | KODE SLOT     |    JUMLAH   |
+| :-------: | :------------ | :---------: |
+|   Zona A  | P01 – P05     |    5 Slot   |
+|   Zona B  | P06 – P10     |    5 Slot   |
+| **TOTAL** | **P01 – P10** | **10 Slot** |
+
+## 04 / TUJUAN PERANCANGAN
+
+Rancangan UI/UX ini dibuat untuk memberikan gambaran mengenai tampilan sistem sebelum masuk ke tahap implementasi. Dengan adanya mockup, proses pengembangan dapat dilakukan lebih terarah dan sesuai dengan kebutuhan sistem.
+
+Tujuan utama perancangan ini adalah:
+
+1. Memberikan gambaran visual mengenai sistem Smart Parking Digital Twin.
+2. Mempermudah pengguna dalam memahami informasi kondisi parkir.
+3. Menyusun navigasi antarmuka agar lebih terstruktur.
+4. Menampilkan informasi slot parkir melalui peta digital.
+5. Mendukung proses simulasi kendaraan masuk dan keluar.
+6. Menjadi acuan dalam pengembangan tampilan website.
+
+### Catatan Implementasi
+
+Mockup merupakan rancangan antarmuka dan tidak seluruh halamannya menjadi fitur yang berdiri sendiri pada website. Fitur yang dikembangkan tetap mengikuti fungsi prototype Smart Parking Digital Twin, yaitu monitoring 10 slot parkir, simulasi kendaraan, pengelolaan status, dan riwayat aktivitas.
+
+Halaman profil hanya berupa konsep tampilan dan tidak menunjukkan bahwa sistem telah memiliki fitur login atau autentikasi pengguna.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:075985,100:312E81&height=140&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontColor=FFFFFF&fontSize=20&fontAlignY=65](https://capsule-render.vercel.app/api?type=waving\&color=0:080D20,50:075985,100:312E81\&height=140\&section=footer\&text=SMART%20PARKING%20DIGITAL%20TWIN\&fontColor=FFFFFF\&fontSize=20\&fontAlignY=65)"/>
 
-**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
+**SMART PARKING DIGITAL TWIN**
 
-<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
+\<sub>UI/UX DESIGN — SPRINT 02\</sub>
 
-</div>
-```
+\<sub>KELOMPOK 08 · REKAYASA PERANGKAT LUNAK\</sub>
+
+\</div>
