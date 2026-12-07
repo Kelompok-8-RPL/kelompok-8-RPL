@@ -160,4 +160,3 @@ Rancangan UI/UX ini menjadi pedoman visual dalam proses pengembangan Smart Parki
 \<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02\</sub>\
 \
 \</div>\
-jangan ke tengah semua tulisannya
