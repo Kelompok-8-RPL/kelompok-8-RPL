@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+SEQUENCE;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=22D3EE¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;SEQUENCE+INTERACTION+FLOW;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIGITAL%20TWIN-SEQUENCE%20DIAGRAM-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STORAGE-LOCALSTORAGE%20%28NO%20IOT%29-0D9488?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SLOTS-P01--P10%20%28ZONE%20A%20%26%20B%29-0369A1?style=for-the-badge"/>
 
 **SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
@@ -14,39 +14,39 @@
 
 <div align="center">
 
-## ◈ 01 — SEQUENCE DIAGRAM
+## ◈ 01 — SEQUENCE OVERVIEW
 
-### INTERACTION FLOW OVER TIME
+### STEP-BY-STEP SYSTEM MESSAGE FLOW
 
-*Menggambarkan urutan pesan antar aktor, antarmuka web, modul simulasi, dan Browser LocalStorage.*
+*Urutan eksekusi dan pertukaran pesan antar komponen pada simulasi parkir digital.*
 
 </div>
 
-Sequence Diagram merupakan diagram UML yang menggambarkan urutan interaksi antar objek atau komponen berdasarkan waktu eksekusi. Pada proyek Smart Parking Digital Twin, diagram ini menunjukkan alur proses pemantauan area parkir, simulasi kendaraan masuk/keluar, pengelolaan slot serta preset, dan pencatatan riwayat aktivitas pada aplikasi web simulasi tanpa sensor IoT fisik (10 slot `P01–P10` Zona A & B, status **Tersedia**, **Terisi**, dan **Tidak Aktif**, tersimpan di *Browser LocalStorage*).
+Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur interaksi berurutan antara aktor, antarmuka web, modul simulasi/pengelolaan, dan *Browser LocalStorage* pada sistem simulasi **tanpa sensor IoT fisik**. Lingkungan simulasi mencakup **10 slot parkir** (`P01–P10` pada Zona A dan Zona B) dengan status **Tersedia**, **Terisi**, dan **Tidak Aktif**, di mana seluruh perubahan status dan log aktivitas disimpan secara lokal pada *Browser LocalStorage*.
 
 <details>
-<summary><b>◈ Informasi Diagram</b></summary>
+<summary><b>◈ Spesifikasi Teknis Diagram</b></summary>
 
-| IDENTITAS | KETERANGAN |
+| ATRIBUT | DETAIL |
 |---|---|
-| Nama Diagram | Sequence Diagram |
-| Nama Project | Smart Parking Digital Twin |
-| Jenis Diagram | UML Interaction Diagram |
-| Sprint | Sprint 2 |
-| Platform | Website (Simulasi tanpa IoT, LocalStorage) |
-| Komponen Utama | Aktor, UI Web, Modul Simulasi/Pengelolaan, LocalStorage |
+| Diagram | Sequence Diagram |
+| Proyek | Smart Parking Digital Twin |
+| Kategori | UML Interaction Diagram |
+| Iterasi | Sprint 2 |
+| Arsitektur Simulasi | Web Simulation (Tanpa IoT Fisik, Browser LocalStorage) |
+| Cakupan Slot | 10 Slot (`P01–P10`, Zona A & B · Tersedia / Terisi / Tidak Aktif) |
 
 </details>
 
 ---
 
-## ◈ 02 — SEQUENCE SCENARIOS
+## ◈ 02 — INTERACTION TRACKS
 
 <div align="center">
 
-### MAIN INTERACTION FLOWS
+### CORE EXECUTION SCENARIOS
 
-*Three core sequence scenarios across the digital parking simulation.*
+*Tiga jalur interaksi utama yang menopang simulasi area parkir.*
 
 </div>
 
@@ -54,49 +54,49 @@ Sequence Diagram merupakan diagram UML yang menggambarkan urutan interaksi antar
 <tr>
 <td width="33%" align="center">
 
-### ◉ FLOW 01
+### ⬡ TRACK 01
 
-**INFORMASI & PENCARIAN**
+**VIEW & SEARCH**
 
-<img src="https://img.shields.io/badge/FLOW-USER%20%26%20VIEW-2563EB?style=flat-square"/>
-
-</td>
-<td width="33%" align="center">
-
-### ◉ FLOW 02
-
-**SIMULASI KENDARAAN**
-
-<img src="https://img.shields.io/badge/FLOW-ENTRY%20%26%20EXIT-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/SCOPE-DENAH%20%26%20SLOT%20INFO-0284C7?style=flat-square"/>
 
 </td>
 <td width="33%" align="center">
 
-### ◉ FLOW 03
+### ⬡ TRACK 02
 
-**SLOT, PRESET & RIWAYAT**
+**VEHICLE SIMULATION**
 
-<img src="https://img.shields.io/badge/FLOW-ADMIN%20%26%20LOG-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/SCOPE-ENTRY%20%26%20EXIT%20FLOW-0D9488?style=flat-square"/>
+
+</td>
+<td width="33%" align="center">
+
+### ⬡ TRACK 03
+
+**CONTROL & HISTORY**
+
+<img src="https://img.shields.io/badge/SCOPE-PRESET%2C%20STATUS%20%26%20JSON-0369A1?style=flat-square"/>
 
 </td>
 </tr>
 </table>
 
-| SKENARIO | RINGKASAN ALUR |
+| JALUR ALUR | FUNGSI UTAMA |
 |---|---|
-| Informasi & Pencarian | Memuat data slot dari *LocalStorage* untuk melihat denah/status, mencari slot atau plat kendaraan, melihat rekomendasi, dan mengecek ketersediaan slot. |
-| Simulasi Kendaraan | Menjalankan simulasi kendaraan masuk ke slot **Tersedia** atau keluar dari slot **Terisi**, memperbarui status dan okupansi, mencatat log, lalu menyimpan ke *LocalStorage*. |
-| Slot, Preset & Riwayat | Mengubah status slot (termasuk slot **Tidak Aktif**), menjalankan preset kondisi parkir, serta melihat, mengekspor JSON, atau menghapus riwayat aktivitas. |
+| View & Search | Membaca data slot dari *LocalStorage* untuk melihat denah dan status slot, mencari slot atau plat kendaraan, melihat rekomendasi, serta mengecek ketersediaan. |
+| Vehicle Simulation | Memproses simulasi kendaraan masuk ke slot **Tersedia** atau keluar dari slot **Terisi**, memperbarui status dan okupansi, mencatat log, dan menyimpan ke *LocalStorage*. |
+| Control & History | Mengubah status slot (termasuk menandai **Tidak Aktif**), menjalankan preset kondisi parkir, serta melihat, mengekspor JSON, atau menghapus riwayat aktivitas. |
 
 ---
 
-## ◈ 03 — SEQUENCE UML DIAGRAMS
+## ◈ 03 — SEQUENCE DIAGRAM VISUALS
 
 <div align="center">
 
 ### SMART PARKING DIGITAL TWIN
 
-*Visual representation of sequential interactions over time.*
+*Visualisasi urutan pesan antar objek dan komponen sistem.*
 
 <img src="./03-sequence-informasi-parkir.png" width="100%" alt="Sequence Diagram Informasi dan Pencarian Slot Parkir"/>
 
@@ -118,82 +118,15 @@ Sequence Diagram merupakan diagram UML yang menggambarkan urutan interaksi antar
 
 ---
 
-## ◈ 04 — MESSAGE & PROCESS LIST
+## ◈ 04 — MESSAGE SEQUENCE MATRIX
 
-### SYSTEM SEQUENCE DETAILS
+### KEY PROCESS & STORAGE STEPS
 
-Berikut merupakan rincian alur pesan utama yang digambarkan pada Sequence Diagram Smart Parking Digital Twin.
+Rangkuman urutan proses utama dari antarmuka pengguna hingga penyimpanan data di *Browser LocalStorage*.
 
-| NO. | ALUR SEQUENCE | PROSES UTAMA |
+| NO. | TAHAP SEQUENCE | MEKANISME PROSES |
 |:---:|---|---|
-| 01 | Memuat Data Slot & Denah | UI meminta data slot (`P01–P10`) dari *LocalStorage* dan menampilkannya pada denah serta dashboard. |
-| 02 | Pencarian Slot / Plat Kendaraan | Sistem memfilter daftar slot berdasarkan kode slot atau nomor/plat kendaraan yang dimasukkan. |
-| 03 | Rekomendasi & Cek Ketersediaan | Sistem memeriksa slot berstatus **Tersedia** dan menampilkan rekomendasi slot kosong. |
-| 04 | Simulasi Kendaraan Masuk | Sistem memvalidasi slot kosong, mengubah status menjadi **Terisi**, mencatat log, dan menyimpan ke *LocalStorage*. |
-| 05 | Simulasi Kendaraan Keluar | Sistem mengubah status slot **Terisi** menjadi **Tersedia**, mencatat log, dan menyimpan ke *LocalStorage*. |
-| 06 | Ubah Status & Slot Tidak Aktif | Sistem memperbarui status slot (**Tersedia**, **Terisi**, atau **Tidak Aktif**) lalu menyimpannya ke *LocalStorage*. |
-| 07 | Menjalankan Preset Kondisi Parkir | Sistem menerapkan preset kondisi parkir ke slot terkait dan memperbarui ringkasan okupansi. |
-| 08 | Riwayat, Ekspor JSON & Hapus Log | Sistem menampilkan riwayat aktivitas, mengunduh file JSON, atau menghapus log sesuai aksi pengguna/admin. |
-
----
-
-## ◈ 05 — SCENARIO DETAILS
-
-### HOW COMPONENTS COMMUNICATE
-
-<details>
-<summary><b>01 — INFORMASI & PENCARIAN SLOT PARKIR</b></summary>
-
-Pengguna dan Petugas berinteraksi dengan UI untuk melihat denah dan status slot (`P01–P10` Zona A & B), mencari slot atau plat kendaraan, melihat rekomendasi slot, dan mengecek ketersediaan berdasarkan data yang dibaca dari *Browser LocalStorage*.
-
-</details>
-
-<details>
-<summary><b>02 — SIMULASI KENDARAAN MASUK & KELUAR</b></summary>
-
-Petugas memilih slot kosong (**Tersedia**) untuk simulasi masuk atau slot terisi (**Terisi**) untuk simulasi keluar. Modul simulasi memperbarui status slot, mencatat riwayat aktivitas, menyegarkan tampilan okupansi, dan menyimpan perubahan ke *Browser LocalStorage*.
-
-</details>
-
-<details>
-<summary><b>03 — PENGELOLAAN SLOT, PRESET & RIWAYAT</b></summary>
-
-Admin mengelola perubahan status slot (termasuk menandai slot **Tidak Aktif**), menjalankan preset kondisi parkir, serta melihat, mengekspor riwayat ke format JSON, atau menghapus catatan riwayat aktivitas yang tersimpan di *Browser LocalStorage*.
-
-</details>
-
----
-
-## ◈ 06 — DIAGRAM OBJECTIVES
-
-<div align="center">
-
-| OBJECTIVE | DESCRIPTION |
-|:---:|---|
-| **01** | Menggambarkan urutan interaksi antar komponen seiring waktu. |
-| **02** | Memperjelas alur simulasi kendaraan masuk/keluar dan perubahan status slot. |
-| **03** | Menunjukkan alur penyimpanan data dan log pada *Browser LocalStorage*. |
-| **04** | Menjadi acuan penyusunan *class diagram*, alur kode, dan pengujian. |
-
-</div>
-
----
-
-## ◈ 07 — CONCLUSION
-
-### DEFINING SEQUENTIAL SYSTEM INTERACTIONS
-
-Sequence Diagram Smart Parking Digital Twin memperjelas urutan komunikasi antar aktor, antarmuka web, modul simulasi/pengelolaan, dan *Browser LocalStorage* pada sistem simulasi parkir tanpa sensor IoT fisik. Melalui diagram ini, setiap skenario pemantauan, pencarian, simulasi kendaraan, pengaturan preset/status slot, dan pengelolaan riwayat dapat dipahami secara runtut dan konsisten dengan Use Case serta Activity Diagram.
-
-Diagram ini menjadi salah satu dasar dalam memahami alur eksekusi sistem sebelum proses pengembangan lebih lanjut.
-
----
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
-
-**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
-
-<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
-
-</div>
+| 01 | Muat Data Denah & Slot | UI meminta data slot (`P01–P10`) dari *LocalStorage* lalu memperbarui tampilan denah dan dashboard. |
+| 02 | Pencarian Slot / Plat | Sistem menyaring slot aktif berdasarkan kode slot atau nomor/plat kendaraan yang dicari. |
+| 03 | Cek Ketersediaan & Rekomendasi | Sistem mengecek slot berstatus **Tersedia** dan menyajikan rekomendasi slot kosong. |
+| 04 |
