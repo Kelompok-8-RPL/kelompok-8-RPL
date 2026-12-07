@@ -1,3 +1,4 @@
+
 &#x20;\<div align="center">
 
 \<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=SMART+PARKING+DIGITAL+TWIN;USER+INTERFACE+%26+USER+EXPERIENCE;DESIGN+CONCEPT+-+SPRINT+02](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=700\&size=28\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=850\&lines=SMART+PARKING+DIGITAL+TWIN;USER+INTERFACE+%26+USER+EXPERIENCE;DESIGN+CONCEPT+-+SPRINT+02)" width="100%"/>
@@ -36,7 +37,7 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 ### 01 — MAIN INTERFACE
 
-<img src="./Mockup%20UI%20smart%20parking-1.png" alt="Mockup Smart Parking 1" width="100%"/>
+<img src="./mockup-ui-smart-parking-1.png" width="100%"/>
 
 **Gambar 1. Rancangan Tampilan Utama**
 
@@ -45,8 +46,7 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 ### 02 — PARKING MONITORING
 
-<img src="./Mockup%20UI%20smart%20parking-2.png" alt="Mockup Smart Parking 2" width="100%"/>
-
+<img src="./mockup-ui-smart-parking-2.png" width="100%"/>
 **Gambar 2. Rancangan Monitoring Area Parkir**
 
 <br/>
@@ -54,8 +54,7 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 ### 03 — SYSTEM FEATURES
 
-<img src="./Mockup%20UI%20smart%20parking-3.png" alt="Mockup Smart Parking 3" width="100%"/>
-
+<img src="./mockup-ui-smart-parking-3.png" width="100%"/>
 **Gambar 3. Rancangan Fitur dan Pengelolaan Sistem**
 
 </div>
