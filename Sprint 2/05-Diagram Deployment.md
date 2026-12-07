@@ -79,16 +79,14 @@ Berdasarkan Deployment Diagram, Smart Parking Digital Twin dapat dijalankan mela
 
 ---
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,50:123B66,100:080D20&height=110&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-**SMART PARKING DIGITAL TWIN**
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
-<sub>Kelompok 08 · Rekayasa Perangkat Lunak · Universitas Samudra</sub>
-
-<img src="https://img.shields.io/badge/KELOMPOK-08-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/SPRINT-02-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-DOCUMENTATION-0891B2?style=flat-square"/>
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
 
 </div>
+
