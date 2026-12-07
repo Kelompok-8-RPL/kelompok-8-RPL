@@ -29,51 +29,36 @@ Fokus utama desain adalah penyajian informasi yang jelas, navigasi yang mudah di
 
 \</div>
 
-## ◈ 02 — Visualisasi Rancangan UI/UX
 
-Tiga rancangan berikut memperlihatkan bagian-bagian antarmuka yang direncanakan untuk mendukung fungsi sistem. Setiap tampilan memiliki fokus berbeda, tetapi tetap menggunakan satu konsep desain yang sama.
+## ◈ 02 — VISUALISASI RANCANGAN UI/UX
 
-\<details> \<summary>\<b>01 — MAIN INTERFACE | Tampilan Utama\</b>\</summary>
+<div align="center">
 
-\<div align="center">
+### 01 — MAIN INTERFACE
 
-\<img src="./Mockup%20UI%20smart%20parking-1.png" width="100%" alt="Mockup UI Smart Parking 1"/>
+<img src="./Mockup%20UI%20smart%20parking-1.png" alt="Mockup Smart Parking 1" width="100%"/>
 
-**Gambar 1 — Rancangan Tampilan Utama**
+**Gambar 1. Rancangan Tampilan Utama**
 
-\</div>
+<br/>
+<hr/>
 
-Bagian ini memperlihatkan rancangan awal antarmuka dan navigasi utama sebagai titik akses pengguna menuju fitur sistem.
+### 02 — PARKING MONITORING
 
-\</details>
+<img src="./Mockup%20UI%20smart%20parking-2.png" alt="Mockup Smart Parking 2" width="100%"/>
 
-\<details> \<summary>\<b>02 — PARKING MONITORING | Monitoring Area Parkir\</b>\</summary>
+**Gambar 2. Rancangan Monitoring Area Parkir**
 
-\<div align="center">
+<br/>
+<hr/>
 
-\<img src="./Mockup%20UI%20smart%20parking-2.png" width="100%" alt="Mockup UI Smart Parking 2"/>
+### 03 — SYSTEM FEATURES
 
-**Gambar 2 — Rancangan Monitoring Area Parkir**
+<img src="./Mockup%20UI%20smart%20parking-3.png" alt="Mockup Smart Parking 3" width="100%"/>
 
-\</div>
+**Gambar 3. Rancangan Fitur dan Pengelolaan Sistem**
 
-Bagian ini berfokus pada penyajian informasi kondisi parkir, termasuk denah area dan status slot yang terbagi menjadi Zona A dan Zona B.
-
-\</details>
-
-\<details> \<summary>\<b>03 — SYSTEM FEATURES | Fitur dan Pengelolaan\*\*
-
-\<div align="center">
-
-\<img src="./Mockup%20UI%20smart%20parking-3.png" width="100%" alt="Mockup UI Smart Parking 3"/>
-
-**Gambar 3 — Rancangan Fitur dan Pengelolaan Sistem**
-
-\</div>
-
-Bagian ini menggambarkan rancangan fitur pendukung seperti simulasi kendaraan, pengaturan slot, dan informasi aktivitas parkir.
-
-\</details>
+</div>
 
 ## ◈ 03 — Struktur Halaman dan Fungsionalitas
 
