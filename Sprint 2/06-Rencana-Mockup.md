@@ -6,11 +6,15 @@
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
 
-**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
+<div align="center">
 
-\<sub>INTERFACE DESIGN · USER EXPERIENCE · SYSTEM DEVELOPMENT\</sub>
+# SMART PARKING DIGITAL TWIN
 
-\</div>
+**RANCANGAN ANTARMUKA DAN PENGALAMAN PENGGUNA**
+
+<sub>USER INTERFACE DESIGN · USER EXPERIENCE · SYSTEM PROTOTYPE</sub>
+
+</div>
 
 ---
 
