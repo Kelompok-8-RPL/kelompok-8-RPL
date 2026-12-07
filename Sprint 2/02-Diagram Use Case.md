@@ -15,7 +15,7 @@
 
 <div align="center">
 
-## ◈ 01 — DIAGRAM OVERVIEW
+## ◈ 01 — USE CASE DIAGRAM
 
 ### UNDERSTANDING SYSTEM INTERACTIONS
 
