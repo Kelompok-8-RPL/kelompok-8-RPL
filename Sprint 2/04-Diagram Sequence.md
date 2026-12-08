@@ -12,7 +12,6 @@
 
 ---
 
-<div align="center">
 
 ## ◈ 01 — SEQUENCE OVERVIEW
 
@@ -20,7 +19,6 @@
 
 *Urutan eksekusi dan pertukaran pesan antar komponen pada simulasi parkir digital.*
 
-</div>
 
 Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur interaksi berurutan antara aktor, antarmuka web, modul simulasi/pengelolaan, dan *Browser LocalStorage* pada sistem simulasi **tanpa sensor IoT fisik**. Lingkungan simulasi mencakup **10 slot parkir** (`P01–P10` pada Zona A dan Zona B) dengan status **Tersedia**, **Terisi**, dan **Tidak Aktif**, di mana seluruh perubahan status dan log aktivitas disimpan secara lokal pada *Browser LocalStorage*.
 
