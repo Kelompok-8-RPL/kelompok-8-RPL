@@ -40,9 +40,9 @@ Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur inter
 
 ---
 
-## ◈ 02 — INTERACTION TRACKS
-
 <div align="center">
+  
+## ◈ 02 — INTERACTION TRACKS
 
 ### CORE EXECUTION SCENARIOS
 
