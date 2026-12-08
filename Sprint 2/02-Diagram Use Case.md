@@ -4,7 +4,7 @@
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIAGRAM-USE CASE-7C3AED?style=for-the-badge"/>
 
 ---
 
