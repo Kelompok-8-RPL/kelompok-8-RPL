@@ -115,13 +115,3 @@ flowchart TD
     J --> F
     F --> K[Ekspor JSON / Selesai]
 
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=100&section=footer&text=ONE%20TEAM.%20ONE%20VISION.&fontSize=22&fontColor=FFFFFF&animation=fadeIn" width="100%">
-
-**SMART PARKING DIGITAL TWIN**
-
-*Universitas Samudra · Informatika · Kelompok 8*
-
-</div>
