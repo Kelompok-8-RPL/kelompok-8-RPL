@@ -13,15 +13,12 @@
 
 ---
 
-<div align="center">
-
 ## ◈ 01 — ACTIVITY DIAGRAM
 
 ### UNDERSTANDING SYSTEM WORKFLOW
 
 *Menggambarkan alur aktivitas dan proses kerja sistem Smart Parking Digital Twin.*
 
-</div>
 
 Activity Diagram merupakan diagram UML yang digunakan untuk menggambarkan urutan aktivitas dalam suatu sistem, mulai dari proses awal hingga proses selesai.
 
@@ -52,7 +49,6 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 
 *Alur utama simulasi kendaraan masuk ke area parkir.*
 
-</div>
 
 | TAHAP | AKTIVITAS | PELAKU |
 |:---:|---|---|
@@ -67,6 +63,7 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 | 09 | Memperbarui dashboard dan peta | Sistem |
 | 10 | Menyelesaikan simulasi | Sistem |
 
+</div>
 ---
 
 ## ◈ 03 — ACTIVITY UML DIAGRAM
