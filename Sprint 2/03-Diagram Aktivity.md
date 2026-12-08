@@ -13,7 +13,8 @@
 </div>
 
 ---
-
+<div align="center">
+  
 ## ◈ 01 — ACTIVITY DIAGRAM
 
 ### UNDERSTANDING SYSTEM WORKFLOW
@@ -40,11 +41,12 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 
 </details>
 
+</div>
+
 ---
-
-## ◈ 02 — ACTIVITY OVERVIEW
-
 <div align="center">
+  
+## ◈ 02 — ACTIVITY OVERVIEW
 
 ### SYSTEM PROCESS FLOW
 
