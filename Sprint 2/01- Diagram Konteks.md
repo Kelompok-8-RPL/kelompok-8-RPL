@@ -1,11 +1,10 @@
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+KONTEKS;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+KONTEKS;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIAGRAM-KONTEKS-7C3AED?style=for-the-badge"/>
 
 **SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
@@ -15,190 +14,170 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-SYSTEM%20CONTEXT-2563EB?style=for-the-badge"/>
+## ◈ 01 — DIAGRAM KONTEKS
 
-# DIAGRAM KONTEKS
+### UNDERSTANDING SYSTEM BOUNDARY
 
-*Gambaran hubungan antara sistem dengan entitas yang berinteraksi di dalamnya.*
+*Menggambarkan batasan sistem serta aliran data antara entitas eksternal dan Sistem Smart Parking Digital Twin.*
 
 </div>
 
-## ◈ 1. Deskripsi Sistem
+Diagram Konteks merupakan pemodelan tingkat tinggi yang memandang keseluruhan perangkat lunak sebagai satu proses utama (`0 — SISTEM SMART PARKING DIGITAL TWIN`) dan menunjukkan interaksi aliran data masuk maupun keluar dengan entitas luar[cite: 10].
 
-Diagram Konteks merupakan gambaran umum yang menjelaskan hubungan antara sistem **Smart Parking Digital Twin** dengan pihak-pihak yang berinteraksi di luar sistem.
+Pada proyek **Smart Parking Digital Twin**, sistem berjalan sebagai simulasi berbasis web **tanpa sensor IoT fisik** dengan cakupan **10 slot parkir** (`P01–P10` pada Zona A dan Zona B; status *Tersedia*, *Terisi*, dan *Tidak Aktif*) serta penyimpanan data pada *Browser LocalStorage*.
 
-Sistem ini dirancang sebagai website simulasi untuk membantu pemantauan dan pengelolaan kondisi area parkir secara digital. Informasi yang ditampilkan meliputi ketersediaan slot, kondisi area parkir, serta aktivitas kendaraan yang disimulasikan melalui sistem.
+<details>
+<summary><b>◈ Informasi Diagram</b></summary>
 
-Dalam rancangan ini terdapat tiga entitas yang berinteraksi dengan sistem, yaitu Admin/Pengelola Parkir, Petugas Parkir, dan Pengguna Area Parkir. Setiap entitas memiliki peran dan kebutuhan informasi yang berbeda sesuai dengan aktivitasnya.
+| IDENTITAS | KETERANGAN |
+|---|---|
+| Nama Diagram | Diagram Konteks |
+| Nama Project | Smart Parking Digital Twin |
+| Jenis Diagram | Context Diagram (DFD Level 0) |
+| Sprint | Sprint 02 |
+| Proses Utama | 0 — Sistem Smart Parking Digital Twin |
+| Entitas Eksternal | Admin / Pengelola Parkir, Petugas Parkir, Pengguna Area Parkir |
+| Penyimpanan Data | LocalStorage Browser |
 
-## ◈ 2. Visualisasi Diagram Konteks
+</details>
+
+---
+
+## ◈ 02 — CONTEXT OVERVIEW
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/CONTEXT%20MODEL-LEVEL%200-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/MAIN%20PROCESS-0-2563EB?style=flat-square"/>
+### EXTERNAL ENTITIES & DATA FLOWS
+
+*Ringkasan aliran permintaan dan informasi antara entitas eksternal dengan sistem.*
 
 </div>
 
-```mermaid
-flowchart LR
+| ENTITAS EKSTERNAL | ALIRAN DATA MASUK KE SISTEM | ALIRAN DATA KELUAR DARI SISTEM |
+|---|---|---|
+| **Admin / Pengelola Parkir** | Permintaan monitoring, Simulasi kendaraan masuk/keluar | Informasi status 10 slot, Jumlah slot kosong dan terisi |
+| **Petugas Parkir** | Permintaan monitoring, Simulasi kendaraan masuk/keluar | Informasi status slot, Hasil simulasi parkir |
+| **Pengguna Area Parkir** | Permintaan informasi parkir | Informasi ketersediaan slot, Denah area parkir |
 
-    subgraph ENTITAS["ENTITAS EKSTERNAL"]
-        direction TB
-        A["ADMIN / PENGELOLA"]
-        P["PETUGAS PARKIR"]
-        U["PENGGUNA PARKIR"]
-    end
+---
 
-    S(("0<br/>SMART PARKING<br/>DIGITAL TWIN"))
+## ◈ 03 — CONTEXT UML / DFD DIAGRAM
 
-    A -->|"Pengaturan status slot"| S
-    S -->|"Dashboard dan riwayat"| A
+<div align="center">
 
-    P -->|"Simulasi kendaraan masuk / keluar"| S
-    S -->|"Status slot dan hasil simulasi"| P
+### SMART PARKING DIGITAL TWIN
 
-    U -->|"Pencarian slot parkir"| S
-    S -->|"Ketersediaan dan rekomendasi"| U
+*Visual representation of external entities and data flows around the main system.*
 
-    style ENTITAS fill:#0B1426,stroke:#2563EB,color:#FFFFFF
-    style A fill:#123B66,stroke:#38BDF8,color:#FFFFFF
-    style P fill:#172554,stroke:#818CF8,color:#FFFFFF
-    style U fill:#312E81,stroke:#A78BFA,color:#FFFFFF
-    style S fill:#075985,stroke:#22D3EE,color:#FFFFFF,stroke-width:3px
-```
+<img src="./01-diagram konteks (1).png" width="100%" alt="Diagram Konteks Sistem Smart Parking Digital Twin"/>
 
-## ◈ 3. Identifikasi Entitas
+**FIGURE 01 — DIAGRAM KONTEKS SISTEM SMART PARKING DIGITAL TWIN**
 
-Terdapat tiga entitas utama yang memiliki hubungan dengan sistem. Masing-masing entitas mempunyai tanggung jawab dan kebutuhan informasi yang berbeda.
+</div>
 
-### <img src="https://img.shields.io/badge/01-ADMIN%20%2F%20PENGELOLA-2563EB?style=flat-square"/>
+---
 
-Admin/Pengelola Parkir merupakan pihak yang bertanggung jawab terhadap pengelolaan dan pemantauan kondisi area parkir melalui sistem.
+## ◈ 04 — ENTITY & FLOW DESCRIPTION
 
-**Tanggung jawab:**
-- Mengatur status slot parkir.
-- Mengatur kondisi slot yang tidak aktif.
-- Memantau jumlah slot kosong dan terisi.
-- Melihat dashboard dan riwayat aktivitas parkir.
-- Mengekspor data riwayat aktivitas.
+### EXPLANATION OF SYSTEM INTERACTIONS
 
-### <img src="https://img.shields.io/badge/02-PETUGAS%20PARKIR-0891B2?style=flat-square"/>
-
-Petugas Parkir berperan dalam menjalankan simulasi aktivitas kendaraan pada area parkir. Simulasi tersebut menggambarkan perubahan kondisi slot ketika kendaraan masuk maupun keluar.
-
-**Tanggung jawab:**
-- Menjalankan simulasi kendaraan masuk.
-- Menjalankan simulasi kendaraan keluar.
-- Memantau perubahan status slot parkir.
-- Melihat riwayat aktivitas simulasi.
-
-### <img src="https://img.shields.io/badge/03-PENGGUNA%20PARKIR-7C3AED?style=flat-square"/>
-
-Pengguna Area Parkir merupakan pihak yang memanfaatkan sistem untuk memperoleh informasi mengenai kondisi dan ketersediaan tempat parkir.
-
-**Tanggung jawab:**
-- Mencari tempat parkir yang tersedia.
-- Melihat denah digital area parkir.
-- Mengetahui status ketersediaan slot.
-- Melihat rekomendasi tempat parkir.
-
-*Catatan: Pembagian entitas di atas merupakan penggambaran peran dalam rancangan sistem, bukan berarti website sudah memiliki akun dan hak akses berbeda untuk setiap entitas.*
-
-## ◈ 4. Mekanisme Aliran Data
-
-Aliran data menjelaskan informasi yang diberikan oleh setiap entitas kepada sistem dan informasi yang diterima kembali sesuai kebutuhan masing-masing.
+Berikut penjelasan aliran interaksi setiap entitas eksternal terhadap proses utama `0 — SISTEM SMART PARKING DIGITAL TWIN`.
 
 <details>
-<summary><b>01 — Admin / Pengelola Parkir</b></summary>
+<summary><b>01 — ADMIN / PENGELOLA PARKIR</b></summary>
 
-**Data yang diberikan:**
-- Pengaturan status slot parkir.
-- Pengaturan kondisi slot tidak aktif.
+**Aliran ke Sistem**
 
-**Informasi yang diterima:**
-- Dashboard monitoring.
-- Jumlah slot kosong dan terisi.
-- Informasi okupansi parkir.
-- Riwayat aktivitas parkir.
+Mengirimkan permintaan monitoring serta menjalankan simulasi kendaraan masuk/keluar pada sistem.
+
+**Aliran dari Sistem**
+
+Menerima informasi status 10 slot serta jumlah slot kosong dan terisi secara ringkas.
 
 </details>
 
 <details>
-<summary><b>02 — Petugas Parkir</b></summary>
+<summary><b>02 — PETUGAS PARKIR</b></summary>
 
-**Data yang diberikan:**
-- Simulasi kendaraan masuk.
-- Simulasi kendaraan keluar.
+**Aliran ke Sistem**
 
-**Informasi yang diterima:**
-- Status slot parkir.
-- Perubahan kondisi tempat parkir.
-- Hasil simulasi kendaraan.
-- Riwayat aktivitas simulasi.
+Mengirimkan permintaan monitoring serta menjalankan simulasi kendaraan masuk/keluar.
+
+**Aliran dari Sistem**
+
+Menerima informasi status slot dan hasil simulasi parkir yang telah diproses sistem.
 
 </details>
 
 <details>
-<summary><b>03 — Pengguna Area Parkir</b></summary>
+<summary><b>03 — PENGGUNA AREA PARKIR</b></summary>
 
-**Data yang diberikan:**
-- Permintaan informasi parkir.
-- Pencarian slot berdasarkan kode atau nomor kendaraan.
+**Aliran ke Sistem**
 
-**Informasi yang diterima:**
-- Informasi ketersediaan slot.
-- Denah digital area parkir.
-- Rekomendasi tempat parkir.
+Mengirimkan permintaan informasi parkir untuk mengetahui kondisi area parkir.
+
+**Aliran dari Sistem**
+
+Menerima informasi ketersediaan slot dan denah area parkir.
 
 </details>
 
-## ◈ 5. Ringkasan Pertukaran Data
+---
 
-| Entitas | Data Masuk ke Sistem | Data Keluar dari Sistem |
-|:---|:---|:---|
-| Admin/Pengelola | Pengaturan status dan kondisi slot | Dashboard, okupansi, dan riwayat |
-| Petugas | Simulasi kendaraan masuk/keluar | Status slot dan hasil simulasi |
-| Pengguna | Pencarian dan permintaan informasi | Ketersediaan, denah, dan rekomendasi |
+## ◈ 05 — SYSTEM SCOPE & CHARACTERISTICS
 
-## ◈ 6. Representasi Area Parkir
+### SIMULATION ENVIRONMENT RULES
 
-Smart Parking Digital Twin memiliki area simulasi dengan total **10 slot parkir** yang dibagi menjadi dua zona. Pembagian ini digunakan untuk memudahkan pengelompokan dan pemantauan kondisi setiap slot.
+| ASPEK | KONDISI SISTEM | KETERANGAN |
+|---|---|---|
+| <img src="https://img.shields.io/badge/SENSOR-TANPA%20IOT%20FISIK-2563EB?style=flat-square"/> | Simulasi Web | Seluruh proses monitoring dan simulasi kendaraan berjalan di aplikasi web tanpa sensor IoT fisik. |
+| <img src="https://img.shields.io/badge/SLOT%20PARKIR-10%20SLOT%20(P01--P10)-0891B2?style=flat-square"/> | Zona A & Zona B | Mencakup 10 slot parkir dengan status Tersedia, Terisi, dan Tidak Aktif. |
+| <img src="https://img.shields.io/badge/PENYIMPANAN-LOCALSTORAGE-7C3AED?style=flat-square"/> | Penyimpanan Lokal Browser | Menyimpan kondisi slot dan riwayat aktivitas pada peramban klien. |
+
+---
+
+## ◈ 06 — DIAGRAM COMPONENTS
+
+### ELEMENTS USED IN THE DIAGRAM
+
+| KOMPONEN | FUNGSI |
+|---|---|
+| External Entity | Merepresentasikan aktor/pihak luar yang berinteraksi dengan sistem (*Admin / Pengelola Parkir*, *Petugas Parkir*, *Pengguna Area Parkir*). |
+| Main Process (`0`) | Merepresentasikan keseluruhan sistem (`0 SISTEM SMART PARKING DIGITAL TWIN`). |
+| Incoming Data Flow | Menunjukkan permintaan atau input simulasi yang dikirim entitas ke sistem. |
+| Outgoing Data Flow | Menunjukkan informasi status slot, hasil simulasi, ketersediaan, dan denah yang diberikan sistem. |
+
+---
+
+## ◈ 07 — DIAGRAM OBJECTIVES
 
 <div align="center">
 
-### PARKING AREA OVERVIEW
+| OBJECTIVE | DESCRIPTION |
+|:---:|---|
+| **01** | Menetapkan batasan sistem Smart Parking Digital Twin secara menyeluruh. |
+| **02** | Mengidentifikasi entitas eksternal yang berinteraksi dengan sistem. |
+| **03** | Menggambarkan aliran data masuk dan keluar pada setiap entitas. |
+| **04** | Memperjelas perbedaan peran informasi antara Admin, Petugas, dan Pengguna Area Parkir. |
+| **05** | Menjadi acuan awal sebelum merinci ke diagram dan spesifikasi sistem berikutnya. |
 
 </div>
 
-| <div align="center">ZONA A</div> | <div align="center">ZONA B</div> |
-|:---:|:---:|
-| P01 | P06 |
-| P02 | P07 |
-| P03 | P08 |
-| P04 | P09 |
-| P05 | P10 |
+---
 
-<div align="center">
+## ◈ 08 — CONCLUSION
 
-<img src="https://img.shields.io/badge/ZONA%20A-05%20SLOT-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ZONA%20B-05%20SLOT-0891B2?style=for-the-badge"/>
+### DEFINING THE SYSTEM BOUNDARY
 
-</div>
+Diagram Konteks Smart Parking Digital Twin memperjelas batasan proses utama sistem serta aliran permintaan dan informasi bagi Admin / Pengelola Parkir, Petugas Parkir, dan Pengguna Area Parkir.
 
-Setiap slot mempunyai kode tersendiri, mulai dari P01 hingga P10. Status slot dibagi menjadi tiga kondisi, yaitu **Tersedia, Terisi, dan Tidak Aktif**. Seluruh kondisi tersebut ditampilkan melalui peta digital agar pemantauan area parkir lebih mudah dilakukan.
-
-## ◈ 7. Kesimpulan
-
-Berdasarkan Diagram Konteks, Smart Parking Digital Twin berfungsi sebagai pusat pengelolaan informasi dan simulasi area parkir. Admin/Pengelola bertugas mengatur serta memantau kondisi slot, Petugas menjalankan simulasi aktivitas kendaraan, sedangkan Pengguna memperoleh informasi mengenai ketersediaan tempat parkir.
-
-Pertukaran data antara ketiga entitas tersebut mendukung proses pemantauan dan simulasi area parkir secara digital melalui website. Dengan adanya sistem ini, kondisi setiap slot dapat ditampilkan dan diperbarui sesuai aktivitas simulasi yang dilakukan.
+Dengan pemetaan ini, ruang lingkup sistem simulasi parkir berbasis web menjadi lebih terarah dan selaras dengan diagram UML lainnya pada Sprint 02.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120§ion=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 **KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
