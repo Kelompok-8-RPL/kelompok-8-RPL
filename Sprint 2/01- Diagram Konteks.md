@@ -69,7 +69,7 @@ Pada proyek **Smart Parking Digital Twin**, sistem berjalan sebagai simulasi ber
 
 *Visual representation of external entities and data flows around the main system.*
 
-<img src="./01-diagram konteks (1).png" width="100%" alt="Diagram Konteks Sistem Smart Parking Digital Twin"/>
+<img src="./01-diagram konteks.png" width="100%" alt="Diagram Konteks Sistem Smart Parking Digital Twin"/>
 
 **FIGURE 01 — DIAGRAM KONTEKS SISTEM SMART PARKING DIGITAL TWIN**
 
