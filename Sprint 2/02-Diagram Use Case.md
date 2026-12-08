@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+USE+%26+CASE;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+USE+%26+CASE;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
@@ -19,11 +19,11 @@
 
 ### UNDERSTANDING SYSTEM INTERACTIONS
 
-*Menggambarkan hubungan aktor dengan fungsi utama sistem.*
+*Menggambarkan hubungan aktor dengan fungsi utama sistem Smart Parking Digital Twin.*
 
 </div>
 
-Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggambarkan interaksi antara aktor dengan sistem. Pada proyek Smart Parking Digital Twin, diagram ini menunjukkan bagaimana setiap aktor berhubungan dengan fitur pemantauan dan simulasi area parkir.
+Use Case Diagram menggambarkan interaksi antara aktor eksternal dengan fungsionalitas di dalam batas sistem **Smart Parking Digital Twin**[cite: 12]. Pada diagram ini, proses simulasi kendaraan masuk dan keluar mencakup pembaruan status slot (`include`), yang selanjutnya menyertakan penyimpanan status ke `LocalStorage` (`include`)[cite: 12].
 
 <details>
 <summary><b>◈ Informasi Diagram</b></summary>
@@ -35,7 +35,7 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 | Jenis Diagram | UML Behavioral Diagram |
 | Sprint | Sprint 2 |
 | Platform | Website |
-| Jumlah Aktor | 3 aktor konseptual |
+| Jumlah Aktor | 3 aktor (Admin / Pengelola Parkir, Petugas Parkir, Pengguna Area Parkir) |
 
 </details>
 
@@ -47,7 +47,7 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 
 ### THE PEOPLE BEHIND THE SYSTEM
 
-*Three roles interacting with one digital parking environment.*
+*Tiga peran utama yang berinteraksi dengan sistem Smart Parking Digital Twin.*
 
 </div>
 
@@ -57,7 +57,7 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 
 ### ◉ ACTOR 01
 
-**ADMIN / PENGELOLA**
+**ADMIN / PENGELOLA PARKIR**
 
 <img src="https://img.shields.io/badge/ROLE-SYSTEM%20MANAGEMENT-2563EB?style=flat-square"/>
 
@@ -75,7 +75,7 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 
 ### ◉ ACTOR 03
 
-**PENGGUNA PARKIR**
+**PENGGUNA AREA PARKIR**
 
 <img src="https://img.shields.io/badge/ROLE-PARKING%20INFORMATION-7C3AED?style=flat-square"/>
 
@@ -83,11 +83,11 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 </tr>
 </table>
 
-| AKTOR | TANGGUNG JAWAB |
+| AKTOR | TANGGUNG JAWAB PADA DIAGRAM |
 |---|---|
-| Admin/Pengelola | Mengelola kondisi slot, preset parkir, dan riwayat aktivitas. |
-| Petugas Parkir | Memantau area parkir serta menjalankan simulasi kendaraan masuk dan keluar. |
-| Pengguna Parkir | Melihat denah, mencari slot, dan mengecek ketersediaan parkir. |
+| Admin / Pengelola Parkir | Melihat riwayat perubahan status, menjalankan simulasi kendaraan masuk dan keluar, melihat dashboard, melihat denah 10 slot, dan melihat status slot. |
+| Petugas Parkir | Menjalankan simulasi kendaraan masuk dan keluar, melihat dashboard, melihat denah 10 slot, dan melihat status slot. |
+| Pengguna Area Parkir | Melihat dashboard, melihat denah 10 slot, melihat status slot, melihat jumlah slot terisi, dan melihat jumlah slot kosong.[cite: 12]
 
 ---
 
@@ -97,9 +97,9 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 
 ### SMART PARKING DIGITAL TWIN
 
-*Visual representation of actors and system functionality.*
+*Visualisasi aktor, relasi include, dan use case pada batas sistem.*
 
-<img src="./02-diagram-use-case.png" width="100%" alt="Use Case UML Smart Parking Digital Twin"/>
+<img src="./diagram use case.png" width="100%" alt="Use Case UML Smart Parking Digital Twin"/>
 
 **FIGURE 01 — USE CASE DIAGRAM**
 
@@ -111,23 +111,20 @@ Use Case Diagram merupakan salah satu diagram UML yang digunakan untuk menggamba
 
 ### SYSTEM USE CASE LIST
 
-Berikut merupakan fungsi-fungsi yang digambarkan dalam Use Case Diagram berdasarkan fitur simulasi pada website Smart Parking Digital Twin.
+Berikut daftar use case dan relasi `include` yang terdapat pada diagram:
 
-| NO. | USE CASE | FUNGSI |
+| NO. | USE CASE / RELASI | FUNGSI |
 |:---:|---|---|
-| 01 | Melihat Dashboard | Menampilkan ringkasan kondisi area parkir. |
-| 02 | Melihat Denah dan Status Slot | Menampilkan posisi dan kondisi slot parkir. |
-| 03 | Mencari Slot / Plat Kendaraan | Mencari berdasarkan kode slot atau nomor kendaraan. |
-| 04 | Melihat Rekomendasi Slot | Menampilkan rekomendasi slot parkir. |
-| 05 | Mengecek Ketersediaan Slot | Memeriksa kondisi slot parkir. |
-| 06 | Simulasi Kendaraan Masuk | Menjalankan simulasi kendaraan memasuki area parkir. |
-| 07 | Simulasi Kendaraan Keluar | Menjalankan simulasi kendaraan meninggalkan area parkir. |
-| 08 | Mengubah Status Slot | Mengubah status slot sesuai kondisi simulasi. |
-| 09 | Menjalankan Preset Kondisi Parkir | Menggunakan skenario kondisi parkir yang tersedia. |
-| 10 | Mengatur Status Slot Tidak Aktif | Menandai slot yang tidak dapat digunakan. |
-| 11 | Melihat Riwayat Aktivitas | Menampilkan catatan aktivitas parkir. |
-| 12 | Mengekspor Riwayat JSON | Mengunduh riwayat aktivitas dalam format JSON. |
-| 13 | Menghapus Riwayat Aktivitas | Menghapus catatan aktivitas yang tersimpan. |
+| 01 | Melihat Riwayat Perubahan Status | Menampilkan catatan riwayat perubahan status parkir. |
+| 02 | Simulasi Kendaraan Masuk | Menjalankan simulasi kendaraan memasuki area parkir. |
+| 03 | Simulasi Kendaraan Keluar | Menjalankan simulasi kendaraan meninggalkan area parkir. |
+| 04 | Melihat Dashboard | Menampilkan ringkasan informasi utama sistem parkir. |
+| 05 | Melihat Denah 10 Slot | Menampilkan tata letak 10 slot parkir pada sistem. |
+| 06 | Melihat Status Slot | Menampilkan kondisi atau status masing-masing slot parkir. |
+| 07 | Melihat Jumlah Slot Terisi | Menampilkan total slot yang sedang terisi. |
+| 08 | Melihat Jumlah Slot Kosong | Menampilkan total slot yang masih kosong. |
+| 09 | Memperbarui Status Slot (`include`) | Proses yang disertakan saat simulasi kendaraan masuk maupun keluar untuk memperbarui status slot. |
+| 10 | Menyimpan Status ke LocalStorage (`include`) | Proses yang disertakan setelah memperbarui status slot untuk menyimpan data ke `LocalStorage`.[cite: 12]
 
 ---
 
@@ -136,23 +133,23 @@ Berikut merupakan fungsi-fungsi yang digambarkan dalam Use Case Diagram berdasar
 ### HOW ACTORS INTERACT WITH THE SYSTEM
 
 <details>
-<summary><b>01 — ADMIN / PENGELOLA</b></summary>
+<summary><b>01 — ADMIN / PENGELOLA PARKIR</b></summary>
 
-Admin/Pengelola berhubungan dengan fungsi pemantauan dashboard, melihat denah parkir, mengubah status slot, menjalankan preset kondisi parkir, mengatur slot tidak aktif, dan mengelola riwayat aktivitas.
+Berinteraksi dengan fungsi melihat riwayat perubahan status, simulasi kendaraan masuk, simulasi kendaraan keluar, melihat dashboard, melihat denah 10 slot, dan melihat status slot[cite: 12].
 
 </details>
 
 <details>
 <summary><b>02 — PETUGAS PARKIR</b></summary>
 
-Petugas Parkir berhubungan dengan fungsi pemantauan dashboard, melihat denah parkir, mencari kendaraan, menjalankan simulasi kendaraan masuk dan keluar, mengubah status slot, serta melihat riwayat aktivitas.
+Berinteraksi dengan fungsi simulasi kendaraan masuk, simulasi kendaraan keluar, melihat dashboard, melihat denah 10 slot, dan melihat status slot[cite: 12].
 
 </details>
 
 <details>
-<summary><b>03 — PENGGUNA PARKIR</b></summary>
+<summary><b>03 — PENGGUNA AREA PARKIR</b></summary>
 
-Pengguna Parkir berhubungan dengan fungsi melihat denah dan status slot, mencari slot atau nomor kendaraan, melihat rekomendasi, serta mengecek ketersediaan parkir.
+Berinteraksi dengan fungsi melihat dashboard, melihat denah 10 slot, melihat status slot, melihat jumlah slot terisi, dan melihat jumlah slot kosong[cite: 12].
 
 </details>
 
@@ -164,12 +161,12 @@ Pengguna Parkir berhubungan dengan fungsi melihat denah dan status slot, mencari
 
 | OBJECTIVE | DESCRIPTION |
 |:---:|---|
-| **01** | Mengidentifikasi aktor yang berinteraksi dengan sistem. |
-| **02** | Menggambarkan fungsi utama sistem parkir digital. |
-| **03** | Menjelaskan hubungan aktor dengan fitur sistem. |
-| **04** | Menjadi dasar analisis kebutuhan fungsional. |
+| **01** | Mengidentifikasi aktor yang berinteraksi dengan sistem Smart Parking Digital Twin. |
+| **02** | Menggambarkan fungsi utama pemantauan slot, denah 10 slot, dan simulasi kendaraan. |
+| **03** | Menunjukkan alur relasi `include` dari simulasi kendaraan masuk/keluar ke pembaruan status dan penyimpanan ke `LocalStorage`. |
+| **04** | Menjadi acuan analisis kebutuhan fungsional pada Sprint 2. |
 
-</div>
+</div>[cite: 12]
 
 ---
 
@@ -177,15 +174,15 @@ Pengguna Parkir berhubungan dengan fungsi melihat denah dan status slot, mencari
 
 ### DEFINING THE SYSTEM INTERACTION
 
-Use Case Diagram Smart Parking Digital Twin menggambarkan hubungan antara aktor dengan berbagai fungsi utama sistem. Melalui diagram ini, proses pemantauan area parkir, pencarian slot, simulasi kendaraan, pengelolaan status parkir, dan pencatatan aktivitas dapat dijelaskan secara terstruktur.
+Use Case Diagram Smart Parking Digital Twin memperjelas pembagian akses tiap aktor terhadap pemantauan dashboard, denah 10 slot, status serta jumlah slot, riwayat perubahan status, dan simulasi kendaraan masuk/keluar[cite: 12]. Relasi `include` juga menegaskan bahwa simulasi kendaraan masuk dan keluar menyertakan pembaruan status slot serta penyimpanan ke `LocalStorage`[cite: 12].
 
-Diagram ini menjadi salah satu dasar dalam memahami kebutuhan fungsional sistem sebelum proses pengembangan lebih lanjut.
+Diagram ini menjadi landasan fungsional sebelum melangkah ke perancangan dan pengembangan sistem berikutnya.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120§ion=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 **KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
