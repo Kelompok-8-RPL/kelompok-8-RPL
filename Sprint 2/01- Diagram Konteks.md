@@ -6,13 +6,15 @@
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DIAGRAM-KONTEKS-7C3AED?style=for-the-badge"/>
 
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
+</div>
+
 ## ◈ 01 — DIAGRAM KONTEKS
 
 ### UNDERSTANDING SYSTEM BOUNDARY
 
 *Menggambarkan batasan sistem serta aliran data antara entitas eksternal dan Sistem Smart Parking Digital Twin.*
 
-</div>
 
 Diagram Konteks merupakan pemodelan tingkat tinggi yang memandang keseluruhan perangkat lunak sebagai satu proses utama (`0 — SISTEM SMART PARKING DIGITAL TWIN`) dan menunjukkan interaksi aliran data masuk maupun keluar dengan entitas luar[cite: 10].
 
