@@ -46,14 +46,13 @@ Pada proyek **Smart Parking Digital Twin**, sistem berjalan sebagai simulasi ber
 
 *Ringkasan aliran permintaan dan informasi antara entitas eksternal dengan sistem.*
 
-</div>
-
 | ENTITAS EKSTERNAL | ALIRAN DATA MASUK KE SISTEM | ALIRAN DATA KELUAR DARI SISTEM |
 |---|---|---|
 | **Admin / Pengelola Parkir** | Permintaan monitoring, Simulasi kendaraan masuk/keluar | Informasi status 10 slot, Jumlah slot kosong dan terisi |
 | **Petugas Parkir** | Permintaan monitoring, Simulasi kendaraan masuk/keluar | Informasi status slot, Hasil simulasi parkir |
 | **Pengguna Area Parkir** | Permintaan informasi parkir | Informasi ketersediaan slot, Denah area parkir |
 
+</div>
 ---
 
 ## ◈ 03 — CONTEXT UML / DFD DIAGRAM
