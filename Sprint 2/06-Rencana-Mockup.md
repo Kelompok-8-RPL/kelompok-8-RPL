@@ -115,12 +115,3 @@ flowchart TD
     J --> F
     F --> K[Ekspor JSON / Selesai]
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
-
-**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
-
-<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
-
-</div>
