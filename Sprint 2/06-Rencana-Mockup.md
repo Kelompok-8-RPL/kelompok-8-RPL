@@ -1,18 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;RENCANA+MOCKUP;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;RENCANA+MOCKUP+%26SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-MOCKUP-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/TEAM-KELOMPOK%2008-7C3AED?style=for-the-badge"/>
 
-**RANCANGAN ANTARMUKA PENGGUNA (UI/UX)**
-
-*Monitoring dan Simulasi Area Parkir Berbasis Digital Twin — Desktop & Mobile*
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
 
 </div>
-
----
 
 ## ◈ 01 — Pendahuluan
 
@@ -118,3 +114,13 @@ flowchart TD
     I --> J[Notifikasi & Pembaruan Denah]
     J --> F
     F --> K[Ekspor JSON / Selesai]
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+
+**KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
+
+<sub>SYSTEM ANALYSIS & DESIGN — SPRINT 02</sub>
+
+</div>
