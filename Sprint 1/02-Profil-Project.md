@@ -332,10 +332,10 @@ Target pengembangan Smart Parking Digital Twin:
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:075985,100:312E81&height=130&section=footer&text=PARKING%20OPERATIONS%20HUB&fontColor=FFFFFF&fontSize=22&fontAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=100&section=footer&text=ONE%20TEAM.%20ONE%20VISION.&fontSize=22&fontColor=FFFFFF&animation=fadeIn" width="100%">
 
-**KELOMPOK 8 — REKAYASA PERANGKAT LUNAK**
+**SMART PARKING DIGITAL TWIN**
 
-<sub>SMART PARKING DIGITAL TWIN · PROJECT PROFILE</sub>
+*Universitas Samudra · Informatika · Kelompok 8*
 
 </div>
