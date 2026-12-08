@@ -39,13 +39,9 @@ Use Case Diagram menggambarkan interaksi antara aktor eksternal dengan fungsiona
 
 ## ◈ 02 — SYSTEM ACTORS
 
-<div align="center">
-
 ### THE PEOPLE BEHIND THE SYSTEM
 
 *Tiga peran utama yang berinteraksi dengan sistem Smart Parking Digital Twin.*
-
-</div>
 
 <table>
 <tr>
@@ -89,8 +85,6 @@ Use Case Diagram menggambarkan interaksi antara aktor eksternal dengan fungsiona
 
 ## ◈ 03 — USE CASE UML DIAGRAM
 
-<div align="center">
-
 ### SMART PARKING DIGITAL TWIN
 
 *Visualisasi aktor, relasi include, dan use case pada batas sistem.*
@@ -98,8 +92,6 @@ Use Case Diagram menggambarkan interaksi antara aktor eksternal dengan fungsiona
 <img src="./02-diagram use case.png" width="100%" alt="Use Case UML Smart Parking Digital Twin"/>
 
 **FIGURE 01 — USE CASE DIAGRAM**
-
-</div>
 
 ---
 
@@ -153,7 +145,6 @@ Berinteraksi dengan fungsi melihat dashboard, melihat denah 10 slot, melihat sta
 
 ## ◈ 06 — DIAGRAM OBJECTIVES
 
-<div align="center">
 
 | OBJECTIVE | DESCRIPTION |
 |:---:|---|
@@ -162,7 +153,6 @@ Berinteraksi dengan fungsi melihat dashboard, melihat denah 10 slot, melihat sta
 | **03** | Menunjukkan alur relasi `include` dari simulasi kendaraan masuk/keluar ke pembaruan status dan penyimpanan ke `LocalStorage`. |
 | **04** | Menjadi acuan analisis kebutuhan fungsional pada Sprint 2. |
 
-</div>[cite: 12]
 
 ---
 
@@ -175,7 +165,7 @@ Use Case Diagram Smart Parking Digital Twin memperjelas pembagian akses tiap akt
 Diagram ini menjadi landasan fungsional sebelum melangkah ke perancangan dan pengembangan sistem berikutnya.
 
 ---
-<div align="center">
+<div align="center"
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
