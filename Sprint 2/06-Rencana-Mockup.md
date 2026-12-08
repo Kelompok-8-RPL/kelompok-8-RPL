@@ -40,7 +40,7 @@ Mockup berikut memperlihatkan rancangan antarmuka Smart Parking Digital Twin sec
 
 <div align="center">
 
-<img src="./mockup-smart-parking-1.jpeg" width="100%" alt="Rancangan Mockup Desktop Laptop Smart Parking Digital Twin"/>
+<img src="./mockup-smart-parking-2.jpeg" width="100%" alt="Rancangan Mockup Desktop Laptop Smart Parking Digital Twin"/>
 
 **GAMBAR 1 — RANCANGAN MOCKUP UI/UX PADA PERANGKAT DESKTOP / LAPTOP**
 
@@ -54,7 +54,7 @@ Mockup berikut memperlihatkan rancangan antarmuka Smart Parking Digital Twin sec
 
 <div align="center">
 
-<img src="./mockup-smart-parking-2.jpeg" width="100%" alt="Rancangan Mockup Mobile Smartphone Smart Parking Digital Twin"/>
+<img src="./mockup-smart-parking-1.jpeg" width="100%" alt="Rancangan Mockup Mobile Smartphone Smart Parking Digital Twin"/>
 
 **GAMBAR 2 — RANCANGAN MOCKUP UI/UX PADA PERANGKAT SMARTPHONE (MOBILE)**
 
