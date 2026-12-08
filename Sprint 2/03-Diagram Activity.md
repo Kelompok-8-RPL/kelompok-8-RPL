@@ -13,7 +13,6 @@
 </div>
 
 ---
-<div align="center">
   
 ## ◈ 01 — ACTIVITY DIAGRAM
 
@@ -29,6 +28,8 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 <details>
 <summary><b>◈ Informasi Diagram</b></summary>
 
+<div align="center">
+
 | IDENTITAS | KETERANGAN |
 |---|---|
 | Nama Diagram | Activity Diagram |
@@ -41,10 +42,9 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 
 </details>
 
-</div>
+</div
 
 ---
-<div align="center">
   
 ## ◈ 02 — ACTIVITY OVERVIEW
 
@@ -52,7 +52,8 @@ Pada proyek **Smart Parking Digital Twin**, Activity Diagram menjelaskan proses 
 
 *Alur utama simulasi kendaraan masuk ke area parkir.*
 
-
+<div align="center">
+  
 | TAHAP | AKTIVITAS | PELAKU |
 |:---:|---|---|
 | 01 | Membuka halaman Smart Parking | Petugas |
