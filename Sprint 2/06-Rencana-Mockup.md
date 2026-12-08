@@ -1,14 +1,17 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=27&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=SMART+PARKING+DIGITAL+TWIN;USER+INTERFACE+%26+USER+EXPERIENCE;SPRINT+02+-+KELOMPOK+08" width="100%" alt="Smart Parking Digital Twin"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+DEPLOYMENT;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
-<p>
-  <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-0B1F3A?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-  <img src="https://img.shields.io/badge/DOCUMENTATION-UI%2FUX-1D4ED8?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
 
+**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
+
+</div>
+
+---
 **RANCANGAN ANTARMUKA PENGGUNA**
 
 *Monitoring dan Simulasi Area Parkir Berbasis Digital Twin*
