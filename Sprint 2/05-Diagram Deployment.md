@@ -23,7 +23,7 @@ Sistem dibuat berbasis web sehingga pengguna dapat mengakses fitur monitoring da
 
 <div align="center">
 
-<img src="./05-Diagram-Deployment.webp" width="100%" alt="Deployment Diagram Smart Parking Digital Twin"/>
+<img src="./05-Diagram-Deployment.png" width="100%" alt="Deployment Diagram Smart Parking Digital Twin"/>
 
 **Gambar 5. Deployment Diagram Smart Parking Digital Twin**
 
