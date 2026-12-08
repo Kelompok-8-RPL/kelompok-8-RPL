@@ -40,15 +40,11 @@ Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur inter
 
 ---
 
-<div align="center">
-  
 ## ◈ 02 — INTERACTION TRACKS
 
 ### CORE EXECUTION SCENARIOS
 
 *Tiga jalur interaksi utama yang menopang simulasi area parkir.*
-
-</div>
 
 <table>
 <tr>
