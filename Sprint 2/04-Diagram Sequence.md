@@ -24,6 +24,8 @@ Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur inter
 <details>
 <summary><b>◈ Spesifikasi Teknis Diagram</b></summary>
 
+<div align="center">
+
 | ATRIBUT | DETAIL |
 |---|---|
 | Diagram | Sequence Diagram |
@@ -34,7 +36,6 @@ Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur inter
 | Cakupan Slot | 10 Slot (`P01–P10`, Zona A & B · Tersedia / Terisi / Tidak Aktif) |
 
 </details>
-
 ---
 
 ## ◈ 02 — INTERACTION TRACKS
@@ -81,6 +82,7 @@ Sequence Diagram pada proyek **Smart Parking Digital Twin** memetakan alur inter
 | Vehicle Simulation | Memproses simulasi kendaraan masuk ke slot **Tersedia** atau keluar dari slot **Terisi**, memperbarui status dan okupansi, mencatat log, dan menyimpan ke *LocalStorage*. |
 | Control & History | Mengubah status slot (termasuk menandai **Tidak Aktif**), menjalankan preset kondisi parkir, serta melihat, mengekspor JSON, atau menghapus riwayat aktivitas. |
 
+</div>
 ---
 
 ## ◈ 03 — SEQUENCE DIAGRAM VISUAL
