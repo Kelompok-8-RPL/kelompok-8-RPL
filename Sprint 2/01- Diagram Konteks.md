@@ -1,19 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+KONTEKS;SPRINT+02+-+KELOMPOK+08" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=SMART+PARKING+DIGITAL+TWIN;DIAGRAM+ACTIVITY;SPRINT+02+-+KELOMPOK+08" width="100%"/>
 
 <img src="https://img.shields.io/badge/PROJECT-SMART%20PARKING-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SPRINT-02-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DIAGRAM-KONTEKS-7C3AED?style=for-the-badge"/>
-
-**SISTEM MONITORING DAN SIMULASI AREA PARKIR BERBASIS DIGITAL TWIN**
-
-</div>
-
----
-
-<div align="center">
-
+<img src="https://img.shields.io/badge/DIAGRAM-ACTIVITY-7C3AED?style=for-the-badge"/>
 ## ◈ 01 — DIAGRAM KONTEKS
 
 ### UNDERSTANDING SYSTEM BOUNDARY
@@ -177,7 +168,7 @@ Dengan pemetaan ini, ruang lingkup sistem simulasi parkir berbasis web menjadi l
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120§ion=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1E,45:123B66,100:312E81&height=120&section=footer&text=SMART%20PARKING%20DIGITAL%20TWIN&fontSize=20&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 **KELOMPOK 08 · REKAYASA PERANGKAT LUNAK**
 
