@@ -276,12 +276,11 @@ Setiap anggota diharapkan memahami tujuan, ruang lingkup, tanggung jawab, serta 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D20,50:075985,100:312E81&height=140&section=footer&text=PARKING%20OPERATIONS%20HUB&fontColor=FFFFFF&fontSize=22&fontAlignY=65"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:071426,50:075985,100:0891B2&height=100&section=footer&text=ONE%20TEAM.%20ONE%20VISION.&fontSize=22&fontColor=FFFFFF&animation=fadeIn" width="100%">
 
 **SMART PARKING DIGITAL TWIN**
 
-<sub>KELOMPOK 8 · REKAYASA PERANGKAT LUNAK</sub>
-
-<sub>PLANNING THE SYSTEM — BUILDING THE FUTURE</sub>
+*Universitas Samudra · Informatika · Kelompok 8*
 
 </div>
+
