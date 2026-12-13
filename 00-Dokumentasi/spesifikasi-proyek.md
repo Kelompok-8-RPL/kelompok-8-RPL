@@ -41,7 +41,7 @@ Teknologi dan perangkat pengembangan yang digunakan dalam proyek ini meliputi:
 - **CSS3:** Digunakan untuk mengatur desain, tata letak, animasi, dan tampilan responsif.
 - **JavaScript:** Digunakan untuk mengatur interaksi, simulasi kendaraan, perubahan status slot, dan fungsi aplikasi.
 - **LocalStorage:** Digunakan untuk menyimpan data aplikasi pada browser.
-- **Sublime Text:** Digunakan sebagai text editor untuk menulis dan mengedit kode program.
+- **Visual Code:** Digunakan sebagai text editor untuk menulis dan mengedit kode program.
 - **Live Server:** Digunakan untuk menjalankan dan menguji aplikasi secara lokal.
 - **GitHub:** Digunakan untuk menyimpan dan mengelola source code proyek.
 - **GitHub Pages:** Digunakan untuk melakukan deployment aplikasi agar dapat diakses melalui browser.
